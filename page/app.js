@@ -115,6 +115,22 @@ function costOut() {
     + (rv ? `: the extra ${k.avoided} take ${rv.hours.toFixed(1)} hours, $${Math.round(rv.dollars).toLocaleString('en-GB')}, to find by hand (BLS wage).` : '.');
 }
 
+// the fixing layer: each organ's verdicts read live from its own repository's published record (same site, nothing else)
+const ORGANS = [
+  ['1', 'The external grounder', 'genesis round 3: code checks every agreed answer', 'https://sjgant80-hub.github.io/genesis-seed/'],
+  ['2', 'The immune kernel', 'stage 5 on this page: escrow, then the external check', '#claims'],
+  ['3', 'Differentiation', 'genesis round 4: own diet, own slice of memory', 'https://sjgant80-hub.github.io/genesis-seed/'],
+  ['4', 'The roll engine', 'house-standard: the tiny seed, rolled for real', 'https://sjgant80-hub.github.io/house-standard/'],
+  ['5', 'The quantum audit', 'quantum-exposure: the map and the standing gate', 'https://sjgant80-hub.github.io/quantum-exposure/'],
+];
+const tally = (vs) => { const v = Array.isArray(vs) ? vs : []; const p = v.filter((x) => x.pass === true).length, f = v.filter((x) => x.pass === false), n = v.filter((x) => x.pass === null || x.pass === undefined).length; return n === v.length && v.length ? `${v.length} claims sealed; waiting for the run` : v.length ? `${p} of ${v.length} pass${f.length ? `; ${f.map((x) => x.id).join(', ')} red` : ''}${n ? `; ${n} waiting for the run` : ''}` : 'waiting'; };
+async function renderOrgans() {
+  const box = $('organsLive');   // taken before the wait, so a bake that ends first never reaches for a page that has gone
+  const [gs, ts, qe] = await Promise.all(['../genesis-seed/data/state.json', '../house-standard/data/tiny-seed-2.json', '../quantum-exposure/data/published.json'].map(getJSON));
+  const tiny = ts && ts.roll ? `v1 → ${esc(ts.roll.baseline)}, stopped on its ${esc(ts.roll.stopped)}; ledger ${ts.verify && ts.verify.ok ? 'verified' : 'NOT verified'}; gate ${ts.pinsSame ? 'untouched' : 'MOVED'}; ${(ts.rollbacks || []).filter((x) => x.named && x.bytes && x.score).length} rollbacks exact` : 'waiting';
+  const said = [tally(gs && gs.round3 && gs.round3.verdicts), tally(S.verdicts.filter((v) => /^I/.test(v.id))), tally(gs && gs.round4 && gs.round4.verdicts), tiny, tally(qe && qe.verdicts)];
+  box.innerHTML = ORGANS.map(([d, name, where, href], i) => `<div class="srow ${/red/.test(said[i]) ? 'red' : /waiting/.test(said[i]) ? 'gold' : ''}"><div class="d">organ ${d}</div><div class="nm"><b>${esc(name)}</b><span>${esc(where)} · ${esc(said[i])}</span><a class="tag off" href="${href}">open</a></div></div>`).join('');
+}
 function render() {
   S.view = CLAIMS.view(S.run);
   S.verdicts = CLAIMS.verdicts(S.run);
@@ -217,6 +233,7 @@ const ready = (async () => {
   $('rejudge').addEventListener('click', rejudge);
   $('trace').addEventListener('click', trace);
   $('cost').addEventListener('click', () => { $('costOut').innerHTML = esc(costOut()); });
+  renderOrgans();
   S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const v = S.verdicts[i]; if (v) $('facet').innerHTML = `<b>${v.id} ${esc(v.name)}</b> · ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL, kept' : 'sealing now'} · ${esc(v.result)}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
