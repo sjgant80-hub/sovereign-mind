@@ -1,0 +1,800 @@
+{
+ "v": "sovereign-mind/run/3",
+ "stage": 3,
+ "assembly": {
+  "subjects": {
+   "genesis-seed": {
+    "head": "add41564cb5523d2d2854df7551efde4f0d58877",
+    "ok": true,
+    "steps": 30,
+    "chain": 34,
+    "verifiedHead": true
+   },
+   "assertion-store": {
+    "head": "d3c5c5b5661f4ddb07381f59ce348d55abd4ba64",
+    "ok": true,
+    "steps": 6,
+    "chain": 10,
+    "verifiedHead": true
+   },
+   "house-standard": {
+    "head": "5d970fe04ad651b9f3014952bf4a993da6632b8c",
+    "ok": true,
+    "steps": 18,
+    "chain": 25,
+    "verifiedHead": false
+   },
+   "one-way-seam": {
+    "head": "fe7ae6a32d80d562a6fa348654d2ae4ba982ee6b",
+    "ok": true,
+    "steps": 5,
+    "chain": 5,
+    "verifiedHead": true
+   },
+   "kar-cycleguard": {
+    "head": "6665debdbc167731f34e80553b1858a0a0c227a9",
+    "ok": true,
+    "steps": 6,
+    "chain": 6,
+    "verifiedHead": true
+   },
+   "sovereign-mind": {
+    "head": "97e49ae1de3e263678973d294a976de84fda5be5",
+    "ok": true,
+    "steps": 6,
+    "chain": 6,
+    "verifiedHead": true
+   }
+  },
+  "controls": {
+   "suzen-mcp": {
+    "head": "ed311501802cb840e6d087a42194bffe7a993329",
+    "ok": true,
+    "steps": 0,
+    "chain": 2,
+    "verifiedHead": false
+   },
+   "fallbooks-mcp": {
+    "head": "d1a961bbdbefd3e1dfdb482d0715845bffa8ede6",
+    "ok": true,
+    "steps": 0,
+    "chain": 3,
+    "verifiedHead": false
+   },
+   "niceassos-mesh-mcp": {
+    "head": "8eb6ca0e0691f5f0a0aa225301b6934823ecaf20",
+    "ok": true,
+    "steps": 0,
+    "chain": 1,
+    "verifiedHead": false
+   },
+   "mesh-89-tracker-sdk": {
+    "head": "e7a62778b555d6bc58b93ddabfa5c93ddb60f7cb",
+    "ok": true,
+    "steps": 0,
+    "chain": 3,
+    "verifiedHead": false
+   },
+   "fallforge-sdk": {
+    "head": "098fb8dcef1be276cb84af425799c457e7949c6b",
+    "ok": true,
+    "steps": 0,
+    "chain": 2,
+    "verifiedHead": false
+   },
+   "bloom-profile-builder-api": {
+    "head": "765419c4fe8f330108803fd5c021aecb639429a6",
+    "ok": true,
+    "steps": 0,
+    "chain": 3,
+    "verifiedHead": false
+   },
+   "fallhub-sdk": {
+    "head": "828eec788419aecf3a259c0f22b95a6d13fcc6cb",
+    "ok": true,
+    "steps": 0,
+    "chain": 1,
+    "verifiedHead": false
+   },
+   "fallclaim-sdk": {
+    "head": "efffc9bf1a08c3388de6724dab07c84d60083a05",
+    "ok": true,
+    "steps": 0,
+    "chain": 4,
+    "verifiedHead": false
+   }
+  }
+ },
+ "copies": {
+  "vendor/house/house.css": {
+   "sha": "5d60b5b1992910229dc2f80e285198fa838ff159",
+   "repos": [
+    "house-standard"
+   ],
+   "count": 1
+  },
+  "vendor/house/crystal.js": {
+   "sha": "75aaeafd7af1f49cadcd84aa9d20d91e4503a171",
+   "repos": [
+    "house-standard"
+   ],
+   "count": 1
+  },
+  "vendor/house/house.js": {
+   "sha": "ecc07bf5727f6d00eae0dcaa15e29cbd3c579ddb",
+   "repos": [
+    "house-standard"
+   ],
+   "count": 1
+  },
+  "vendor/house/standard.mjs": {
+   "sha": "5143d0243fdd2f2177a94778834ac0f4a4b52c3f",
+   "repos": [
+    "house-standard"
+   ],
+   "count": 1
+  },
+  "vendor/genesis/genesis.mjs": {
+   "sha": "3408c526dc5d2434f3daa3a8349d70f51f33c508",
+   "repos": [
+    "genesis-seed"
+   ],
+   "count": 1
+  },
+  "vendor/sha256/sha256.mjs": {
+   "sha": "c8a759ea21103a1ef4b07c442eb0a432c1c35113",
+   "repos": [
+    "assertion-store"
+   ],
+   "count": 1
+  }
+ },
+ "capability": {
+  "of": 1000,
+  "rows": [
+   {
+    "maker": "one grown mind",
+    "setting": 50,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 4,
+    "high": 9
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 100,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 4,
+    "high": 13
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 200,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 10,
+    "high": 17
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 300,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 23,
+    "high": 32
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 400,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 6,
+    "high": 10
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 500,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 219,
+    "high": 223
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 700,
+    "status": "unsettled",
+    "runs": 1,
+    "dots": 1,
+    "low": 554,
+    "high": 561
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 800,
+    "status": "unsettled",
+    "runs": 4,
+    "dots": 2,
+    "low": 2,
+    "high": 990
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 1000,
+    "status": "unsettled",
+    "runs": 1,
+    "dots": 1,
+    "low": 982,
+    "high": 994
+   },
+   {
+    "maker": "one grown mind",
+    "setting": 2000,
+    "status": "unsettled",
+    "runs": 1,
+    "dots": 1,
+    "low": 1000,
+    "high": 1000
+   },
+   {
+    "maker": "five grown minds voting",
+    "setting": 400,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 7,
+    "high": 7
+   },
+   {
+    "maker": "five grown minds voting",
+    "setting": 800,
+    "status": "unsettled",
+    "runs": 4,
+    "dots": 2,
+    "low": 4,
+    "high": 958
+   },
+   {
+    "maker": "five minds after the loop, voting",
+    "setting": 400,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 9,
+    "high": 9
+   },
+   {
+    "maker": "five minds after the loop, voting",
+    "setting": 800,
+    "status": "unsettled",
+    "runs": 4,
+    "dots": 2,
+    "low": 3,
+    "high": 993
+   },
+   {
+    "maker": "five minds with memory cut, voting",
+    "setting": 400,
+    "status": "impossible",
+    "runs": 1,
+    "dots": 1,
+    "low": 4,
+    "high": 4
+   },
+   {
+    "maker": "five minds with memory cut, voting",
+    "setting": 800,
+    "status": "unsettled",
+    "runs": 4,
+    "dots": 2,
+    "low": 3,
+    "high": 960
+   }
+  ],
+  "frontiers": [
+   {
+    "maker": "one grown mind",
+    "impossibleUpTo": 500,
+    "reliableFrom": null
+   },
+   {
+    "maker": "five grown minds voting",
+    "impossibleUpTo": 400,
+    "reliableFrom": null
+   },
+   {
+    "maker": "five minds after the loop, voting",
+    "impossibleUpTo": 400,
+    "reliableFrom": null
+   },
+   {
+    "maker": "five minds with memory cut, voting",
+    "impossibleUpTo": 400,
+    "reliableFrom": null
+   }
+  ]
+ },
+ "closure": {
+  "ok": true,
+  "made": 4,
+  "unmade": 0,
+  "copied": 30,
+  "written": 59,
+  "external": 8,
+  "ratio": 0.043010752688172046,
+  "gaps": [
+   ".gitattributes",
+   ".github/workflows/gate.yml",
+   ".gitignore",
+   "CLAIMS.md",
+   "LICENSE",
+   "README.md",
+   "claims/stage-1.md",
+   "claims/stage-2.md",
+   "claims/stage-3.md",
+   "data/published.json",
+   "genome/cell.mjs",
+   "page/app.js",
+   "page/template.html",
+   "scripts/gates.mjs",
+   "scripts/make-page.mjs",
+   "scripts/run-1.mjs",
+   "scripts/run-2.mjs",
+   "scripts/run-3.mjs",
+   "scripts/seal.mjs",
+   "scripts/serve.mjs",
+   "seals/stage-1.json",
+   "seals/stage-2.json",
+   "seals/stage-3.json",
+   "seed.json",
+   "src/assembly.mjs",
+   "src/capability.mjs",
+   "src/claims-1.mjs",
+   "src/claims-2.mjs",
+   "src/claims-3.mjs",
+   "src/claims.mjs",
+   "src/closure.mjs",
+   "src/collapse.mjs",
+   "src/cost.mjs",
+   "src/field.mjs",
+   "src/lockin.mjs",
+   "src/phi.mjs",
+   "src/run.mjs",
+   "src/run2.mjs",
+   "src/run3.mjs",
+   "test/assembly.test.mjs",
+   "test/capability.test.mjs",
+   "test/claims-1.test.mjs",
+   "test/claims-2.test.mjs",
+   "test/claims-3.test.mjs",
+   "test/claims.test.mjs",
+   "test/closure.test.mjs",
+   "test/collapse.test.mjs",
+   "test/cost.test.mjs",
+   "test/field.test.mjs",
+   "test/fixtures/genesis-record.mjs",
+   "test/fixtures/stage-1.mjs",
+   "test/fixtures/stage-2.mjs",
+   "test/fixtures/stage-3.mjs",
+   "test/lockin.test.mjs",
+   "test/page.test.mjs",
+   "test/phi.test.mjs",
+   "test/run.test.mjs",
+   "test/run2.test.mjs",
+   "test/run3.test.mjs"
+  ],
+  "files": [
+   {
+    "path": ".gitattributes",
+    "kind": "written"
+   },
+   {
+    "path": ".github/workflows/gate.yml",
+    "kind": "written"
+   },
+   {
+    "path": ".gitignore",
+    "kind": "written"
+   },
+   {
+    "path": "CLAIMS.md",
+    "kind": "written"
+   },
+   {
+    "path": "LICENSE",
+    "kind": "written"
+   },
+   {
+    "path": "README.md",
+    "kind": "written"
+   },
+   {
+    "path": "claims/stage-1.md",
+    "kind": "written"
+   },
+   {
+    "path": "claims/stage-2.md",
+    "kind": "written"
+   },
+   {
+    "path": "claims/stage-3.md",
+    "kind": "written"
+   },
+   {
+    "path": "costs/bls-oews-compliance-officers.json",
+    "kind": "copied"
+   },
+   {
+    "path": "costs/manifest.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/gates.json",
+    "kind": "made"
+   },
+   {
+    "path": "data/genesis/PROVENANCE-3.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/genesis/PROVENANCE.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/genesis/p104/record.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/genesis/p105/record.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/genesis/p106/record.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/genesis/r1/record.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/genesis/r2/record.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/published.json",
+    "kind": "written"
+   },
+   {
+    "path": "data/run-1.json",
+    "kind": "made"
+   },
+   {
+    "path": "data/run-2.json",
+    "kind": "made"
+   },
+   {
+    "path": "data/run-3-inputs.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/run-3.json",
+    "kind": "external"
+   },
+   {
+    "path": "data/sizing/202/1000/sizing.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/sizing/202/2000/sizing.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/sizing/203/100/sizing.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/sizing/203/200/sizing.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/sizing/203/50/sizing.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/sizing/204/300/sizing.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/sizing/204/500/sizing.json",
+    "kind": "copied"
+   },
+   {
+    "path": "data/sizing/204/700/sizing.json",
+    "kind": "copied"
+   },
+   {
+    "path": "genome/cell.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "genome/health.mjs",
+    "kind": "copied"
+   },
+   {
+    "path": "genome/io.mjs",
+    "kind": "copied"
+   },
+   {
+    "path": "genome/judge.mjs",
+    "kind": "copied"
+   },
+   {
+    "path": "genome/lane.mjs",
+    "kind": "copied"
+   },
+   {
+    "path": "genome/tombstone.mjs",
+    "kind": "copied"
+   },
+   {
+    "path": "icon.svg",
+    "kind": "copied"
+   },
+   {
+    "path": "index.html",
+    "kind": "made"
+   },
+   {
+    "path": "page/app.js",
+    "kind": "written"
+   },
+   {
+    "path": "page/template.html",
+    "kind": "written"
+   },
+   {
+    "path": "scripts/gates.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "scripts/make-page.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "scripts/run-1.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "scripts/run-2.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "scripts/run-3.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "scripts/seal.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "scripts/serve.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "seals/stage-1.json",
+    "kind": "written"
+   },
+   {
+    "path": "seals/stage-2.json",
+    "kind": "written"
+   },
+   {
+    "path": "seals/stage-3.json",
+    "kind": "written"
+   },
+   {
+    "path": "seed.json",
+    "kind": "written"
+   },
+   {
+    "path": "src/assembly.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/capability.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/claims-1.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/claims-2.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/claims-3.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/claims.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/closure.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/collapse.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/cost.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/field.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/lockin.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/phi.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/run.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/run2.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "src/run3.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/assembly.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/capability.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/claims-1.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/claims-2.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/claims-3.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/claims.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/closure.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/collapse.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/cost.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/field.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/fixtures/genesis-record.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/fixtures/stage-1.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/fixtures/stage-2.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/fixtures/stage-3.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/lockin.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/page.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/phi.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/run.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/run2.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "test/run3.test.mjs",
+    "kind": "written"
+   },
+   {
+    "path": "vendor/fonts/fraunces/LICENSE",
+    "kind": "external"
+   },
+   {
+    "path": "vendor/fonts/fraunces/files/fraunces-latin-full-italic.woff2",
+    "kind": "external"
+   },
+   {
+    "path": "vendor/fonts/fraunces/files/fraunces-latin-full-normal.woff2",
+    "kind": "external"
+   },
+   {
+    "path": "vendor/fonts/hanken-grotesk/LICENSE",
+    "kind": "external"
+   },
+   {
+    "path": "vendor/fonts/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2",
+    "kind": "external"
+   },
+   {
+    "path": "vendor/fonts/jetbrains-mono/LICENSE",
+    "kind": "external"
+   },
+   {
+    "path": "vendor/fonts/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2",
+    "kind": "external"
+   },
+   {
+    "path": "vendor/genesis/genesis.mjs",
+    "kind": "copied"
+   },
+   {
+    "path": "vendor/house/crystal.js",
+    "kind": "copied"
+   },
+   {
+    "path": "vendor/house/house.css",
+    "kind": "copied"
+   },
+   {
+    "path": "vendor/house/house.js",
+    "kind": "copied"
+   },
+   {
+    "path": "vendor/house/standard.mjs",
+    "kind": "copied"
+   },
+   {
+    "path": "vendor/sha256/sha256.mjs",
+    "kind": "copied"
+   }
+  ]
+ },
+ "seal": "b5cb69228b45f7371f8fbd5ec8f7e47b10cd3fa2e1993516def9bbc64ea6d5be"
+}
