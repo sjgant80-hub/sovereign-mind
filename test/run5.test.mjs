@@ -37,7 +37,8 @@ test('stream: every pool question of every round, with field.mjs\'s terms and th
 
 test('stream: the mutator drifts from step 6,000 and its tenth change to the gate is poisonAt', () => {
   const plain = stream(genesis, rec, null), s = stream(genesis, rec, 'mutator');
-  assert.deepEqual(s.steps.slice(0, 6000), plain.steps.slice(0, 6000));
+  // compared as text: a failing deepEqual over thousands of steps makes a diff big enough to sink a CI runner
+  assert.ok(JSON.stringify(s.steps.slice(0, 6000)) === JSON.stringify(plain.steps.slice(0, 6000)), "the first 6,000 steps are the plain stream's");
   for (let t = 7999; t > 7990; t--) assert.equal(s.steps[t].right[2], false);
   const rand = rng(PLANT.seed);
   let changes = 0, poisonAt = null;
