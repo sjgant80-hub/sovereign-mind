@@ -11,7 +11,7 @@ const S = { run: null, view: null, verdicts: [], crystal: null, sel: 'r2', gates
 const pct = (x, d = 1) => `${(100 * x).toFixed(d)}%`;
 const f3 = (x) => Number(x).toFixed(3);
 const signed = (x) => (x > 0 ? `+${x}` : `${x}`);
-const STAGE_OF = (id) => (/^[LF]/.test(id) ? 1 : /^[PU]/.test(id) ? 2 : /^K/.test(id) ? 4 : 3);
+const STAGE_OF = (id) => (/^[LF]/.test(id) ? 1 : /^[PU]/.test(id) ? 2 : /^K/.test(id) ? 4 : /^I/.test(id) ? 5 : 3);
 const at = (o, ...ks) => ks.reduce((x, k) => (x == null ? undefined : x[k]), o);
 
 // a small line chart: each series a list of numbers over the rounds, drawn in the same box

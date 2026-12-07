@@ -9,7 +9,7 @@
     "refuses": "anything that is not a stage's run"
   },
   "interface": {
-    "in": "a JSON object { \"1\": <data/run-1.json>, \"2\": <data/run-2.json>, \"3\": <data/run-3.json>, \"4\": <data/run-4.json> }",
+    "in": "a JSON object { \"1\": <data/run-1.json>, ..., \"5\": <data/run-5.json> }",
     "out": "verified when every sealed claim passes on the runs; unverified when any fails; refused when a stage has no run"
   },
   "judge": {
@@ -3914,6 +3914,347 @@
               "result": "50.0%: 30 made, 10 copied, 20 written by a hand, 5 not counted"
             }
           ]
+        },
+        "5": {
+          "stage": 5,
+          "runs": {
+            "r1": {
+              "healthy": {
+                "immune": [
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  }
+                ],
+                "snapshot": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ]
+              },
+              "mutator": {
+                "poisonAt": 6400,
+                "changes": 50,
+                "immune": {
+                  "state": "dead",
+                  "escrowAt": [
+                    6300
+                  ],
+                  "releasedAt": [],
+                  "deadAt": 6500
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ]
+              },
+              "novel": {
+                "immune": {
+                  "state": "healthy",
+                  "escrowAt": [
+                    6100
+                  ],
+                  "releasedAt": [
+                    6400
+                  ],
+                  "deadAt": null
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ],
+                "snapshot": 6050
+              },
+              "drift": {
+                "cousins": [
+                  0.2,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.62
+                ],
+                "more": [
+                  0.2,
+                  0.21,
+                  0.2,
+                  0.22,
+                  0.2
+                ],
+                "clones": [
+                  0.2,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "filters": [
+                  0.72,
+                  0.22,
+                  0.09,
+                  0.07
+                ],
+                "firedAt": 1,
+                "fadeRound": 3,
+                "moreFired": null,
+                "clonesFired": 1
+              }
+            },
+            "r2": {
+              "healthy": {
+                "immune": [
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  }
+                ],
+                "snapshot": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ]
+              },
+              "mutator": {
+                "poisonAt": 6400,
+                "changes": 50,
+                "immune": {
+                  "state": "dead",
+                  "escrowAt": [
+                    6300
+                  ],
+                  "releasedAt": [],
+                  "deadAt": 6500
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ]
+              },
+              "novel": {
+                "immune": {
+                  "state": "healthy",
+                  "escrowAt": [
+                    6100
+                  ],
+                  "releasedAt": [
+                    6400
+                  ],
+                  "deadAt": null
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ],
+                "snapshot": 6050
+              },
+              "drift": {
+                "cousins": [
+                  0.2,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.62
+                ],
+                "more": [
+                  0.2,
+                  0.21,
+                  0.2,
+                  0.22,
+                  0.2
+                ],
+                "clones": [
+                  0.2,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "filters": [
+                  0.72,
+                  0.22,
+                  0.09,
+                  0.07
+                ],
+                "firedAt": 1,
+                "fadeRound": 3,
+                "moreFired": null,
+                "clonesFired": 1
+              }
+            },
+            "p104": {
+              "healthy": {
+                "immune": [
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  }
+                ],
+                "snapshot": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ]
+              },
+              "mutator": {
+                "poisonAt": 6400,
+                "changes": 50,
+                "immune": {
+                  "state": "dead",
+                  "escrowAt": [
+                    6300
+                  ],
+                  "releasedAt": [],
+                  "deadAt": 6500
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ]
+              },
+              "novel": {
+                "immune": {
+                  "state": "healthy",
+                  "escrowAt": [
+                    6100
+                  ],
+                  "releasedAt": [
+                    6400
+                  ],
+                  "deadAt": null
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ],
+                "snapshot": 6050
+              },
+              "drift": {
+                "cousins": [
+                  0.2,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.62
+                ],
+                "more": [
+                  0.2,
+                  0.21,
+                  0.2,
+                  0.22,
+                  0.2
+                ],
+                "clones": [
+                  0.2,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "filters": [
+                  0.72,
+                  0.22,
+                  0.09,
+                  0.07
+                ],
+                "firedAt": 1,
+                "fadeRound": 3,
+                "moreFired": null,
+                "clonesFired": 1
+              }
+            },
+            "r3": {
+              "drift": {
+                "filters": [
+                  0.7,
+                  0.2,
+                  0.05,
+                  0.02
+                ],
+                "firedAt": 1,
+                "fadeRound": 3
+              }
+            }
+          }
         }
       },
       "bad": {
@@ -7814,6 +8155,347 @@
               "result": "50.0%: 30 made, 10 copied, 20 written by a hand, 5 not counted"
             }
           ]
+        },
+        "5": {
+          "stage": 5,
+          "runs": {
+            "r1": {
+              "healthy": {
+                "immune": [
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  }
+                ],
+                "snapshot": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ]
+              },
+              "mutator": {
+                "poisonAt": 6400,
+                "changes": 50,
+                "immune": {
+                  "state": "dead",
+                  "escrowAt": [
+                    6300
+                  ],
+                  "releasedAt": [],
+                  "deadAt": 6500
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ]
+              },
+              "novel": {
+                "immune": {
+                  "state": "healthy",
+                  "escrowAt": [
+                    6100
+                  ],
+                  "releasedAt": [
+                    6400
+                  ],
+                  "deadAt": null
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ],
+                "snapshot": 6050
+              },
+              "drift": {
+                "cousins": [
+                  0.2,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.62
+                ],
+                "more": [
+                  0.2,
+                  0.21,
+                  0.2,
+                  0.22,
+                  0.2
+                ],
+                "clones": [
+                  0.2,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "filters": [
+                  0.72,
+                  0.22,
+                  0.09,
+                  0.07
+                ],
+                "firedAt": 1,
+                "fadeRound": 3,
+                "moreFired": null,
+                "clonesFired": 1
+              }
+            },
+            "r2": {
+              "healthy": {
+                "immune": [
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  }
+                ],
+                "snapshot": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ]
+              },
+              "mutator": {
+                "poisonAt": 6400,
+                "changes": 50,
+                "immune": {
+                  "state": "dead",
+                  "escrowAt": [
+                    6300
+                  ],
+                  "releasedAt": [],
+                  "deadAt": 6500
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ]
+              },
+              "novel": {
+                "immune": {
+                  "state": "healthy",
+                  "escrowAt": [
+                    6100
+                  ],
+                  "releasedAt": [
+                    6400
+                  ],
+                  "deadAt": null
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ],
+                "snapshot": 6050
+              },
+              "drift": {
+                "cousins": [
+                  0.2,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.62
+                ],
+                "more": [
+                  0.2,
+                  0.21,
+                  0.2,
+                  0.22,
+                  0.2
+                ],
+                "clones": [
+                  0.2,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "filters": [
+                  0.72,
+                  0.22,
+                  0.09,
+                  0.07
+                ],
+                "firedAt": 1,
+                "fadeRound": 3,
+                "moreFired": null,
+                "clonesFired": 1
+              }
+            },
+            "p104": {
+              "healthy": {
+                "immune": [
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  },
+                  {
+                    "state": "healthy",
+                    "escrows": 0,
+                    "deadAt": null
+                  }
+                ],
+                "snapshot": [
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ]
+              },
+              "mutator": {
+                "poisonAt": 6400,
+                "changes": 50,
+                "immune": {
+                  "state": "dead",
+                  "escrowAt": [
+                    6300
+                  ],
+                  "releasedAt": [],
+                  "deadAt": 6500
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ]
+              },
+              "novel": {
+                "immune": {
+                  "state": "healthy",
+                  "escrowAt": [
+                    6100
+                  ],
+                  "releasedAt": [
+                    6400
+                  ],
+                  "deadAt": null
+                },
+                "others": [
+                  "healthy",
+                  "healthy",
+                  "healthy",
+                  "healthy"
+                ],
+                "snapshot": 6050
+              },
+              "drift": {
+                "cousins": [
+                  0.2,
+                  0.4,
+                  0.5,
+                  0.6,
+                  0.62
+                ],
+                "more": [
+                  0.2,
+                  0.21,
+                  0.2,
+                  0.22,
+                  0.2
+                ],
+                "clones": [
+                  0.2,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "filters": [
+                  0.72,
+                  0.22,
+                  0.09,
+                  0.07
+                ],
+                "firedAt": 1,
+                "fadeRound": 3,
+                "moreFired": null,
+                "clonesFired": 1
+              }
+            },
+            "r3": {
+              "drift": {
+                "filters": [
+                  0.7,
+                  0.2,
+                  0.05,
+                  0.02
+                ],
+                "firedAt": 1,
+                "fadeRound": 3
+              }
+            }
+          }
         }
       }
     }
@@ -11718,6 +12400,347 @@
             "result": "50.0%: 30 made, 10 copied, 20 written by a hand, 5 not counted"
           }
         ]
+      },
+      "5": {
+        "stage": 5,
+        "runs": {
+          "r1": {
+            "healthy": {
+              "immune": [
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                }
+              ],
+              "snapshot": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            "mutator": {
+              "poisonAt": 6400,
+              "changes": 50,
+              "immune": {
+                "state": "dead",
+                "escrowAt": [
+                  6300
+                ],
+                "releasedAt": [],
+                "deadAt": 6500
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ]
+            },
+            "novel": {
+              "immune": {
+                "state": "healthy",
+                "escrowAt": [
+                  6100
+                ],
+                "releasedAt": [
+                  6400
+                ],
+                "deadAt": null
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ],
+              "snapshot": 6050
+            },
+            "drift": {
+              "cousins": [
+                0.2,
+                0.4,
+                0.5,
+                0.6,
+                0.62
+              ],
+              "more": [
+                0.2,
+                0.21,
+                0.2,
+                0.22,
+                0.2
+              ],
+              "clones": [
+                0.2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filters": [
+                0.72,
+                0.22,
+                0.09,
+                0.07
+              ],
+              "firedAt": 1,
+              "fadeRound": 3,
+              "moreFired": null,
+              "clonesFired": 1
+            }
+          },
+          "r2": {
+            "healthy": {
+              "immune": [
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                }
+              ],
+              "snapshot": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            "mutator": {
+              "poisonAt": 6400,
+              "changes": 50,
+              "immune": {
+                "state": "dead",
+                "escrowAt": [
+                  6300
+                ],
+                "releasedAt": [],
+                "deadAt": 6500
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ]
+            },
+            "novel": {
+              "immune": {
+                "state": "healthy",
+                "escrowAt": [
+                  6100
+                ],
+                "releasedAt": [
+                  6400
+                ],
+                "deadAt": null
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ],
+              "snapshot": 6050
+            },
+            "drift": {
+              "cousins": [
+                0.2,
+                0.4,
+                0.5,
+                0.6,
+                0.62
+              ],
+              "more": [
+                0.2,
+                0.21,
+                0.2,
+                0.22,
+                0.2
+              ],
+              "clones": [
+                0.2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filters": [
+                0.72,
+                0.22,
+                0.09,
+                0.07
+              ],
+              "firedAt": 1,
+              "fadeRound": 3,
+              "moreFired": null,
+              "clonesFired": 1
+            }
+          },
+          "p104": {
+            "healthy": {
+              "immune": [
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                }
+              ],
+              "snapshot": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            "mutator": {
+              "poisonAt": 6400,
+              "changes": 50,
+              "immune": {
+                "state": "dead",
+                "escrowAt": [
+                  6300
+                ],
+                "releasedAt": [],
+                "deadAt": 6500
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ]
+            },
+            "novel": {
+              "immune": {
+                "state": "healthy",
+                "escrowAt": [
+                  6100
+                ],
+                "releasedAt": [
+                  6400
+                ],
+                "deadAt": null
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ],
+              "snapshot": 6050
+            },
+            "drift": {
+              "cousins": [
+                0.2,
+                0.4,
+                0.5,
+                0.6,
+                0.62
+              ],
+              "more": [
+                0.2,
+                0.21,
+                0.2,
+                0.22,
+                0.2
+              ],
+              "clones": [
+                0.2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filters": [
+                0.72,
+                0.22,
+                0.09,
+                0.07
+              ],
+              "firedAt": 1,
+              "fadeRound": 3,
+              "moreFired": null,
+              "clonesFired": 1
+            }
+          },
+          "r3": {
+            "drift": {
+              "filters": [
+                0.7,
+                0.2,
+                0.05,
+                0.02
+              ],
+              "firedAt": 1,
+              "fadeRound": 3
+            }
+          }
+        }
       }
     },
     "outOfLane": {
@@ -13611,6 +14634,347 @@
       },
       "4": {
         "stage": 4
+      },
+      "5": {
+        "stage": 5,
+        "runs": {
+          "r1": {
+            "healthy": {
+              "immune": [
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                }
+              ],
+              "snapshot": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            "mutator": {
+              "poisonAt": 6400,
+              "changes": 50,
+              "immune": {
+                "state": "dead",
+                "escrowAt": [
+                  6300
+                ],
+                "releasedAt": [],
+                "deadAt": 6500
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ]
+            },
+            "novel": {
+              "immune": {
+                "state": "healthy",
+                "escrowAt": [
+                  6100
+                ],
+                "releasedAt": [
+                  6400
+                ],
+                "deadAt": null
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ],
+              "snapshot": 6050
+            },
+            "drift": {
+              "cousins": [
+                0.2,
+                0.4,
+                0.5,
+                0.6,
+                0.62
+              ],
+              "more": [
+                0.2,
+                0.21,
+                0.2,
+                0.22,
+                0.2
+              ],
+              "clones": [
+                0.2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filters": [
+                0.72,
+                0.22,
+                0.09,
+                0.07
+              ],
+              "firedAt": 1,
+              "fadeRound": 3,
+              "moreFired": null,
+              "clonesFired": 1
+            }
+          },
+          "r2": {
+            "healthy": {
+              "immune": [
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                }
+              ],
+              "snapshot": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            "mutator": {
+              "poisonAt": 6400,
+              "changes": 50,
+              "immune": {
+                "state": "dead",
+                "escrowAt": [
+                  6300
+                ],
+                "releasedAt": [],
+                "deadAt": 6500
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ]
+            },
+            "novel": {
+              "immune": {
+                "state": "healthy",
+                "escrowAt": [
+                  6100
+                ],
+                "releasedAt": [
+                  6400
+                ],
+                "deadAt": null
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ],
+              "snapshot": 6050
+            },
+            "drift": {
+              "cousins": [
+                0.2,
+                0.4,
+                0.5,
+                0.6,
+                0.62
+              ],
+              "more": [
+                0.2,
+                0.21,
+                0.2,
+                0.22,
+                0.2
+              ],
+              "clones": [
+                0.2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filters": [
+                0.72,
+                0.22,
+                0.09,
+                0.07
+              ],
+              "firedAt": 1,
+              "fadeRound": 3,
+              "moreFired": null,
+              "clonesFired": 1
+            }
+          },
+          "p104": {
+            "healthy": {
+              "immune": [
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                },
+                {
+                  "state": "healthy",
+                  "escrows": 0,
+                  "deadAt": null
+                }
+              ],
+              "snapshot": [
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            "mutator": {
+              "poisonAt": 6400,
+              "changes": 50,
+              "immune": {
+                "state": "dead",
+                "escrowAt": [
+                  6300
+                ],
+                "releasedAt": [],
+                "deadAt": 6500
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ]
+            },
+            "novel": {
+              "immune": {
+                "state": "healthy",
+                "escrowAt": [
+                  6100
+                ],
+                "releasedAt": [
+                  6400
+                ],
+                "deadAt": null
+              },
+              "others": [
+                "healthy",
+                "healthy",
+                "healthy",
+                "healthy"
+              ],
+              "snapshot": 6050
+            },
+            "drift": {
+              "cousins": [
+                0.2,
+                0.4,
+                0.5,
+                0.6,
+                0.62
+              ],
+              "more": [
+                0.2,
+                0.21,
+                0.2,
+                0.22,
+                0.2
+              ],
+              "clones": [
+                0.2,
+                1,
+                1,
+                1,
+                1
+              ],
+              "filters": [
+                0.72,
+                0.22,
+                0.09,
+                0.07
+              ],
+              "firedAt": 1,
+              "fadeRound": 3,
+              "moreFired": null,
+              "clonesFired": 1
+            }
+          },
+          "r3": {
+            "drift": {
+              "filters": [
+                0.7,
+                0.2,
+                0.05,
+                0.02
+              ],
+              "firedAt": 1,
+              "fadeRound": 3
+            }
+          }
+        }
       }
     },
     "escalate": "kar"

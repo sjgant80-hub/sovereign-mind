@@ -8,14 +8,15 @@ import { verdicts as one } from './claims-1.mjs';
 import { verdicts as two } from './claims-2.mjs';
 import { verdicts as three } from './claims-3.mjs';
 import { verdicts as four } from './claims-4.mjs';
+import { verdicts as five } from './claims-5.mjs';
 
 const get = (o, ...ks) => { let x = o; for (const k of ks) { try { x = x == null ? undefined : x[k]; } catch { return undefined; } } return x; };
-export const STAGES = [[1, one], [2, two], [3, three], [4, four]];
+export const STAGES = [[1, one], [2, two], [3, three], [4, four], [5, five]];
 
 // the runs the page reads: stage 4's corrected runs for stages 1 to 3 once stage 4 has run, the sealed runs before
 export function view(runs) {
   const fixed = get(runs, 4, 'stage') === 4 ? get(runs, 4, 'corrected') : null;
-  return fixed ? { 1: fixed[1], 2: fixed[2], 3: fixed[3], 4: get(runs, 4) } : runs;
+  return fixed ? { ...runs, 1: fixed[1], 2: fixed[2], 3: fixed[3] } : runs;
 }
 
 export function verdicts(runs) {

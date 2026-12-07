@@ -23,6 +23,8 @@ jobs:
         run: if [ -f data/run-3.json ]; then node scripts/run-3.mjs --check; else echo 'stage 3 has not been run'; fi
       - name: stage 4, the correction, made again byte for byte (once made)
         run: if [ -f data/run-4.json ]; then node scripts/run-4.mjs --check; else echo 'stage 4 has not been run'; fi
+      - name: stage 5, organ 2, made again byte for byte (once made)
+        run: if [ -f data/run-5.json ]; then node scripts/run-5.mjs --check; else echo 'stage 5 has not been run'; fi
       - name: the committed gate record lists every gated file, each CLEAN
         run: node scripts/gates.mjs --record
       - name: the gated files, for the mutation gate below

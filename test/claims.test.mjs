@@ -6,8 +6,8 @@ import { good, trend, edit } from './fixtures/stage-1.mjs';
 import { good2, edit2, lesion } from './fixtures/stage-2.mjs';
 import { good3 } from './fixtures/stage-3.mjs';
 
-const IDS = ['L1', 'L2', 'L3', 'L4', 'F1', 'F2', 'F3', 'F4', 'P1', 'P2', 'P3', 'U1', 'U2', 'A1', 'A2', 'A3', 'A4', 'M1', 'M2', 'M3', 'Z1', 'Z2', 'K1', 'K2'];
-const THREE = IDS.slice(13, 22).map(() => null), FOUR = [null, null];
+const IDS = ['L1', 'L2', 'L3', 'L4', 'F1', 'F2', 'F3', 'F4', 'P1', 'P2', 'P3', 'U1', 'U2', 'A1', 'A2', 'A3', 'A4', 'M1', 'M2', 'M3', 'Z1', 'Z2', 'K1', 'K2', 'I1', 'I2', 'I3', 'I3b', 'I4'];
+const THREE = IDS.slice(13, 22).map(() => null), FOUR = [null, null, null, null, null, null, null];
 const ONE = IDS.slice(0, 8);
 
 test('with no run every claim is pending, in stage order', () => {
@@ -15,7 +15,7 @@ test('with no run every claim is pending, in stage order', () => {
     const v = verdicts(runs);
     assert.deepEqual(v.map((x) => x.id), IDS); for (const x of v) assert.equal(x.pass, null);
   }
-  assert.deepEqual(STAGES.map((s) => s[0]), [1, 2, 3, 4]);
+  assert.deepEqual(STAGES.map((s) => s[0]), [1, 2, 3, 4, 5]);
   assert.ok('verdicts' in K && 'receipts' in K && 'STAGES' in K);
 });
 
@@ -94,4 +94,10 @@ test('receipts read the corrected runs once stage 4 has run', () => {
   const sealed = { 1: edit((r) => { r.runs.p104.field.internalTrend.cousins = trend(4, 1); }), 2: good2() };
   assert.equal(receipts(sealed)[1].was, '−75%');
   assert.equal(receipts({ ...sealed, 4: four({ 1: good(), 2: good2(), 3: good3() }) })[1].was, '−25%');
+});
+
+test('view keeps every later stage beside the corrected ones', () => {
+  const later = { stage: 5, runs: {} };
+  const v = view({ 1: good(), 2: good2(), 3: good3(), 4: { stage: 4, corrected: { 1: good(), 2: good2(), 3: good3() } }, 5: later });
+  assert.equal(v[5], later); assert.equal(v[4].stage, 4);
 });

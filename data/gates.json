@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 457,
- "killed": 457,
+ "total": 573,
+ "killed": 573,
  "clean": true,
  "files": {
   "src/field.mjs": {
@@ -115,6 +115,36 @@
   "src/claims-4.mjs": {
    "total": 14,
    "killed": 14,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/immune.mjs": {
+   "total": 24,
+   "killed": 24,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/escrow.mjs": {
+   "total": 5,
+   "killed": 5,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/drift-monitor.mjs": {
+   "total": 8,
+   "killed": 8,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/run5.mjs": {
+   "total": 41,
+   "killed": 41,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/claims-5.mjs": {
+   "total": 38,
+   "killed": 38,
    "ignored": 0,
    "clean": true
   }
