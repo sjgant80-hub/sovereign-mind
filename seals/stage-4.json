@@ -1,0 +1,22 @@
+{
+ "v": "sovereign-mind-seal/1",
+ "stage": 4,
+ "note": "every file that can change this stage's result, frozen before its run",
+ "files": {
+  "claims/stage-4.md": "ef6680598f5e41b58e809314497fe750b501cb01cc4e9d417ad22b0efc4306a4",
+  "src/records.mjs": "f778d6a175badc456c74dd7f0be7af5d1834dbaadd0123c562d30b053851ac8b",
+  "src/run4.mjs": "199eb3f216a419042ed61ab990277eca3ef927a7a049156441c93899d519f3e5",
+  "src/claims-4.mjs": "cb9c258204962b861aae3f1d46bb8ac6352a06922f03675905c3152958ce5be8",
+  "scripts/run-4.mjs": "0a087b0577914c962432f91e67549adf37ce98fc9a60898cdf34b2c0ec71f359",
+  "src/run.mjs": "4c02e04d4c5f8ba36b92170b45e41560e61e93da1698e1239415cea7f414efe1",
+  "src/run2.mjs": "5aa63dc91a44bedad8d833af274279f950ea6f18af64a2ee72cdb85af0ee584d",
+  "src/run3.mjs": "df95753f628ff64b5e7e5b79d0f0af88e3d738fb0dcffdaf844c7f5da38af4ef",
+  "src/claims-1.mjs": "64eeb8da73b0092ffb72eebc5201dc7224de8f3ffc6cce550b5332dfc7245154",
+  "src/claims-2.mjs": "4eae92a82c4171b4632d4426fe1747e2f1b37871bbafa3fad831c30cf18e2ae9",
+  "src/claims-3.mjs": "e1bc027595ec8ae0b5bd67e5af5a4cb76cb80509cb6916832a097ced004534a2",
+  "data/run-3-inputs.json": "09eb264b49979798b91e24e73fa08a60440237e94bd58c27bdf6ddf5f8ef94dd",
+  "data/run-1.json": "d5cade4c7db1ca211571b2dc3c6eb1acb4248d808871c1d2160ff1a5484593d8",
+  "data/run-2.json": "64ac8ba91c8c69c81ecbae8382826bd704e90a530c1a5c78229a7ff4ebb56432",
+  "data/run-3.json": "fd8075565398c3a08297fd37277fa90fd280394aa87b46b73dd5ab1727a8703f"
+ }
+}

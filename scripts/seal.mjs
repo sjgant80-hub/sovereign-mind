@@ -31,6 +31,11 @@ export const STAGES = {
     'data/sizing/204/500/sizing.json',
     'data/sizing/204/700/sizing.json',
   ],
+  4: [
+    'claims/stage-4.md', 'src/records.mjs', 'src/run4.mjs', 'src/claims-4.mjs', 'scripts/run-4.mjs',
+    'src/run.mjs', 'src/run2.mjs', 'src/run3.mjs', 'src/claims-1.mjs', 'src/claims-2.mjs', 'src/claims-3.mjs', 'data/run-3-inputs.json',
+    'data/run-1.json', 'data/run-2.json', 'data/run-3.json',
+  ],
 };
 // holds(sealFile) → the files that no longer have the bytes the seal froze (an empty list when it holds)
 export function holds(file) {

@@ -7,16 +7,29 @@
 import { verdicts as one } from './claims-1.mjs';
 import { verdicts as two } from './claims-2.mjs';
 import { verdicts as three } from './claims-3.mjs';
+import { verdicts as four } from './claims-4.mjs';
 
 const get = (o, ...ks) => { let x = o; for (const k of ks) { try { x = x == null ? undefined : x[k]; } catch { return undefined; } } return x; };
-export const STAGES = [[1, one], [2, two], [3, three]];
+export const STAGES = [[1, one], [2, two], [3, three], [4, four]];
 
-export function verdicts(runs) {
-  return STAGES.flatMap(([n, judge]) => judge(get(runs, n)));
+// the runs the page reads: stage 4's corrected runs for stages 1 to 3 once stage 4 has run, the sealed runs before
+export function view(runs) {
+  const fixed = get(runs, 4, 'stage') === 4 ? get(runs, 4, 'corrected') : null;
+  return fixed ? { 1: fixed[1], 2: fixed[2], 3: fixed[3], 4: get(runs, 4) } : runs;
 }
 
-export function receipts(runs) {
-  const out = [];
+export function verdicts(runs) {
+  const now = view(runs), sealed = now === runs ? null : runs;
+  return STAGES.flatMap(([n, judge]) => {
+    const live = judge(get(now, n));
+    if (!sealed) return live;
+    const first = judge(get(sealed, n));
+    return live.map((v, i) => (first[i].pass !== v.pass || first[i].result !== v.result ? { ...v, first: { pass: first[i].pass, result: first[i].result } } : v));
+  });
+}
+
+export function receipts(sealed) {
+  const out = [], runs = view(sealed);
   if (get(runs, 1, 'stage') === 1) {
     const on = get(runs, 1, 'runs', 'r2', 'collapse', 'cousins', 'rounds', 0), off = get(runs, 1, 'runs', 'r2', 'collapse', 'gateOff', 'rounds', 0);
     if (on && off) out.push({ was: `${(100 * (1 - off.precision)).toFixed(1)}%`, now: `${(100 * (1 - on.precision)).toFixed(1)}%`, label: "wrong answers let into shared memory: gate off, then the estate's gate on (run 2)", src: 'data/run-1.json' });
@@ -32,4 +45,4 @@ export function receipts(runs) {
   return out;
 }
 
-export default { STAGES, verdicts, receipts };
+export default { STAGES, view, verdicts, receipts };
