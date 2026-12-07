@@ -1,0 +1,13 @@
+{
+ "v": "sovereign-mind-provenance/1",
+ "note": "the record stage 5 adds once it exists, copied byte for byte from genesis-seed; the hash is the sha256 of the bytes as committed there",
+ "source": "https://github.com/sjgant80-hub/genesis-seed",
+ "commit": "5056ebaf436d82abb87b9174309c2728dce31688",
+ "files": {
+  "data/genesis/r3/record.json": {
+   "from": "data/round3/record.json",
+   "what": "genesis round 3, the grounded gate: sealed before drand round 6707015, dot 2040047892, run once on Kaggle",
+   "sha256": "2571e1a47d8c7e15825b9d83d1230fb2ccab2f925284457153d36a68765971cc"
+  }
+ }
+}

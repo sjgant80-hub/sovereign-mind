@@ -389,6 +389,130 @@
     "moreFired": null,
     "clonesFired": 1
    }
+  },
+  "r3": {
+   "healthy": {
+    "immune": [
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 1,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     }
+    ],
+    "snapshot": [
+     347,
+     138,
+     null,
+     941,
+     224
+    ]
+   },
+   "mutator": {
+    "poisonAt": 6908,
+    "changes": 89,
+    "immune": {
+     "state": "dead",
+     "escrowAt": [
+      6456
+     ],
+     "releasedAt": [],
+     "deadAt": 7372,
+     "baseline": {
+      "mean": 1.3703807651817386,
+      "sd": 0.30970155223642726,
+      "wrong": 0.06412825651302605
+     }
+    },
+    "others": [
+     "healthy",
+     "healthy",
+     "healthy",
+     "healthy"
+    ],
+    "spore": {
+     "before": 1,
+     "applied": 0,
+     "discarded": 16,
+     "after": 72
+    }
+   },
+   "novel": {
+    "immune": {
+     "state": "healthy",
+     "escrowAt": [
+      3876
+     ],
+     "releasedAt": [
+      4062
+     ],
+     "deadAt": null,
+     "baseline": {
+      "mean": 1.7091588170053,
+      "sd": 0.2633665994324165,
+      "wrong": 0.1402805611222445
+     }
+    },
+    "others": [
+     "healthy",
+     "healthy",
+     "healthy",
+     "healthy"
+    ],
+    "snapshot": 941
+   },
+   "drift": {
+    "cousins": [
+     0.26575028636884307,
+     0.4688473520249221,
+     0.6448979591836734,
+     0.6797235023041475,
+     0.7344497607655502
+    ],
+    "more": [
+     0.26575028636884307,
+     0.2677496991576414,
+     0.2632794457274827,
+     0.25742574257425743,
+     0.2625272331154684
+    ],
+    "clones": [
+     0.26575028636884307,
+     1,
+     1,
+     1,
+     1
+    ],
+    "filters": [
+     0.728021978021978,
+     0.25125628140703515,
+     0.09782608695652174,
+     0.049723756906077346
+    ],
+    "firedAt": 1,
+    "fadeRound": 3,
+    "moreFired": null,
+    "clonesFired": 1
+   }
   }
  },
  "seal": "6bad017d9b28623481c5e375effa3a11b11185edf0ba83005ee3ab6866abbb8b"
