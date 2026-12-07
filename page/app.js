@@ -1,31 +1,207 @@
-// app.js — the page. The kernels above it are this build's gated code, inlined byte for byte; the house kit draws.
-// Every number it writes is worked out here from the stages' runs (data/run-1.json, ...) by src/claims.mjs. With no run, it says "sealing now".
+// app.js — the page. The kernels above it are this build's gated code (and the gate and hash it reads with), inlined
+// byte for byte; the house kit draws. Every number it writes is worked out here from the stages' recorded runs
+// (data/run-1.json, data/run-2.json) by the kernels. With no run, a tile says "sealing now".
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const SEALING = '<span class="tag gd">sealing now</span>';
-const S = { run: null, verdicts: [], crystal: null };
+const PROXY = '<span class="tag off">proxy</span>';
+const NAMES = { r1: 'sealed run 1', r2: 'sealed run 2', p104: 'practice 104' };
+const S = { run: null, verdicts: [], crystal: null, sel: 'r2', gates: null, wage: null, tick: 0 };
+const pct = (x, d = 1) => `${(100 * x).toFixed(d)}%`;
+const f3 = (x) => Number(x).toFixed(3);
+const signed = (x) => (x > 0 ? `+${x}` : `${x}`);
+const at = (o, ...ks) => ks.reduce((x, k) => (x == null ? undefined : x[k]), o);
+
+// a small line chart: each series a list of numbers over the rounds, drawn in the same box
+function spark(series, colours) {
+  const all = series.flat().filter((x) => Number.isFinite(x));
+  if (!all.length) return '';
+  const lo = Math.min(...all), hi = Math.max(...all), span = hi - lo || 1;
+  const line = (xs) => xs.map((y, i) => `${((i / Math.max(1, xs.length - 1)) * 96 + 2).toFixed(1)},${(38 - ((y - lo) / span) * 34).toFixed(1)}`).join(' ');
+  return `<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">${series.map((xs, i) => `<polyline points="${line(xs)}" fill="none" stroke="${colours[i]}" stroke-width="1.6" vector-effect="non-scaling-stroke"/>`).join('')}</svg>`;
+}
+const tile = (title, big, text, extra = '', cls = '') => `<div class="tile"><h4>${title}</h4><div class="big ${cls}">${big}</div>${extra}<p>${text}</p></div>`;
+const sealing = (title, text) => tile(`${esc(title)} ${SEALING}`, '—', esc(text), '', 'gold');
+
+function tiles(name) {
+  const a = at(S.run, 1, 'runs', name), b = at(S.run, 2, 'runs', name);
+  const later = [sealing('Assembly index', 'Stage 3.'), sealing('Capability frontier', 'Stage 3.'), sealing('Closure ratio', 'Stage 3.')];
+  if (!a) return [sealing('The panel', 'Stage 1 has not been run.'), ...later].join('');
+  const on = a.collapse.cousins.rounds, off = a.collapse.gateOff.rounds[0], first = on[0];
+  const fc = a.field.cousins, fm = a.field.more, wt = a.field.worldTrend.cousins, it = a.field.internalTrend.cousins;
+  const alarms = fc.flatMap((x) => x.alarms.map((i) => `mind ${i} at round ${x.round}`)).concat(fm.filter((x) => x.round > 0).flatMap((x) => x.alarms.map((i) => `mind ${i} (more steps) at round ${x.round}`)));
+  const bad = first.precision < 0.5;
+  const out = [
+    tile('Ignition · round 1', pct(first.ignitionRate), `of 4,000 sums let in; ${pct(first.precision)} right.`, spark([on.map((x) => x.ignitionRate), on.map((x) => x.precision)], ['#49e8c8', '#ffcf6a']), bad ? 'red' : ''),
+    tile('Wrong in memory', pct(1 - first.precision), `of what got in. Gate off: ${pct(1 - off.precision)}.`, '', bad ? 'red' : ''),
+    tile(`Collapse margin ${PROXY}`, f3(first.meanMargin), `the winner's lead. Binding cut: ${f3(a.deals.maxMargin)} at most.`),
+    tile(`Free energy · world ${PROXY}`, `${wt.first.toFixed(2)} → ${wt.last.toFixed(2)}`, `bits at the right answers. Memory cut: → ${fm[fm.length - 1].world.toFixed(2)}.`, spark([fc.map((x) => x.world), fm.map((x) => x.world)], ['#49e8c8', '#6f8698']), wt.dropShare < 0.1 ? 'red' : ''),
+    tile(`Free energy · itself ${PROXY}`, `${it.first.toFixed(2)} → ${it.last.toFixed(2)}`, `bits at each other. Coupling → ${f3(fc[fc.length - 1].coupling)}.`, spark([fc.map((x) => x.internal)], ['#ffcf6a'])),
+    tile('Immune alarm', String(alarms.length), alarms.length ? `fires; first on ${esc(alarms[0])}. Free energy, per mind.` : 'silent: no mind sat 1 bit above the rest.'),
+    tile('Latency', `${a.collapse.cousins.latency.meanFirstRound.toFixed(2)}`, `rounds to first entry; ${a.collapse.cousins.latency.never.toLocaleString('en-GB')} never.`),
+  ];
+  if (b) {
+    const p = b.phi, l = b.lock.cousins, s = b.same;
+    const red = name !== 'p104' && (p.phi < 10 || !(p.p < 0.01));
+    out.push(
+      tile(`Lesion reading ${PROXY}`, signed(p.phi), name === 'p104' ? `${p.whole} right bound, ${p.bestCount} cut; coupling ${f3(b.raw.intact)} vs ${f3(b.raw.cut)}.` : `of 1,000: ${p.whole} vs best cut ${p.bestCount}, p ${p.p.toExponential(1)}.`, '', red ? 'red' : ''),
+      tile('Lock-in', `${l.dissolved} of ${l.wrongFirst.toLocaleString('en-GB')}`, `wrong in memory put right.`, '', l.wrongFirst && l.dissolved / l.wrongFirst < 0.25 ? 'red' : ''),
+      tile('Same mistakes', `${f3(s.cousins.first.rate)} → ${f3(s.cousins.last.rate)}`, `mistakes shared. Memory cut: ${f3(s.more.last.rate)}.`, '', s.cousins.last.rate - s.cousins.first.rate >= 0.1 ? 'red' : ''),
+    );
+  } else out.push(sealing('Lesion reading', 'Stage 2 has not been run.'));
+  return out.concat(later).join('');
+}
+
+function stream(name) {
+  const rows = at(S.run, 1, 'runs', name, 'collapse', 'cousins', 'stream');
+  if (!Array.isArray(rows) || !rows.length) return 'The ledger has no rows yet.';
+  const show = Array.from({ length: Math.min(3, rows.length) }, (_, i) => rows[(S.tick + i) % rows.length]);
+  return `<span class="no">ledger · ${esc(NAMES[name])} · row · held · winner · votes · margin · coupling · gate · code · hash</span><br>` + show.map((r) => `<span class="${r.ignited ? (r.verified ? 'ig' : 'bad') : 'no'}">${esc(r.t.padEnd(5))} · ${r.candidates_superposed} · ${esc(String(r.winner ?? '—').padStart(4))} · ${r.support}/5 · ${r.agreement_margin.toFixed(2)} · ${r.field_coupling_at_t.toFixed(3)} · ${r.ignited ? 'IGNITED' : 'held'} · ${r.verified ? 'right' : 'WRONG'} · ${esc(r.hash.slice(0, 10))}</span>`).join('<br>');
+}
+
+const ROLE = {
+  'src/field.mjs': 'The field: free energy, coupling, the alarm',
+  'src/collapse.mjs': 'The collapse ledger and ignition',
+  'src/run.mjs': 'Stage 1\'s runner',
+  'src/claims-1.mjs': 'Stage 1\'s claims',
+  'src/phi.mjs': 'The lesion meter',
+  'src/lockin.mjs': 'The lock-in meter',
+  'src/run2.mjs': 'Stage 2\'s runner',
+  'src/claims-2.mjs': 'Stage 2\'s claims',
+  'src/cost.mjs': 'The buyer\'s numbers',
+  'src/claims.mjs': 'Every stage, and the receipts',
+  'genome/cell.mjs': 'The estate genome\'s birth check',
+};
+function organs() {
+  const files = at(S.gates, 'files');
+  if (!files) return `<div class="srow gold"><div class="d">—</div><div class="nm"><b>The gate record</b>${SEALING}</div></div>`;
+  return Object.entries(files).map(([f, g]) => `<div class="srow"><div class="d">${g.killed}/${g.total}</div><div class="nm"><b>${esc(ROLE[f] || f)}</b>${g.clean ? '<span class="tag cy">clean</span>' : '<span class="tag rd">not clean</span>'}</div></div>`).join('')
+    + '<div class="srow"><div class="d">gate</div><div class="nm"><b>The estate\'s own gate, read, never re-written</b><span class="tag off">from genesis-seed</span></div></div>';
+}
+
+function axes() {
+  const one = at(S.run, 1, 'runs'), two = at(S.run, 2, 'runs');
+  if (!one || !two) return 'Sealing now.';
+  const r = (b, m, s, tag) => `<div class="axis"><div><b>${b}</b></div><div class="m">${m}</div><div><span>${s}</span> ${tag}</div></div>`;
+  const off = (one.r2.collapse.gateOff.rounds[0]), on = one.r2.collapse.cousins.rounds[0];
+  const fires = ['r1', 'r2', 'p104'].reduce((n, k) => n + one[k].field.cousins.reduce((a, x) => a + x.alarms.length, 0) + one[k].field.more.filter((x) => x.round > 0).reduce((a, x) => a + x.alarms.length, 0), 0);
+  const stuck = two.r1.lock.cousins.stuck + two.r2.lock.cousins.stuck, wrong = two.r1.lock.cousins.wrongFirst + two.r2.lock.cousins.wrongFirst;
+  const red = S.verdicts.filter((v) => v.pass === false).length, all = S.verdicts.filter((v) => v.pass !== null).length;
+  return [
+    r('Diversity of error', `same mistakes ${f3(two.r2.same.cousins.first.rate)} → ${f3(two.r2.same.cousins.last.rate)} (run 2)`, 'The loop spent the diversity a vote needs.', '<span class="tag rd">refuted here</span>'),
+    r('Never confidently wrong', `alarm ${fires} fires; ${wrong - stuck} of ${wrong} put right`, 'The alarm finds the weak mind; agreed errors stay.', '<span class="tag gd">half</span>'),
+    r('Data sovereignty', 'not measured by this suite', 'The one-way seam is its own organ, unmeasured.', '<span class="tag off">not measured</span>'),
+    r('Compounding memory', `${stuck} of ${wrong} wrong answers stuck`, 'Memory compounds the wrong answers too.', '<span class="tag rd">refuted here</span>'),
+    r('Economics', `best part +${two.r1.phi.phi} (run 1), ${signed(two.r2.phi.phi)} (run 2)`, 'Significant once; not on the dot nobody chose.', '<span class="tag gd">half</span>'),
+    r('Provable trust', `${all} sealed first, ${red} failed and kept`, 'The process wins this, not the intelligence.', '<span class="tag cy">shown</span>'),
+  ].join('');
+}
+
+function costOut() {
+  const minds = Number($('minds').value), spend = Number($('spend').value), minutes = Number($('minutes').value);
+  const o = COST.others({ spend, minds }), k = COST.keptWrong(at(S.run, 1), 'r2'), lead = at(S.run, 2, 'runs');
+  if (!o || !k || !lead) return 'Sealing now.';
+  const rv = S.wage ? COST.review({ avoided: k.avoided, minutes, wage: S.wage }) : null;
+  return `${minds - 1} of your ${minds} models cost ${Math.round(o.amount).toLocaleString('en-GB')} a month and bought ${signed(lead.r1.phi.phi)} and ${signed(lead.r2.phi.phi)} of 1,000 over the best one. Per 10,000 answers the gate kept out ${k.avoided.toLocaleString('en-GB')} wrong`
+    + (rv ? `: ${rv.hours.toFixed(1)} hours to find by hand, $${Math.round(rv.dollars).toLocaleString('en-GB')} at $${S.wage} an hour (BLS).` : '.');
+}
 
 function render() {
   S.verdicts = CLAIMS.verdicts(S.run);
   const rc = CLAIMS.receipts(S.run);
-  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/run-1.json">receipt: the recorded run ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. ${SEALING}</div></div>`;
-  $('claimStack').innerHTML = S.verdicts.map((v) => `<div class="srow ${v.pass === false ? 'red' : v.pass === null ? 'gold' : ''}"><div class="d">${v.id}</div><div class="nm"><b>${esc(v.name)}</b><span>${esc(v.result)}</span>${v.pass === true ? '<span class="tag cy">pass</span>' : v.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
+  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n">${r.was ? `<span class="was">${esc(r.was)}</span><span class="arrow">→</span>` : ''}<span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="${esc(r.src)}">receipt: the recorded run ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. ${SEALING}</div></div>`;
+  $('claimStack').innerHTML = S.verdicts.map((v) => `<div class="srow ${v.pass === false ? 'red' : v.pass === null ? 'gold' : ''}"><div class="d">${v.id}</div><div class="nm"><b>${esc(v.name)}</b>${v.pass === false ? `<span>${esc(v.result)}</span>` : ''}${v.pass === true ? '<span class="tag cy">pass</span>' : v.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
   const n = (p) => S.verdicts.filter((v) => v.pass === p).length;
-  $('facet').innerHTML = S.run ? `${n(true)} claims passed · ${n(false)} failed and kept · point at a face` : 'Sealing now · the gold faces are its claims';
+  $('facet').innerHTML = S.run ? `${n(true)} claims passed · ${n(false)} failed and kept · ${n(null)} sealing · point at a face` : 'Sealing now · the gold faces are its claims';
+  $('tiles').innerHTML = tiles(S.sel);
+  $('stream').innerHTML = stream(S.sel);
+  $('organs').innerHTML = organs();
+  $('fullResults').innerHTML = S.verdicts.map((v) => `<p><b>${v.id} · ${esc(v.name)}.</b> Bar: ${esc(v.bar)}. Result: ${esc(v.result)}.</p>`).join('');
+  $('axes').innerHTML = axes();
+  $('costOut').innerHTML = esc(costOut());
+  for (const [id, k] of [['pickR1', 'r1'], ['pickR2', 'r2'], ['pickP104', 'p104']]) $(id).setAttribute?.('aria-pressed', String(S.sel === k));
   if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (S.verdicts[i] ? (S.verdicts[i].pass === true ? 1 : S.verdicts[i].pass === false ? 3 : 2) : 0)));
 }
+function pick(k) { S.sel = k; S.tick = 0; render(); }
 function rejudge() {
   const again = CLAIMS.verdicts(S.run);
-  $('rejudgeOut').innerHTML = S.run ? `<span class="pass">Judged again here.</span> ${again.map((v) => `${v.id} ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL' : 'pending'}`).join(', ')}` : 'There is no recorded run yet: every claim is pending.';
+  $('rederiveOut').innerHTML = S.run ? `<span class="pass">Judged again here.</span> ${again.map((v) => `${v.id} ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL' : 'pending'}`).join(', ')}` : 'There is no recorded run yet: every claim is pending.';
 }
+
+// rederive: a worker imports this site's own gated files (the same bytes CI ran), downloads the three sealed records,
+// makes both stages' runs again and compares each with the committed file, byte for byte
+function rederive() {
+  const out = $('rederiveOut');
+  if (typeof Worker !== 'function' || typeof Blob !== 'function') { out.textContent = 'This browser cannot run a worker. On a computer: node scripts/run-1.mjs --check.'; return; }
+  const base = new URL('.', location.href).href;
+  const src = `import { stageOne, RUNS } from '${base}src/run.mjs'; import { stageTwo } from '${base}src/run2.mjs'; import * as genesis from '${base}vendor/genesis/genesis.mjs'; import { sha256 } from '${base}vendor/sha256/sha256.mjs';
+const text = async (p) => { const r = await fetch('${base}' + p, { cache: 'no-store' }); if (!r.ok) throw new Error(p + ' answered ' + r.status); return r.text(); };
+onmessage = async () => { try {
+  postMessage({ say: 'Reading the three sealed records (7 MB)…' }); const recs = {}; for (const n of RUNS) recs[n] = JSON.parse(await text('data/genesis/' + n + '/record.json'));
+  postMessage({ say: 'Stage 1: 144,000 ledger rows, 600 binding-cut deals, the field…' }); const one = { ...stageOne(recs, genesis, sha256), seal: sha256(await text('seals/stage-1.json')) };
+  postMessage({ say: 'Stage 2: the lesion and lock-in meters…' }); const two = { ...stageTwo(recs, genesis), seal: sha256(await text('seals/stage-2.json')) };
+  postMessage({ done: true, one: JSON.stringify(one, null, 1) + '\\n' === await text('data/run-1.json'), two: JSON.stringify(two, null, 1) + '\\n' === await text('data/run-2.json') });
+} catch (e) { postMessage({ error: String((e && e.message) || e) }); } };`;
+  const started = Date.now();
+  let w;
+  try { w = new Worker(URL.createObjectURL(new Blob([src], { type: 'text/javascript' })), { type: 'module' }); } catch (e) { out.textContent = `The worker would not start: ${e.message}`; return; }
+  $('rederive').disabled = true;
+  w.onmessage = (m) => {
+    const d = m.data || {};
+    if (d.say) { out.textContent = d.say; return; }
+    $('rederive').disabled = false; w.terminate();
+    if (d.error) { out.innerHTML = `<span class="bad">Stopped:</span> ${esc(d.error)}`; return; }
+    const secs = Math.round((Date.now() - started) / 1000);
+    out.innerHTML = `${d.one ? '<span class="pass">Stage 1 made again here: byte for byte the published run.</span>' : '<span class="bad">Stage 1 made again here DIFFERS from the published run.</span>'} ${d.two ? '<span class="pass">Stage 2 too.</span>' : '<span class="bad">Stage 2 DIFFERS.</span>'} (${secs} s, on your machine)`;
+  };
+  w.onerror = (e) => { $('rederive').disabled = false; out.textContent = `The worker failed: ${e.message || 'this browser may not run module workers'}.`; };
+  w.postMessage('go');
+}
+
+// trace: one real row of round 1, made again from the raw replies with the inlined kernels, checked against the ledger
+async function trace() {
+  const out = $('traceOut'), q = Number($('traceQ').value), name = S.sel;
+  const rows = at(S.run, 1, 'runs', name, 'collapse', 'cousins', 'stream');
+  if (!Number.isInteger(q) || q < 0 || q > 39) { out.textContent = 'Pick a question from 0 to 39: the page carries the first 40 rows of round 1.'; return; }
+  if (!Array.isArray(rows) || !rows[q]) { out.textContent = 'The ledger has no rows yet.'; return; }
+  out.textContent = `Fetching the ${NAMES[name]} record…`;
+  const rec = await getJSON(`data/genesis/${name}/record.json`);
+  if (!rec) { out.textContent = 'The record did not load.'; return; }
+  const t = RUN.truths(GENESIS, rec), pool = rec.arms.cousins[0].pool, replies = pool.map((l) => l[q]), answers = replies.map(GENESIS.read);
+  const field = FIELD.reading(pool.map((l) => l.map(GENESIS.read)), t.pool, RUN.SPACE);
+  const e = COLLAPSE.event({ replies, quorum: rec.genome.loop.quorum, truth: t.pool[q], coupling: Math.min(1, Math.max(0, field.couplingByQ[q])), gate: { vote: GENESIS.vote, read: GENESIS.read }, t: [1, q] });
+  const terms = FIELD.cousinTerms(answers, RUN.SPACE);
+  const chain = COLLAPSE.ledger(rows.slice(0, q + 1).map(({ prev, hash, ...r }) => r), SHA.sha256);
+  const row = rows[q], same = COLLAPSE.FIELDS.filter((f) => f !== 'prev' && f !== 'hash').every((f) => e.row[f] === row[f]);
+  const [x, y] = GENESIS.problems(rec.genome).pool[q];
+  out.textContent = [
+    `${NAMES[name]}, loop round 1, pool question ${q}: ${x} + ${y} = ${x + y}, written units first as ${t.pool[q]}`,
+    `the five replies: ${replies.map((r) => JSON.stringify(String(r).split('\n')[0])).join('  ')}`,
+    `the gate (most-written, kept at ${rec.genome.loop.quorum} of 5): winner ${e.row.winner ?? 'none'}, support ${e.row.support}, runner-up ${e.row.runner_up}, margin ${e.row.agreement_margin.toFixed(2)}`,
+    `ignited into memory: ${e.row.ignited ? 'yes' : 'no'} (the record's kept list says ${rec.arms.cousins[0].kept.includes(q) ? 'kept' : 'not kept'}); code's check: ${e.row.verified ? 'right' : 'WRONG'}`,
+    `each mind's surprise at the other four (bits): ${terms.map((b) => b.toFixed(2)).join(', ')} → coupling at this instant ${e.row.field_coupling_at_t.toFixed(3)}`,
+    `this row made again here ${same ? 'matches the ledger field for field' : 'DIFFERS from the ledger'}; its hash, chained from row 0, ${chain[q].hash === row.hash ? 'matches' : 'DIFFERS'}: ${row.hash.slice(0, 24)}…`,
+  ].join('\n');
+}
+
 const ready = (async () => {
   const published = await getJSON('data/published.json');
   S.run = published && Array.isArray(published.runs) && published.runs.length ? Object.fromEntries(await Promise.all(published.runs.map(async (n) => [n, await getJSON(`data/run-${n}.json`)]))) : null;   // asked for only when on file
+  S.gates = await getJSON('data/gates.json');
+  S.wage = COST.wage(await getJSON('costs/bls-oews-compliance-officers.json'));
   render();
+  $('pickR1').addEventListener('click', () => pick('r1'));
+  $('pickR2').addEventListener('click', () => pick('r2'));
+  $('pickP104').addEventListener('click', () => pick('p104'));
+  $('rederive').addEventListener('click', rederive);
   $('rejudge').addEventListener('click', rejudge);
+  $('trace').addEventListener('click', trace);
+  $('cost').addEventListener('click', () => { $('costOut').innerHTML = esc(costOut()); });
   S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const v = S.verdicts[i]; if (v) $('facet').innerHTML = `<b>${v.id} ${esc(v.name)}</b> · ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL, kept' : 'sealing now'} · ${esc(v.result)}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
+  // the ledger scrolls by, a row at a time, unless the visitor asked for less motion
+  if (typeof window.matchMedia === 'function' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => { S.tick++; $('stream').innerHTML = stream(S.sel); }, 1400);
 })();
-window.__build = { ready, S, render, rejudge };
+window.__build = { ready, S, render, rejudge, pick, trace, costOut };

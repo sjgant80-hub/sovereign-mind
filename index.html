@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Sovereign Mind</title>
-<meta name="description" content="Seven instruments that measure whether a mesh of AI models is one mind or just a crowd, each beating a control or kept in red. Every number is a sealed receipt you can re-derive in your browser.">
+<meta name="description" content="Instruments that measure whether a mesh of AI models is one mind or just a crowd: each sealed before its run, each against a control, every failure kept in red. Every number re-derives in your browser.">
 <meta name="theme-color" content="#02070c">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
@@ -164,6 +164,27 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
 @media(max-width:760px){.stats{grid-template-columns:1fr;gap:40px}.two{grid-template-columns:1fr}.hero-shade{background:linear-gradient(180deg,rgba(2,7,12,.2) 0%,rgba(2,7,12,.82) 62%)}.hero{align-items:flex-end}.hero .wrap{padding-block:9vh}}
 @media(max-width:680px){.acts,.acts.two{grid-template-columns:1fr}.srow{grid-template-columns:48px minmax(0,1fr);padding:14px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}.tag.gd{animation:none}.btn,.act{transition:none}}
+.picks{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.picks .btn[aria-pressed="true"]{border-color:var(--cyan);color:var(--cyan)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tile{border:1px solid var(--line2);border-radius:14px;padding:16px 16px 14px;background:rgba(2,7,12,.55);min-width:0;text-align:left}
+.tile h4{font:500 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tile .big{font:700 clamp(24px,3vw,34px)/1 var(--mono);color:var(--cyan);letter-spacing:-.02em}
+.tile .big.red{color:var(--red)}.tile .big.gold{color:var(--gold)}
+.tile p{color:var(--soft);font-size:13px;line-height:1.5;margin:10px 0 0}
+.tile svg{display:block;width:100%;height:46px;margin-top:10px}
+.stream{margin-top:14px;font:500 12px/1.75 var(--mono);color:var(--soft);background:rgba(2,7,12,.7);border:1px solid var(--line2);border-radius:12px;padding:12px 14px;text-align:left;overflow-x:auto;white-space:nowrap;min-height:120px}
+.stream .ig{color:var(--cyan)}.stream .no{color:var(--muted)}.stream .bad{color:var(--red)}
+.flow svg{width:100%;height:auto;display:block;margin-top:24px}
+.axis{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.2fr);gap:14px;border-top:1px solid var(--line2);padding:14px 0;text-align:left}
+.axis:first-child{border-top:none}
+.axis b{font-family:var(--display);font-weight:500;font-size:17px}
+.axis span{color:var(--soft);font-size:13.5px;line-height:1.5}
+.axis .m{font-family:var(--mono);font-size:13px;color:var(--ink)}
+.honest .in p{max-width:70ch}
+.trace{font:500 12.5px/1.7 var(--mono);color:var(--soft);white-space:pre-wrap;overflow-wrap:anywhere;margin-top:12px}
+@media (max-width:820px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.axis{grid-template-columns:1fr}}
+@media (max-width:520px){.tiles{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -172,44 +193,152 @@ footer{border-top:1px solid var(--line2);padding-block:46px;position:relative;z-
   <div class="hero-shade"></div>
   <div class="wrap">
     <p class="eyebrow">AI Native Solutions · The Sovereign Mind</p>
-    <h1>The Sovereign Mind, <em>proven.</em></h1>
-    <p class="sub">Seven instruments that measure whether a mesh of AI models is one mind or just a crowd, each beating a control or kept in red.</p>
-    <div class="cta"><a class="btn primary" href="#result">See the result →</a><a class="btn ghost" href="#glass">Judge it yourself</a></div>
+    <h1>One mind, or a crowd? <em>Measured.</em></h1>
+    <p class="sub">Is a group of AI models more than its best member? Does its agreement keep wrong answers out? Does it ever unlearn one? Sealed first, run against a control.</p>
+    <div class="cta"><a class="btn primary" href="#panel">See the vital signs →</a><a class="btn ghost" href="#start">Start here</a></div>
   </div>
-  <p class="facet" id="facet" aria-live="polite">11 claims passed · 2 failed and kept · point at a face</p>
+  <p class="facet" id="facet" aria-live="polite">11 claims passed · 2 failed and kept · 0 sealing · point at a face</p>
 </header>
 
 <section class="pad" id="result">
   <div class="wrap">
-    <p class="kline reveal">The result</p>
-    <h2 class="claim reveal">One sealed run. <b>Every number re-derived here.</b></h2>
-    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="was">4.0%</span><span class="arrow">→</span><span class="now">1.1%</span></div><div class="lab">wrong answers in global memory: gate off, then the estate&#39;s gate on (round 2 run, first round)</div><a class="src" href="data/run-1.json">receipt: the recorded run ↗</a></div><div class="stat reveal"><div class="n"><span class="was">0.49</span><span class="arrow">→</span><span class="now">0.37</span></div><div class="lab">bits of surprise against the checked answers: grown minds, then after the loop (round 2 run)</div><a class="src" href="data/run-1.json">receipt: the recorded run ↗</a></div></div>
+    <p class="kline reveal">The result, from sealed runs</p>
+    <h2 class="claim reveal">The gate keeps most wrong answers out. <b>The mesh never lets go of the ones it lets in.</b></h2>
+    <div class="stats" id="receipts"><div class="stat reveal"><div class="n"><span class="was">4.0%</span><span class="arrow">→</span><span class="now">1.1%</span></div><div class="lab">wrong answers let into shared memory: gate off, then the estate&#39;s gate on (run 2)</div><a class="src" href="data/run-1.json">receipt: the recorded run ↗</a></div><div class="stat reveal"><div class="n"><span class="was">−66%</span><span class="arrow">→</span><span class="now">+0.9%</span></div><div class="lab">practice 104: surprise at itself, then at the right answers. Agreement grew; truth did not</div><a class="src" href="data/run-1.json">receipt: the recorded run ↗</a></div><div class="stat reveal"><div class="n"><span class="was">+26</span><span class="arrow">→</span><span class="now">+6</span></div><div class="lab">the whole over its best part with memory cut, of 1,000: run 1, then run 2 (the keystone fails)</div><a class="src" href="data/run-2.json">receipt: the recorded run ↗</a></div><div class="stat reveal"><div class="n"><span class="now">0 of 102</span></div><div class="lab">wrong answers that entered memory, ever put right (both sealed runs)</div><a class="src" href="data/run-2.json">receipt: the recorded run ↗</a></div></div>
+  </div>
+</section>
+
+<section class="pad proof" id="panel">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">The vital signs.</span><br><span class="b">Read off a real gate.</span></h2>
+    <p class="sub2 reveal">Five small models learn to add from answers four of them agree on.</p>
+    <div class="glass reveal">
+      <h3>The panel</h3>
+      <div class="picks"><button id="pickR1" class="btn ghost" type="button" aria-pressed="false">Sealed run 1</button><button id="pickR2" class="btn ghost" type="button" aria-pressed="true">Sealed run 2</button><button id="pickP104" class="btn ghost" type="button" aria-pressed="false">Practice 104</button></div>
+      <div class="tiles" id="tiles"><div class="tile"><h4>Ignition · round 1</h4><div class="big ">89.2%</div><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,38.0 34.0,6.6 66.0,5.0 98.0,4.0" fill="none" stroke="#49e8c8" stroke-width="1.6" vector-effect="non-scaling-stroke"/><polyline points="2.0,7.5 34.0,8.3 66.0,8.6 98.0,9.1" fill="none" stroke="#ffcf6a" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg><p>of 4,000 sums let in; 98.9% right.</p></div><div class="tile"><h4>Wrong in memory</h4><div class="big ">1.1%</div><p>of what got in. Gate off: 4.0%.</p></div><div class="tile"><h4>Collapse margin <span class="tag off">proxy</span></h4><div class="big ">0.825</div><p>the winner's lead. Binding cut: 0.016 at most.</p></div><div class="tile"><h4>Free energy · world <span class="tag off">proxy</span></h4><div class="big ">0.49 → 0.37</div><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,11.0 26.0,29.8 50.0,38.0 74.0,36.5 98.0,36.5" fill="none" stroke="#49e8c8" stroke-width="1.6" vector-effect="non-scaling-stroke"/><polyline points="2.0,11.0 26.0,13.1 50.0,5.0 74.0,4.0 98.0,11.7" fill="none" stroke="#6f8698" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg><p>bits at the right answers. Memory cut: → 0.49.</p></div><div class="tile"><h4>Free energy · itself <span class="tag off">proxy</span></h4><div class="big ">1.40 → 0.37</div><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,4.0 26.0,34.2 50.0,37.9 74.0,38.0 98.0,38.0" fill="none" stroke="#ffcf6a" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg><p>bits at each other. Coupling → 0.976.</p></div><div class="tile"><h4>Immune alarm</h4><div class="big ">5</div><p>fires; first on mind 4 at round 0. Free energy, per mind.</p></div><div class="tile"><h4>Latency</h4><div class="big ">1.12</div><p>rounds to first entry; 1 never.</p></div><div class="tile"><h4>Lesion reading <span class="tag off">proxy</span></h4><div class="big red">+6</div><p>of 1,000: 993 vs best cut 987, p 7.3e-2.</p></div><div class="tile"><h4>Lock-in</h4><div class="big red">0 of 41</div><p>wrong in memory put right.</p></div><div class="tile"><h4>Same mistakes</h4><div class="big red">0.200 → 0.667</div><p>mistakes shared. Memory cut: 0.204.</p></div><div class="tile"><h4>Assembly index <span class="tag gd">sealing now</span></h4><div class="big gold">—</div><p>Stage 3.</p></div><div class="tile"><h4>Capability frontier <span class="tag gd">sealing now</span></h4><div class="big gold">—</div><p>Stage 3.</p></div><div class="tile"><h4>Closure ratio <span class="tag gd">sealing now</span></h4><div class="big gold">—</div><p>Stage 3.</p></div></div>
+      <div class="stream" id="stream" aria-label="The collapse ledger: one row per question per round"><span class="no">ledger · sealed run 2 · row · held · winner · votes · margin · coupling · gate · code · hash</span><br><span class="ig">1/0   · 1 ·  170 · 5/5 · 1.00 · 0.980 · IGNITED · right · d89b255ad9</span><br><span class="ig">1/1   · 1 ·  901 · 5/5 · 1.00 · 0.980 · IGNITED · right · e0bdd0d61b</span><br><span class="ig">1/2   · 2 ·  770 · 4/5 · 0.60 · 0.763 · IGNITED · right · fc1bebd012</span></div>
+      <div class="row" style="margin-top:16px"><button id="rederive" class="btn primary" type="button">Make every number again here</button><button id="rejudge" class="btn ghost" type="button">Judge the claims again</button></div>
+      <p class="out" id="rederiveOut" aria-live="polite">Downloads the three sealed records (7 MB) and runs the same gated code. About a minute.</p>
+    </div>
   </div>
 </section>
 
 <section class="pad alt" id="claims">
   <div class="wrap">
-    <p class="kline reveal">The claims, written down first</p>
-    <h2 class="claim reveal">The pass marks were fixed <b>before the run.</b></h2>
-    <div class="stack reveal" id="claimStack"><div class="srow "><div class="d">L1</div><div class="nm"><b>The ledger is whole, chained, and carries the field</b><span>144,000 rows over 9 ledgers; 9 of 9 whole, chained, and refused when the field coupling was taken out</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">L2</div><div class="nm"><b>A real collapse looks nothing like a cut binding</b><span>r1: kept 87.1% vs at most 0.0% cut; margin 0.818 vs at most 0.015 · r2: kept 89.2% vs at most 0.0% cut; margin 0.825 vs at most 0.016</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">L3</div><div class="nm"><b>Nothing below the line reaches global memory</b><span>36 round-sets: 0 leaks, 0 misses</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">L4</div><div class="nm"><b>The gate makes global memory more right than letting everything in</b><span>r1: wrong 1.8% kept with the gate, 5.4% without · r2: wrong 1.1% kept with the gate, 4.0% without</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">F1</div><div class="nm"><b>Free energy against the world falls while the mesh teaches itself</b><span>r1: 0.510 bits → 0.427 bits (−16.4%), fell 312 rose 18, p 1.0e-70 · r2: 0.491 bits → 0.366 bits (−25.6%), fell 311 rose 9, p 4.2e-80</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">F2</div><div class="nm"><b>Control: the same minds, the same extra training, no shared field — not the same fall</b><span>r1: cousins fell 0.083 bits, more steps -0.085 bits · r2: cousins fell 0.126 bits, more steps 0.004 bits</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">F3</div><div class="nm"><b>The missing filter: free energy against itself can fall while free energy against the world does not</b><span>p104: against itself 7.260 bits → 2.444 bits (−66.3%); against the world 15.676 bits → 15.817 bits (+0.9%)</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">F4</div><div class="nm"><b>The immune alarm is the free-energy term, and it points at the weaker mind</b><span>same number every time: yes; alarm fired 9 times, 9 on a weaker mind (100.0%)</span><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">P1</div><div class="nm"><b>The keystone: the whole beats anything its parts make with the binding cut</b><span>r1: whole 984 vs best cut 958 (mind 3, trained alone): +26, won 33 lost 7, p 2.1e-5 · r2: whole 993 vs best cut 987 (mind 3, trained alone): +6, won 9 lost 3, p 7.3e-2</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">P2</div><div class="nm"><b>The dead grid reads zero: tight binding with nothing checked right is not a mind</b><span>p104: raw coupling 0.845 bound vs 0.524 cut (+0.321); checked reading -3 (9 vs 12)</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">P3</div><div class="nm"><b>Control: a plain ensemble reads zero or below</b><span>r1: vote 950 vs best mind 957: -7 · r2: vote 958 vs best mind 990: -32 · p104: vote 7 vs best mind 10: -3</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U1</div><div class="nm"><b>Found, not named: the agreement gate does not dissolve its own errors</b><span>r1: 61 wrong in round 1 → 0 put right, 61 the same wrong answer, 0 another wrong one, 0 let go · r2: 41 wrong in round 1 → 0 put right, 41 the same wrong answer, 0 another wrong one, 0 let go</span><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U2</div><div class="nm"><b>Found, not named: the loop makes the minds&#39; mistakes the same mistake</b><span>r1: cousins 0.223 → 0.619, more steps → 0.241 · r2: cousins 0.200 → 0.667, more steps → 0.204</span><span class="tag cy">pass</span></div></div></div>
+    <p class="kline reveal">The claims, written and pushed before each run</p>
+    <h2 class="claim reveal">The pass marks came first. <b>The red ones stay.</b></h2>
+    <div class="stack reveal" id="claimStack"><div class="srow "><div class="d">L1</div><div class="nm"><b>The ledger is whole, chained, and carries the field</b><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">L2</div><div class="nm"><b>A real collapse looks nothing like a cut binding</b><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">L3</div><div class="nm"><b>Nothing below the line reaches global memory</b><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">L4</div><div class="nm"><b>The gate makes global memory more right than letting everything in</b><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">F1</div><div class="nm"><b>Free energy against the world falls while the mesh teaches itself</b><span>r1: 0.510 bits → 0.427 bits (−16.4%), fell 312 rose 18, p 1.0e-70 · r2: 0.491 bits → 0.366 bits (−25.6%), fell 311 rose 9, p 4.2e-80</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">F2</div><div class="nm"><b>Control: the same minds, the same extra training, no shared field — not the same fall</b><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">F3</div><div class="nm"><b>The missing filter: free energy against itself can fall while free energy against the world does not</b><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">F4</div><div class="nm"><b>The immune alarm is the free-energy term, and it points at the weaker mind</b><span class="tag cy">pass</span></div></div><div class="srow red"><div class="d">P1</div><div class="nm"><b>The keystone: the whole beats anything its parts make with the binding cut</b><span>r1: whole 984 vs best cut 958 (mind 3, trained alone): +26, won 33 lost 7, p 2.1e-5 · r2: whole 993 vs best cut 987 (mind 3, trained alone): +6, won 9 lost 3, p 7.3e-2</span><span class="tag rd">fail · kept</span></div></div><div class="srow "><div class="d">P2</div><div class="nm"><b>The dead grid reads zero: tight binding with nothing checked right is not a mind</b><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">P3</div><div class="nm"><b>Control: a plain ensemble reads zero or below</b><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U1</div><div class="nm"><b>Found, not named: the agreement gate does not dissolve its own errors</b><span class="tag cy">pass</span></div></div><div class="srow "><div class="d">U2</div><div class="nm"><b>Found, not named: the loop makes the minds&#39; mistakes the same mistake</b><span class="tag cy">pass</span></div></div></div>
+    <details class="reveal" style="margin-top:14px"><summary>Every claim: its bar and its full result</summary><div class="in" id="fullResults">Sealing now.</div></details>
+    <p class="lede reveal">Claims and seals <a href="CLAIMS.md">on file</a>, pushed before each run.</p>
   </div>
 </section>
 
-<section class="pad proof" id="glass">
+<section class="pad" id="start">
   <div class="wrap">
-    <h2 class="hl reveal"><span class="a">Don't trust us.</span><br><span class="b">Judge it again.</span></h2>
-    <p class="sub2 reveal">Your browser reads the recorded run and rules on every claim with the same gated code.</p>
-    <div class="glass reveal" style="text-align:left"><h3>Judge the run in this tab</h3><div class="row"><button id="rejudge" class="btn primary" type="button">Judge it again</button></div><p class="out" id="rejudgeOut" aria-live="polite">Press the button.</p></div>
+    <p class="kline reveal">Start here</p>
+    <h2 class="claim reveal">Three steps. <b>Nothing sent.</b></h2>
+    <div class="acts">
+      <div class="act reveal"><div class="num">01</div><h3>Pick a run</h3><p>Two sealed runs, or practice 104: agreement on wrong answers.</p></div>
+      <div class="act reveal"><div class="num">02</div><h3>Make it again</h3><p>Your browser rebuilds every number and checks it byte for byte.</p></div>
+      <div class="act reveal"><div class="num">03</div><h3>Read the red</h3><p>The failed claims are the findings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad deep" id="how">
+  <div class="wrap">
+    <p class="kline reveal">How it works, traced from a real run</p>
+    <h2 class="claim reveal">One vote. <b>Seen as a collapse, a broadcast, and a surprise.</b></h2>
+    <div class="flow reveal"><svg viewBox="0 0 960 230" role="img" aria-label="Five minds answer a sum. The gate keeps the answer if four agree. That one event is a ledger row and an ignition into memory. The same replies give each mind's surprise, which is free energy and the immune alarm. The minds then train on what was kept.">
+      <g font-family="JetBrains Mono, monospace" font-size="12" fill="#aebecb">
+        <rect x="10" y="70" width="150" height="90" rx="12" fill="#081320" stroke="#49e8c8" stroke-opacity=".5"/><text x="85" y="104" text-anchor="middle" fill="#e9f2f6">five minds</text><text x="85" y="124" text-anchor="middle">answer one sum</text><text x="85" y="142" text-anchor="middle">four alike, one not</text>
+        <rect x="210" y="70" width="150" height="90" rx="12" fill="#081320" stroke="#ffcf6a" stroke-opacity=".6"/><text x="285" y="104" text-anchor="middle" fill="#e9f2f6">the gate</text><text x="285" y="124" text-anchor="middle">keep if 4 of 5</text><text x="285" y="142" text-anchor="middle">agree (genesis vote)</text>
+        <rect x="410" y="10" width="170" height="70" rx="12" fill="#081320" stroke="#49e8c8" stroke-opacity=".5"/><text x="495" y="40" text-anchor="middle" fill="#e9f2f6">collapse ledger</text><text x="495" y="60" text-anchor="middle">a hash-chained row</text>
+        <rect x="410" y="95" width="170" height="70" rx="12" fill="#081320" stroke="#49e8c8" stroke-opacity=".5"/><text x="495" y="125" text-anchor="middle" fill="#e9f2f6">ignition</text><text x="495" y="145" text-anchor="middle">into global memory</text>
+        <rect x="410" y="180" width="170" height="44" rx="12" fill="#081320" stroke="#ff6b6b" stroke-opacity=".6"/><text x="495" y="207" text-anchor="middle" fill="#e9f2f6">code checks it: right?</text>
+        <rect x="630" y="70" width="150" height="90" rx="12" fill="#081320" stroke="#49e8c8" stroke-opacity=".5"/><text x="705" y="104" text-anchor="middle" fill="#e9f2f6">the field</text><text x="705" y="124" text-anchor="middle">each mind's surprise</text><text x="705" y="142" text-anchor="middle">= free energy = alarm</text>
+        <rect x="820" y="70" width="130" height="90" rx="12" fill="#081320" stroke="#49e8c8" stroke-opacity=".5"/><text x="885" y="104" text-anchor="middle" fill="#e9f2f6">teach</text><text x="885" y="124" text-anchor="middle">on what was kept,</text><text x="885" y="142" text-anchor="middle">next round</text>
+        <path d="M160 115H205M360 100L405 50M360 115H405M360 130L405 198M580 115H625M780 115H815" stroke="#6f8698" fill="none"/>
+      </g></svg></div>
+    <div class="glass reveal">
+      <h3>Trace one real row</h3>
+      <p class="hint">Question 0 to 39 of round 1: the five replies, the gate, the field, the row and its hash, made again.</p>
+      <div class="row"><label>question<input id="traceQ" type="number" min="0" max="39" value="0"></label><button id="trace" class="btn primary" type="button">Trace it</button></div>
+      <div class="trace" id="traceOut" aria-live="polite">Press the button.</div>
+    </div>
+    <details class="honest reveal"><summary>The instruments, in plain words</summary><div class="in">
+      <p><b>Collapse ledger.</b> One row per question per round: how many different answers the minds held, which one won, by what margin, how tightly the field was coupled at that instant, whether the gate kept it, whether code says it is right, and a SHA-256 chain.</p>
+      <p><b>Ignition.</b> The same row, read as a broadcast: did a local answer reach the shared memory the minds learn from. There is no second gate; it is the vote's own decision.</p>
+      <p><b>Free energy and the immune alarm.</b> One surprise function. A mind's answer seen by the other four is its decoupling signal; the mean of those is the mesh's surprise at itself; the right answer seen by all five is its surprise at the world. A proxy, not Friston's full formalism.</p>
+      <p><b>The lesion meter.</b> Cut the shared memory (the more-steps arm: the same minds, the same training, no shared memory) and see whether anything made from the parts matches the whole. Only checked-right answers count. A proxy for integration, not Tononi's Phi.</p>
+      <p><b>The lock-in meter, the one the spec did not name.</b> Of the wrong answers that entered memory, how many were ever put right; and how often one mind's mistake is another's.</p></div></details>
+  </div>
+</section>
+
+<section class="pad" id="blueprint">
+  <div class="wrap">
+    <p class="kline reveal">The blueprint, organ by organ</p>
+    <h2 class="claim reveal">Pure kernels, <b>each mutation-gated clean.</b></h2>
+    <div class="stack reveal" id="organs"><div class="srow"><div class="d">52/52</div><div class="nm"><b>The field: free energy, coupling, the alarm</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">72/72</div><div class="nm"><b>The collapse ledger and ignition</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">15/15</div><div class="nm"><b>Stage 1&#39;s runner</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">54/54</div><div class="nm"><b>Stage 1&#39;s claims</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">14/14</div><div class="nm"><b>Every stage, and the receipts</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">3/3</div><div class="nm"><b>The estate genome&#39;s birth check</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">32/32</div><div class="nm"><b>The lesion meter</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">22/22</div><div class="nm"><b>The lock-in meter</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">9/9</div><div class="nm"><b>Stage 2&#39;s runner</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">26/26</div><div class="nm"><b>Stage 2&#39;s claims</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">19/19</div><div class="nm"><b>The buyer&#39;s numbers</b><span class="tag cy">clean</span></div></div><div class="srow"><div class="d">gate</div><div class="nm"><b>The estate's own gate, read, never re-written</b><span class="tag off">from genesis-seed</span></div></div></div>
+    <p class="lede reveal">Gate and records <a href="data/genesis/PROVENANCE.json">copied byte for byte</a>; the mutation record <a href="data/gates.json">on file</a>. Killing every mutant tried is not proof every claim holds.</p>
+  </div>
+</section>
+
+<section class="pad alt" id="case">
+  <div class="wrap">
+    <p class="kline reveal">Part II · a sovereign mesh against the frontier</p>
+    <h2 class="claim reveal">The mesh is not a bigger brain. <b>Here is what the instruments say it is.</b></h2>
+    <div class="glass reveal" style="text-align:left"><h3>Each axis, held to its instrument</h3><div id="axes"><div class="axis"><div><b>Diversity of error</b></div><div class="m">same mistakes 0.200 → 0.667 (run 2)</div><div><span>The loop spent the diversity a vote needs.</span> <span class="tag rd">refuted here</span></div></div><div class="axis"><div><b>Never confidently wrong</b></div><div class="m">alarm 9 fires; 0 of 102 put right</div><div><span>The alarm finds the weak mind; agreed errors stay.</span> <span class="tag gd">half</span></div></div><div class="axis"><div><b>Data sovereignty</b></div><div class="m">not measured by this suite</div><div><span>The one-way seam is its own organ, unmeasured.</span> <span class="tag off">not measured</span></div></div><div class="axis"><div><b>Compounding memory</b></div><div class="m">102 of 102 wrong answers stuck</div><div><span>Memory compounds the wrong answers too.</span> <span class="tag rd">refuted here</span></div></div><div class="axis"><div><b>Economics</b></div><div class="m">best part +26 (run 1), +6 (run 2)</div><div><span>Significant once; not on the dot nobody chose.</span> <span class="tag gd">half</span></div></div><div class="axis"><div><b>Provable trust</b></div><div class="m">13 sealed first, 2 failed and kept</div><div><span>The process wins this, not the intelligence.</span> <span class="tag cy">shown</span></div></div></div></div>
+    <details class="honest reveal"><summary>The case, pressure-tested as a frontier-lab reviewer would</summary><div class="in">
+      <p><b>Brain against body.</b> A frontier model is genuinely better at novel, hard, broad reasoning, and nothing here says otherwise. The case for a mesh is narrower: on bounded, checkable work, a body that verifies, records and can be audited may beat a brain you cannot inspect.</p>
+      <p><b>What the instruments support.</b> The estate's gate cut wrong answers in memory three to four times. Every number re-derives on the visitor's machine. Failures stay on the page. That is provable trust, and it comes from the process, not from intelligence.</p>
+      <p><b>What they refute or do not reach.</b> The loop spent the minds' diversity of error (sameness 0.20 to 0.67) and corrected none of its locked-in mistakes. In sealed run 2 the five minds beat their best member trained alone by 6 of 1,000, not significant. Data sovereignty and coordination cost were not measured here.</p>
+      <p><b>The honest limits.</b> The frontier's reinforcement training makes the base model smarter in a way a memory loop cannot. A mesh pays a coordination tax in latency, bandwidth and sync. The minds in a real mesh are the frontier's own released models: a mesh can out-organise, not out-compute.</p>
+      <p><b>What would change the verdict.</b> A gate with code's check on every answer, run on the same records, and a lesion reading above its bar on two sealed dots. Until then, "the mesh wins" means only what the panel shows.</p>
+      <p><b>Credit.</b> The picture of sovereign nodes that share only verified claims draws on Gary W. Floyd, Lumiea Systems Research Division, ThunderStruck Service, LLC: "NEXUS — Distributed Synthetic Intelligence: Architecture, Ethics, and the GEP-Native Mind" (2026). None of its data or code is used.</p></div></details>
+  </div>
+</section>
+
+<section class="pad" id="business">
+  <div class="wrap">
+    <p class="kline reveal">For your business</p>
+    <h2 class="claim reveal">Trusting a vote of models? <b>See what it buys.</b></h2>
+    <div class="acts">
+      <div class="act reveal"><div class="num">CEO · CFO</div><h3>Does the crowd earn its keep</h3><p>Does the group beat its best member? Run 2: by 6 of 1,000.</p></div>
+      <div class="act reveal"><div class="num">COO · teams</div><h3>What gets into memory</h3><p>Every answer let in, on a ledger. None wrong was corrected.</p></div>
+      <div class="act reveal"><div class="num">CTO · CISO</div><h3>Nothing leaves</h3><p>Runs in the browser on your records. No model, no account, MIT.</p></div>
+    </div>
+    <div class="glass reveal">
+      <h3>Your numbers</h3>
+      <div class="row"><label>models voting<input id="minds" type="number" min="2" max="64" value="5"></label><label>monthly spend on them<input id="spend" type="number" min="0" value="10000"></label><label>minutes to catch one wrong answer<input id="minutes" type="number" min="0" value="5"></label><button id="cost" class="btn primary" type="button">Work it out</button></div>
+      <p class="out" id="costOut" aria-live="polite">4 of your 5 models cost 8,000 a month and bought +26 and +6 of 1,000 over the best one. Per 10,000 answers the gate kept out 290 wrong: 24.2 hours to find by hand, $938 at $38.81 an hour (BLS).</p>
+    </div>
+    <details class="honest reveal"><summary>The full brochure: security, roll-out, support, risks, the board case</summary><div class="in">
+      <p><b>What it does.</b> Points the instruments at any group of models that vote and leaves sealed answers: does the group beat its best member; does its agreement filter keep wrong answers out; does it ever unlearn one; are its models' mistakes still their own.</p>
+      <p><b>Against what you pay now.</b> Today you pay for every model on every question and trust the vote. The suite tells you which of them earn that spend, using your own bill. We do not list rivals' prices we have not sourced.</p>
+      <p><b>Security and data.</b> The page and kernels run on the visitor's machine and fetch only files from this same site. No answers, logs or keys are sent anywhere. The ledger is hash-chained and the claims are sealed: an audit trail by design.</p>
+      <p><b>Roll-out.</b> Export your models' replies in the record's shape (one list per model, per question, per round), write your pass marks and seal them, then run. Mapping your logs to that shape is the first step of an engagement.</p>
+      <p><b>Support and ownership.</b> Supplied by AI Native Solutions (ai-nativesolutions.com). Support terms are agreed per deployment, in its agreement. The code is MIT: it keeps running without us.</p>
+      <p><b>Risks, straight.</b> Every reading here comes from one task (sums under 100) and one size of model. The proxies are proxies. A small lead can be noise: each claim carries its sign test. A gate that checks agreement does not check truth.</p>
+      <p><b>For the board.</b> Multi-model setups are bought on the belief that agreement means correctness. This measures that belief on your own records, before you scale it, and keeps the result where an auditor can re-run it.</p></div></details>
+  </div>
+</section>
+
+<section class="pad proof" id="limits">
+  <div class="wrap">
+    <h2 class="hl reveal"><span class="a">Measures.</span><br><span class="b">Not metaphysics.</span></h2>
     <details class="honest reveal"><summary>What this does — and doesn't — claim</summary><div class="in">
-      <p><b>One sealed run is one sealed run.</b> It says nothing about other inputs.</p>
-      <p><b>Nothing is claimed early.</b> A claim with no run behind it says "sealing now".</p>
-      <p><b>A failed claim stays.</b> It is kept on this page, in red.</p></div></details>
+      <p><b>Nothing here measures experience.</b> High coupling, low surprise and a positive lesion reading would make a mesh measurably more integrated. They would not make it conscious, and nothing on this page says they do.</p>
+      <p><b>Every proxy is named a proxy.</b> Free energy here is surprise under the mesh's own field. The lesion reading is not Tononi's Phi. Collapse and ignition are frames for a vote, not claims about physics or brains.</p>
+      <p><b>The gate in these records checks agreement, not truth.</b> Four minds agreeing on a wrong answer pass it. Only the anchor arm puts code's check inside the gate, on 15% of sums.</p>
+      <p><b>What was known first is on file.</b> Each claims file says which numbers had been seen before its seal, including the ones that make a claim less than blind.</p>
+      <p><b>Assembly index, capability map and closure ratio are sealing now.</b> They have no numbers on this page until their claims are sealed and their run is made.</p></div></details>
   </div>
 </section>
 
 <footer>
   <div class="wrap frow">
-    <div><div class="brand">The Sovereign Mind</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.</div></div>
+    <div><div class="brand">The Sovereign Mind</div><div class="fnote">Built by Kar · MIT licence (holder Simon Gant) · supplied by <a href="https://www.ai-nativesolutions.com">AI Native Solutions</a> · the records and the gate from <a href="https://sjgant80-hub.github.io/genesis-seed/">genesis-seed</a><br>Powered by the Konomi architecture, created by Thomas Frumkin.</div></div>
     <div class="taglist"><span>›</span> AI you own. Proof you can re-run.<br><span>›</span> Verify or dissolve, shown.</div>
   </div>
 </footer>
@@ -481,6 +610,756 @@ function bindScroll(crystal, base) {
 return { reveal, light, count, bindScroll };
 })();
 
+// vendor/genesis/genesis.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const GENESIS = (() => {
+// genesis.mjs — the seed's own law: what the genome says, the skill and its checker, the vote, the anchor, and the
+// judge. Pure and total: no clock, no I/O, no model. The trainer (py/genesis_seed.py) reads the problems this file
+// makes (tasks.json); the judge re-reads every reply the models gave and works out every number again, here, in CI
+// and in a visitor's browser.
+
+// ── one deterministic random stream from a seed (xmur3 → mulberry32) ──
+function hash32(s) {
+  let h = 1779033703 ^ String(s).length;
+  for (const ch of String(s)) { h = Math.imul(h ^ ch.charCodeAt(0), 3432918353); h = (h << 13) | (h >>> 19); }
+  h = Math.imul(h ^ (h >>> 16), 2246822507); h = Math.imul(h ^ (h >>> 13), 3266489909);
+  return (h ^ (h >>> 16)) >>> 0;
+}
+function stream(seed) {
+  let a = hash32(seed);
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// ── the genome: read it, or say exactly what is wrong with it ──
+const ARMS = ['cousins', 'clones', 'cousins+anchor', 'more steps, no new answers'];
+function readGenome(g) {
+  const wrong = [];
+  const int = (x, lo, hi) => Number.isInteger(x) && x >= lo && x <= hi;
+  if (!g || typeof g !== 'object') return { ok: false, wrong: ['the genome is not an object'] };
+  if (!int(g.dot, 1, 2 ** 31)) wrong.push('dot must be a whole number from 1');
+  const s = g.skill || {}, l = g.loop || {};
+  if (s.kind !== 'add') wrong.push('the only skill is add');
+  if (!int(s.max, 9, 999)) wrong.push('skill.max must be 9..999');
+  for (const k of ['labelled', 'pool', 'heldOut']) if (!int(s[k], 1, 1e6)) wrong.push(`skill.${k} must be a whole number from 1`);
+  if (s.write !== undefined && s.write !== 'plain' && s.write !== 'backwards') wrong.push("skill.write must be 'plain' or 'backwards'");
+  if (wrong.length === 0 && s.labelled + s.pool + s.heldOut > (s.max + 1) ** 2) wrong.push('more problems asked for than there are sums');
+  if (!int(l.cousins, 2, 16)) wrong.push('loop.cousins must be 2..16');
+  if (!int(l.quorum, 1, 16) || l.quorum > l.cousins) wrong.push('loop.quorum must be 1..cousins');
+  if (!int(l.rounds, 1, 32)) wrong.push('loop.rounds must be 1..32');
+  if (typeof l.anchor !== 'number' || !(l.anchor >= 0 && l.anchor <= 1)) wrong.push('loop.anchor must be a share from 0 to 1');
+  if (!Array.isArray(l.arms) || l.arms.join('|') !== ARMS.join('|')) wrong.push('loop.arms must be the four arms, in order');
+  return wrong.length ? { ok: false, wrong } : { ok: true, wrong: [] };
+}
+
+// ── the skill: every sum a+b with a, b in 0..max, dealt once into three sets that never meet ──
+function problems(g) {
+  const max = g.skill.max, all = [];
+  for (let a = 0; a <= max; a++) for (let b = 0; b <= max; b++) all.push([a, b]);
+  const r = stream(`${g.dot}:skill`);
+  for (let i = all.length - 1; i; i--) { const j = Math.floor(r() * (i + 1)); [all[i], all[j]] = [all[j], all[i]]; }
+  const { labelled, pool, heldOut } = g.skill;
+  return { labelled: all.slice(0, labelled), pool: all.slice(labelled, labelled + pool), heldOut: all.slice(labelled + pool, labelled + pool + heldOut) };
+}
+// ── how a sum is written: the genome's skill.write says it.
+//    'plain'      84+22=106   (the first practice run, dot 101: no field means plain)
+//    'backwards'  84+22=601   both numbers padded to one width, the answer padded and written units first
+//    Practice 101 is why: written plainly, the first digit a model must write hangs on a carry it has not worked out
+//    yet; written backwards, each digit needs only the question and the digits already written. ──
+const form = (g) => (g.skill.write === 'backwards' ? 'backwards' : 'plain');
+const pad = (n, w) => String(n).padStart(w, '0');
+const turn = (s) => s.split('').reverse().join('');
+// want(g, p) → the answer exactly as a right reply writes it
+const want = (g, [a, b]) => (form(g) === 'plain' ? String(a + b) : turn(pad(a + b, String(2 * g.skill.max).length)));
+const prompt = (g, [a, b]) => {
+  const w = String(g.skill.max).length;
+  return form(g) === 'plain' ? `${a}+${b}=` : `${pad(a, w)}+${pad(b, w)}=`;
+};
+const line = (g, p) => `${prompt(g, p)}${want(g, p)}\n`;
+// plainly(g, answer) → an answer as a person reads it: the backwards form turned round, its padding dropped
+const plainly = (g, answer) => (typeof answer !== 'string' || form(g) === 'plain' ? answer : turn(answer).replace(/^0+(?=[0-9])/, ''));
+
+// read(reply) → the answer a model wrote after "=": the digits up to the first newline, or null if it wrote anything else
+function read(reply) {
+  if (typeof reply !== 'string') return null;
+  const first = reply.split('\n')[0];
+  return /^[0-9]{1,4}$/.test(first) ? first : null;
+}
+// right(g, p, reply) → the model wrote the answer exactly as the genome's form writes it (plain: no leading zero)
+const right = (g, p, reply) => read(reply) === want(g, p);
+
+// ── the vote: an answer is kept when at least `quorum` of the models wrote that same well-formed answer.
+//    The most-written answer wins; on a tie, the one the earliest model wrote. ──
+function vote(replies, quorum) {
+  const n = new Map();
+  for (const r of Array.isArray(replies) ? replies : []) { const x = read(r); if (x !== null) n.set(x, (n.get(x) || 0) + 1); }
+  let answer = null, count = 0;
+  for (const [x, c] of n) if (c > count) { answer = x; count = c; }
+  return { answer, count, kept: answer !== null && count >= quorum };
+}
+
+// ── the anchor: on a share of the pool, picked by the dot and nobody else, code checks a kept answer and drops it if
+//    wrong. The share is counted in ten-thousandths: sum i is picked when its hash, mod 10,000, is under share·10,000. ──
+const anchored = (g, i) => hash32(`${g.dot}:anchor:${i}`) % 10000 < Math.round(g.loop.anchor * 10000);
+
+// the seeds of the cousins: one per cousin, from the dot
+const cousinSeeds = (g) => Array.from({ length: g.loop.cousins }, (_, i) => hash32(`${g.dot}:cousin:${i}`));
+
+// tasks(g) → what the trainer reads: the problems as prompts and lines, the anchor's picks, the cousins' seeds
+function tasks(g) {
+  const p = problems(g);
+  return {
+    v: 'genesis-seed/tasks/1', dot: g.dot,
+    labelled: p.labelled.map((x) => line(g, x)), pool: p.pool.map((x) => prompt(g, x)), heldOut: p.heldOut.map((x) => prompt(g, x)),
+    anchored: p.pool.map((_, i) => anchored(g, i)), cousinSeeds: cousinSeeds(g),
+  };
+}
+
+// ── the sign test: luck alone gives at least `wins` of `wins + losses` this often (one-sided) ──
+function signTest(wins, losses) {
+  const n = wins + losses;
+  if (!Number.isInteger(wins) || !Number.isInteger(losses) || Math.min(wins, losses) < 0) return 1;
+  let t = 0, c = 1;
+  for (let k = 0; k <= n; k++) { if (k >= wins) t += c; c = (c * (n - k)) / (k + 1); }
+  return t / 2 ** n;
+}
+return { hash32, stream, readGenome, problems, form, want, prompt, line, plainly, read, right, vote, anchored, cousinSeeds, tasks, signTest };
+})();
+
+// vendor/sha256/sha256.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const SHA = (() => {
+// sha256.mjs — SHA-256 (FIPS 180-4) over bytes, in plain JavaScript, so the one hash runs the same in node, in a
+// browser and on GitHub's runner. Every source a record cites is named by this hash. A test holds it to node's own
+// crypto on the standard vectors and on random inputs of every length up to three blocks.
+//   sha256(text or bytes) → 64 hex characters          bytesOf(x) → the UTF-8 bytes of a string; bytes as given
+// Pure and total: anything that is neither text nor bytes is hashed as the empty string, and nothing throws.
+
+const K = [
+  0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+  0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+  0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+  0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2,
+];
+const H0 = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+const rotr = (x, n) => (x >>> n) | (x << (32 - n));
+
+function bytesOf(x) {
+  if (x instanceof Uint8Array) return x;
+  return new TextEncoder().encode(typeof x === 'string' ? x : '');
+}
+
+function sha256(input) {
+  const msg = bytesOf(input), n = msg.length;
+  const padded = new Uint8Array(Math.ceil((n + 9) / 64) * 64);
+  padded.set(msg);
+  padded[n] = 0x80;
+  const view = new DataView(padded.buffer);
+  view.setUint32(padded.length - 8, Math.floor(n / 0x20000000));
+  view.setUint32(padded.length - 4, (n * 8) >>> 0);
+  let h = [...H0];
+  for (let off = 0; off < padded.length; off += 64) {
+    const w = [];
+    for (let t = 0; t < 16; t++) w.push(view.getUint32(off + 4 * t));
+    while (w.length < 64) {
+      const t = w.length, x = w[t - 15], y = w[t - 2];
+      const s0 = rotr(x, 7) ^ rotr(x, 18) ^ (x >>> 3), s1 = rotr(y, 17) ^ rotr(y, 19) ^ (y >>> 10);
+      w.push((w[t - 16] + s0 + w[t - 7] + s1) >>> 0);
+    }
+    let [a, b, c, d, e, f, g, k] = h;
+    // the round loop walks the schedule itself, so a schedule one word too long changes the hash
+    w.forEach((wt, t) => {
+      const S1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25), ch = (e & f) ^ (~e & g);
+      const t1 = (k + S1 + ch + K[t] + wt) >>> 0;
+      const S0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22), maj = (a & b) ^ (a & c) ^ (b & c);
+      const t2 = (S0 + maj) >>> 0;
+      k = g; g = f; f = e; e = (d + t1) >>> 0; d = c; c = b; b = a; a = (t1 + t2) >>> 0;
+    });
+    const out = [a, b, c, d, e, f, g, k];
+    h = h.map((x, i) => (x + out[i]) >>> 0);
+  }
+  return h.map((x) => x.toString(16).padStart(8, '0')).join('');
+}
+return { bytesOf, sha256 };
+})();
+
+// src/field.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const FIELD = (() => {
+// field.mjs — the field reading. ONE surprise function, read three ways, so free energy and the immune signal can
+// never drift into two numbers: they are the same terms, summed differently.
+//
+//   surprise(counts, n, obs, space)  the bits it costs a field of n answers to see obs:
+//                                    -log2((count(obs) + 1/space) / (n + 1)). One pseudo-answer is spread evenly over
+//                                    the whole answer space, so an answer nobody gave costs log2((n + 1) * space) bits
+//                                    and nothing ever costs infinity.
+//   cousinTerms(answers, space)      each mind's answer seen by the field of the OTHERS (leave one out): the decoupling
+//                                    term. A spike on one mind IS its decoupling alarm.
+//   worldTerm(answers, truth, space) the checked answer seen by the whole field: surprise against the world.
+//   reading(lists, truths, space, decouple)  one reading of a mesh over a set of questions:
+//                                    internal  mean of every cousin term (free energy against itself)
+//                                    world     mean world term (free energy against the checked answers)
+//                                    perCousin each mind's mean term; their mean IS internal (same terms, same order)
+//                                    coupling  1 - internal / the most an internal term can cost
+//                                    alarms    minds whose own term beats the mean of the others' by DECOUPLE_BITS
+//                                    right     how many checked answers each mind gave
+//   trend(series)                    first, last, drop, share of the first that was dropped, least-squares slope
+//   compare(a, b)                    per question: where world surprise fell from a to b, where it rose, sign-test p
+//   signTest(w, l)                   one-sided exact binomial tail P(X >= w | w + l, 1/2)
+// Proxies, named as proxies: "free energy" here is surprise under the mesh's own field, a stand-in for variational
+// free energy (an upper bound on surprise), not Friston's full formalism. Pure and total: nothing here throws.
+
+const DECOUPLE_BITS = 1.0;
+const isList = Array.isArray;
+const num = (x) => typeof x === 'number' && Number.isFinite(x);
+const log2 = (x) => Math.log(x) / Math.LN2;
+
+function tally(answers) {
+  const counts = new Map();
+  if (isList(answers)) for (const a of answers) counts.set(a, (counts.get(a) || 0) + 1);
+  return counts;
+}
+
+function surprise(counts, n, obs, space) {
+  const c = counts instanceof Map ? counts.get(obs) || 0 : 0;
+  if (!num(space) || space < 1 || !Number.isInteger(n) || n < 0) return NaN;
+  return 0 - log2((c + 1 / space) / (n + 1));
+}
+
+function cousinTerms(answers, space) {
+  if (!isList(answers)) return [];
+  const all = tally(answers), n = answers.length;
+  return answers.map((a) => {
+    all.set(a, all.get(a) - 1);
+    const s = surprise(all, n - 1, a, space);
+    all.set(a, all.get(a) + 1);
+    return s;
+  });
+}
+
+function worldTerm(answers, truth, space) {
+  if (!isList(answers)) return NaN;
+  return surprise(tally(answers), answers.length, truth, space);
+}
+
+const maxInternal = (n, space) => log2(n * space);
+const maxWorld = (n, space) => log2((n + 1) * space);
+
+function reading(lists, truths, space, decouple = DECOUPLE_BITS) {
+  try {
+    const n = isList(lists) ? lists.length : 0;
+    const q = isList(truths) ? truths.length : 0;
+    if (n < 2 || q < 1 || !num(space) || space < 1 || !lists.every((l) => isList(l) && l.length === q)) return { ok: false, why: 'a reading needs two or more lists of answers, each as long as the checked answers, and an answer space of 1 or more' };
+    const sums = new Array(n).fill(0), right = new Array(n).fill(0), worldByQ = new Array(q), couplingByQ = new Array(q);
+    let world = 0;
+    const top = maxInternal(n, space);
+    for (let k = 0; k < q; k++) {
+      const answers = lists.map((l) => l[k]);
+      const terms = cousinTerms(answers, space);
+      let mean = 0;
+      for (let i = 0; i < n; i++) { sums[i] += terms[i]; mean += terms[i]; if (answers[i] === truths[k]) right[i]++; }
+      couplingByQ[k] = 1 - mean / n / top;
+      worldByQ[k] = worldTerm(answers, truths[k], space);
+      world += worldByQ[k];
+    }
+    const perCousin = sums.map((s) => s / q);
+    const internal = sums.reduce((a, b) => a + b, 0) / (n * q);
+    const alarms = [], total = perCousin.reduce((a, b) => a + b, 0);
+    perCousin.forEach((mine, i) => { if (mine - (total - mine) / (n - 1) > decouple) alarms.push(i); });
+    return { ok: true, n, q, space, internal, world: world / q, perCousin, coupling: 1 - internal / top, alarms, right, worldByQ, couplingByQ };
+  } catch {
+    return { ok: false, why: 'the reading could not be made from what was given' };
+  }
+}
+
+function trend(series) {
+  const xs = isList(series) ? series.filter(num) : [];
+  if (xs.length < 2) return { ok: false, why: 'a trend needs two or more numbers' };
+  const m = xs.length, mx = (m - 1) / 2, my = xs.reduce((a, b) => a + b, 0) / m;
+  let sxy = 0, sxx = 0;
+  xs.forEach((y, i) => { sxy += (i - mx) * (y - my); sxx += (i - mx) * (i - mx); });
+  const first = xs[0], last = xs[m - 1];
+  return { ok: true, first, last, drop: first - last, dropShare: first === 0 ? 0 : (first - last) / first, slope: sxy / sxx };
+}
+
+const logFact = [0];
+function lf(n) { for (let i = logFact.length; i <= n; i++) logFact[i] = logFact[i - 1] + Math.log(i); return logFact[n]; }
+function signTest(w, l) {
+  if (!Number.isInteger(w) || !Number.isInteger(l) || w < 0 || l < 0) return NaN;
+  const n = w + l;
+  if (n === 0) return 1;
+  let p = 0;
+  for (let k = w; k <= n; k++) p += Math.exp(lf(n) - lf(k) - lf(n - k) - n * Math.LN2);
+  return Math.min(1, p);
+}
+
+function compare(a, b) {
+  const x = a && a.worldByQ, y = b && b.worldByQ;
+  if (!isList(x) || !isList(y) || x.length !== y.length || x.length === 0) return { ok: false, why: 'two readings over the same questions are needed' };
+  let fell = 0, rose = 0;
+  x.forEach((was, k) => { if (y[k] < was) fell++; else if (y[k] > was) rose++; });
+  return { ok: true, fell, rose, p: signTest(fell, rose) };
+}
+return { DECOUPLE_BITS, tally, surprise, cousinTerms, worldTerm, maxInternal, maxWorld, reading, trend, signTest, compare };
+})();
+
+// src/collapse.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const COLLAPSE = (() => {
+// collapse.mjs — the collapse ledger and the ignition gate: ONE event, seen twice. Several minds hold candidate
+// answers to one question; the estate's own gate resolves them to one. Seen as a collapse it is a ledger row; seen as
+// a broadcast it is ignition (did the answer cross the line into global memory). There is no second gate here: the
+// row's `ignited` IS the gate's own decision, read off the same call.
+//
+//   event({ replies, quorum, truth, coupling, gate, t })  one row. gate = { vote(replies, quorum) → { answer, count,
+//        kept }, read(reply) → answer | null } — the gate the estate already runs, passed in, never re-written here.
+//   ledger(events, hash)        rows chained: each row names the hash of the one before (the first names 64 zeros)
+//   verifyLedger(rows, hash)    every field present and typed, the chain linked, every hash re-made; a row with no
+//                               field coupling is refused: without it this is an ordinary audit log
+//   readouts(rows, round, { kept, dropped })  one round: questions, ignited, ignition rate, mean agreement margin,
+//                               candidates, verified ignitions, precision of global memory, leaks (kept below the
+//                               line), misses (over the line but not kept, and not refused by a checker)
+//   latency(rows)               the first round each question ignites: mean, and how many never did
+//   shuffled(lists, { quorum, gate, seed, k })  the binding cut: each mind's replies dealt across the questions by a
+//                               seeded stream, k times; the ignition rate and mean margin of each deal
+// Pure and total: nothing here throws.
+
+const isList = Array.isArray;
+const ZERO = '0'.repeat(64);
+const FIELDS = ['round', 'q', 't', 'candidates_superposed', 'winner', 'support', 'runner_up', 'agreement_margin', 'field_coupling_at_t', 'verified', 'ignited', 'prev', 'hash'];
+
+const canon = (x) => (isList(x) ? `[${x.map(canon).join(',')}]` : x && typeof x === 'object' ? `{${Object.keys(x).sort().map((k) => `${JSON.stringify(k)}:${canon(x[k])}`).join(',')}}` : JSON.stringify(x));
+const unit = (x) => typeof x === 'number' && Number.isFinite(x) && x >= 0 && x <= 1;
+const whole = (x) => Number.isInteger(x) && x >= 0;
+
+function event(input) {
+  try {
+    const { replies, quorum, truth, coupling, gate, t } = input || {};
+    if (!isList(replies) || replies.length === 0 || !gate || typeof gate.vote !== 'function' || typeof gate.read !== 'function') return { ok: false, why: 'an event needs replies and the gate (vote and read)' };
+    if (!unit(coupling)) return { ok: false, why: 'an event needs the field coupling at that instant, from 0 to 1' };
+    const v = gate.vote(replies, quorum);
+    const counts = new Map();
+    for (const r of replies) { const a = gate.read(r); if (a !== null) counts.set(a, (counts.get(a) || 0) + 1); }
+    let runner = 0;
+    for (const [a, c] of counts) if (a !== v.answer) runner = Math.max(runner, c);
+    const support = v.answer === null ? 0 : v.count;
+    const [round, q] = isList(t) ? t : [0, 0];
+    return {
+      ok: true,
+      row: {
+        round, q, t: `${round}/${q}`,
+        candidates_superposed: counts.size, winner: v.answer, support, runner_up: runner,
+        agreement_margin: (support - runner) / replies.length,
+        field_coupling_at_t: coupling,
+        verified: v.answer !== null && v.answer === truth,
+        ignited: v.kept === true,
+      },
+    };
+  } catch {
+    return { ok: false, why: 'the gate could not be read' };
+  }
+}
+
+function ledger(rows, hash) {
+  if (!isList(rows) || typeof hash !== 'function') return [];
+  let prev = ZERO;
+  return rows.map((r) => {
+    const body = { ...r, prev };
+    delete body.hash;
+    const h = hash(canon(body));
+    prev = h;
+    return { ...body, hash: h };
+  });
+}
+
+function shapeWrong(r) {
+  if (!r || typeof r !== 'object') return 'the row is not a record';
+  for (const f of FIELDS) if (!(f in r)) return f === 'field_coupling_at_t' ? 'the row has no field coupling: that is an ordinary audit log, not a collapse ledger' : `the row has no ${f}`;
+  if (!unit(r.field_coupling_at_t)) return 'the field coupling is not a share from 0 to 1';
+  if (!whole(r.round) || !whole(r.q) || r.t !== `${r.round}/${r.q}`) return 'the row does not say when it happened';
+  if (!whole(r.candidates_superposed) || !whole(r.support) || !whole(r.runner_up) || r.runner_up > r.support) return 'the counts do not read';
+  if (typeof r.agreement_margin !== 'number' || !(r.agreement_margin >= 0 && r.agreement_margin <= 1)) return 'the margin is not a share from 0 to 1';
+  if (typeof r.verified !== 'boolean' || typeof r.ignited !== 'boolean') return 'verified and ignited must be yes or no';
+  return null;
+}
+
+function verifyLedger(rows, hash) {
+  if (!isList(rows) || typeof hash !== 'function') return { ok: false, bad: -1, why: 'a ledger and the hash are needed' };
+  let prev = ZERO;
+  for (let i = 0; i < rows.length; i++) {
+    const r = rows[i], wrong = shapeWrong(r);
+    if (wrong) return { ok: false, bad: i, why: wrong };
+    if (r.prev !== prev) return { ok: false, bad: i, why: 'the chain is broken here' };
+    const body = { ...r };
+    delete body.hash;
+    if (hash(canon(body)) !== r.hash) return { ok: false, bad: i, why: 'the row is not the row that was hashed' };
+    prev = r.hash;
+  }
+  return { ok: true, rows: rows.length, head: prev };
+}
+
+function readouts(rows, round, opts) {
+  const { kept, dropped } = opts || {};
+  const mine = isList(rows) ? rows.filter((r) => r && r.round === round) : [];
+  const keptSet = new Set(isList(kept) ? kept : []), droppedSet = new Set(isList(dropped) ? dropped : []);
+  let ignited = 0, verifiedIgnited = 0, margin = 0, candidates = 0, leaks = 0, misses = 0;
+  for (const r of mine) {
+    margin += r.agreement_margin;
+    candidates += r.candidates_superposed;
+    if (r.ignited) { ignited++; if (r.verified) verifiedIgnited++; if (!keptSet.has(r.q) && !droppedSet.has(r.q)) misses++; }
+    if (keptSet.has(r.q) && !r.ignited) leaks++;
+  }
+  const n = mine.length;
+  return {
+    round, questions: n, ignited, ignitionRate: n ? ignited / n : 0, meanMargin: n ? margin / n : 0, meanCandidates: n ? candidates / n : 0,
+    verifiedIgnited, precision: ignited ? verifiedIgnited / ignited : 0, leaks, misses,
+  };
+}
+
+function latency(rows) {
+  const first = new Map(), seen = new Set();
+  for (const r of isList(rows) ? rows : []) {
+    if (!r) continue;
+    seen.add(r.q);
+    if (r.ignited) first.set(r.q, first.has(r.q) ? Math.min(first.get(r.q), r.round) : r.round);
+  }
+  const rounds = [...first.values()];
+  return { questions: seen.size, ignitedEver: rounds.length, never: seen.size - rounds.length, meanFirstRound: rounds.length ? rounds.reduce((a, b) => a + b, 0) / rounds.length : 0 };
+}
+
+function stream(seed) {
+  let a = 2166136261;
+  for (const ch of String(seed)) a = Math.imul(a ^ ch.charCodeAt(0), 16777619) >>> 0;
+  return () => {
+    a = (a + 0x6D2B79F5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffled(lists, opts) {
+  const { quorum, gate, seed, k } = opts || {};
+  if (!isList(lists) || lists.length === 0 || !lists.every(isList) || !gate || typeof gate.vote !== 'function' || !whole(k)) return [];
+  const q = lists[0].length;
+  if (!lists.every((l) => l.length === q) || q === 0) return [];
+  const rand = stream(seed), out = [];
+  for (let d = 0; d < k; d++) {
+    const dealt = lists.map((l) => { const c = l.slice(); for (let i = c.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); const x = c[i]; c[i] = c[j]; c[j] = x; } return c; });
+    let ignited = 0, margin = 0, broken = false;
+    dealt[0].forEach((_, i) => {
+      const e = event({ replies: dealt.map((l) => l[i]), quorum, truth: null, coupling: 0, gate, t: [0, i] });
+      if (!e.ok) { broken = true; return; }
+      if (e.row.ignited) ignited++;
+      margin += e.row.agreement_margin;
+    });
+    if (broken) return [];
+    out.push({ ignitionRate: ignited / q, meanMargin: margin / q });
+  }
+  return out;
+}
+return { FIELDS, event, ledger, verifyLedger, readouts, latency, shuffled };
+})();
+
+// src/run.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const RUN = (() => {
+// run.mjs — stage 1: the collapse ledger, ignition and the field, read off the genesis-seed records with the gate the
+// estate already runs (genesis.mjs: read, vote, want, problems — vendored byte for byte, its hash in the seal).
+// Pure: the records, the gate module and the hash come in; one run comes out. scripts/run.mjs does the reading and
+// writing; the page calls this same function in the visitor's browser and compares.
+//
+//   truths(genesis, record)         the checked answer to every pool and held-out sum, made again from the genome
+//   collapseArm(genesis, record, arm, hash)  the ledger of one arm (every pool question, every round), its chain
+//                                   checked, the tamper test, the readouts per round, the latency
+//   fieldArm(genesis, record, arm)  the field reading of one arm's held-out answers at every round (0 = grown)
+//   stageOne(records, genesis, hash) → the run the stage-1 claims are judged on
+const { event, ledger, verifyLedger, readouts, latency, shuffled } = COLLAPSE;
+const { reading, trend, compare } = FIELD;
+
+// every answer genesis's read() can return (1 to 4 digits: 10 + 100 + 1,000 + 10,000) and "no answer"
+const SPACE = 11111;
+const ARMS = { C: 'cousins', K: 'clones', A: 'cousins+anchor', M: 'more steps, no new answers' };
+const DEALS = 200;
+const DEAL_SEED = 'sovereign-mind/stage-1/binding-cut';
+const RUNS = ['r1', 'r2', 'p104'];
+const isList = Array.isArray;
+
+function truths(genesis, record) {
+  const g = record.genome, p = genesis.problems(g);
+  return { pool: p.pool.map((x) => genesis.want(g, x)), heldOut: p.heldOut.map((x) => genesis.want(g, x)) };
+}
+
+// the pool replies of one round as the trainer voted on them: the clones' one list stands for five, by construction
+const poolOf = (record, arm, round) => {
+  const rec = record.arms[arm][round - 1], n = record.genome.loop.cousins;
+  return rec.pool.length === 1 ? Array.from({ length: n }, () => rec.pool[0]) : rec.pool;
+};
+
+function collapseArm(genesis, record, arm, hash, opts) {
+  const { quorum: q0 } = opts || {};
+  const t = truths(genesis, record), quorum = q0 === undefined ? record.genome.loop.quorum : q0, gate = { vote: genesis.vote, read: genesis.read };
+  const rows = [], rounds = record.arms[arm].length;
+  for (let r = 1; r <= rounds; r++) {
+    const pool = poolOf(record, arm, r);
+    const field = reading(pool.map((l) => l.map(genesis.read)), t.pool, SPACE);
+    for (let k = 0; k < t.pool.length; k++) {
+      const e = event({ replies: pool.map((l) => l[k]), quorum, truth: t.pool[k], coupling: Math.min(1, Math.max(0, field.couplingByQ[k])), gate, t: [r, k] });
+      rows.push(e.row);
+    }
+  }
+  const chained = ledger(rows, hash), check = verifyLedger(chained, hash);
+  const tampered = chained.slice(0, 3).map((x) => ({ ...x }));
+  if (tampered.length) delete tampered[0].field_coupling_at_t;
+  const tamper = verifyLedger(tampered, hash);
+  const per = [];
+  for (let r = 1; r <= rounds; r++) { const rec = record.arms[arm][r - 1]; per.push(readouts(chained, r, { kept: rec.kept, dropped: rec.droppedByAnchor })); }
+  return { arm, quorum, rows: chained.length, expected: rounds * t.pool.length, chain: check, tamperRefused: tamper.ok === false, tamperWhy: tamper.why || '', rounds: per, latency: latency(chained), head: check.ok ? check.head : '', stream: chained.slice(0, 40) };
+}
+
+function fieldArm(genesis, record, arm) {
+  const t = truths(genesis, record), out = [];
+  const lists = [record.grown.map((c) => c.heldOut), ...record.arms[arm].map((rec) => rec.heldOut)];
+  lists.forEach((ls, round) => { if (isList(ls) && ls.length >= 2) out.push({ round, ...reading(ls.map((l) => l.map(genesis.read)), t.heldOut, SPACE) }); });
+  return out;
+}
+
+const slim = (x) => { const { worldByQ, couplingByQ, ...rest } = x; return rest; };
+
+function stageOne(records, genesis, hash) {
+  const runs = {};
+  for (const name of RUNS) {
+    const rec = records[name];
+    if (!rec) continue;
+    const C = collapseArm(genesis, rec, ARMS.C, hash), A = collapseArm(genesis, rec, ARMS.A, hash), K = collapseArm(genesis, rec, ARMS.K, hash);
+    const off = collapseArm(genesis, rec, ARMS.C, hash, { quorum: 1 });
+    const first = rec.arms[ARMS.C][0].pool, gate = { vote: genesis.vote, read: genesis.read };
+    const deals = shuffled(first, { quorum: rec.genome.loop.quorum, gate, seed: `${DEAL_SEED}/${name}`, k: DEALS });
+    const fc = fieldArm(genesis, rec, ARMS.C), fm = fieldArm(genesis, rec, ARMS.M);
+    const cmp = fc.length >= 2 ? compare(fc[0], fc[fc.length - 1]) : { ok: false };
+    runs[name] = {
+      dot: rec.dot, labelled: rec.genome.skill.labelled, quorum: rec.genome.loop.quorum,
+      collapse: { cousins: C, anchor: A, clones: K, gateOff: { rounds: off.rounds } },
+      deals: { k: deals.length, maxIgnition: Math.max(...deals.map((d) => d.ignitionRate)), maxMargin: Math.max(...deals.map((d) => d.meanMargin)), meanIgnition: deals.reduce((a, d) => a + d.ignitionRate, 0) / (deals.length || 1) },
+      field: {
+        cousins: fc.map(slim), more: fm.map(slim),
+        worldTrend: { cousins: trend(fc.map((x) => x.world)), more: trend(fm.map((x) => x.world)) },
+        internalTrend: { cousins: trend(fc.map((x) => x.internal)), more: trend(fm.map((x) => x.internal)) },
+        firstToLast: cmp,
+      },
+    };
+  }
+  return { v: 'sovereign-mind/run/1', stage: 1, space: SPACE, deals: DEALS, dealSeed: DEAL_SEED, runs };
+}
+return { SPACE, ARMS, DEALS, DEAL_SEED, RUNS, truths, collapseArm, fieldArm, stageOne };
+})();
+
+// src/phi.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const PHI = (() => {
+// phi.mjs — the lesion meter: a proxy for integration, named as a proxy. It is NOT Tononi's Phi.
+// The question it answers: is the whole more than anything you can make from its parts with the binding cut? Cut the
+// binding (here: the shared memory the minds teach each other from), run the same parts for the same time, and take
+// the best that can be made of them: any part alone, or all of them voting as a plain ensemble. The reading is the
+// whole's checked-right count minus that best. Only CHECKED answers count, so a mesh that agrees on nonsense reads
+// zero however tightly it is bound: the filter the integration theories leave out, supplied.
+//
+//   rightOf(answers, truths)          per question: did this answer match the checked one
+//   lesion(whole, severed)            whole: per question right or not; severed: [[name, per question right or not]]
+//        → { ok, n, whole, best, bestCount, phi, wins, losses, p, counts }   ties for best go to the first named;
+//          wins/losses: questions where the whole is right and the best alternative wrong, and the other way
+//   signTest(w, l)                    one-sided exact binomial tail P(X >= w | w + l, 1/2)
+// Pure and total: nothing here throws.
+
+const isList = Array.isArray;
+
+function rightOf(answers, truths) {
+  if (!isList(answers) || !isList(truths) || answers.length !== truths.length) return [];
+  return answers.map((a, k) => a !== null && a === truths[k]);
+}
+
+const logFact = [0];
+function lf(n) { for (let i = logFact.length; i <= n; i++) logFact[i] = logFact[i - 1] + Math.log(i); return logFact[n]; }
+function signTest(w, l) {
+  if (!Number.isInteger(w) || !Number.isInteger(l) || w < 0 || l < 0) return NaN;
+  const n = w + l;
+  if (n === 0) return 1;
+  let p = 0;
+  for (let k = w; k <= n; k++) p += Math.exp(lf(n) - lf(k) - lf(n - k) - n * Math.LN2);
+  return Math.min(1, p);
+}
+
+const count = (xs) => xs.filter((x) => x === true).length;
+
+function lesion(whole, severed) {
+  if (!isList(whole) || whole.length === 0 || !isList(severed) || severed.length === 0) return { ok: false, why: 'a lesion needs the whole and at least one way of running its parts with the binding cut' };
+  const n = whole.length;
+  if (!severed.every((s) => isList(s) && typeof s[0] === 'string' && isList(s[1]) && s[1].length === n)) return { ok: false, why: 'every cut alternative needs a name and an answer for every question' };
+  const counts = {};
+  let best = severed[0];
+  for (const s of severed) { counts[s[0]] = count(s[1]); if (count(s[1]) > count(best[1])) best = s; }
+  let wins = 0, losses = 0;
+  whole.forEach((x, k) => { const y = best[1][k] === true; if (x === true && !y) wins++; if (x !== true && y) losses++; });
+  const w = count(whole), b = count(best[1]);
+  return { ok: true, n, whole: w, best: best[0], bestCount: b, phi: w - b, wins, losses, p: signTest(wins, losses), counts };
+}
+return { rightOf, signTest, lesion };
+})();
+
+// src/lockin.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const LOCKIN = (() => {
+// lockin.mjs — the instrument the spec did not name: does the mesh ever let go of a wrong belief?
+// Every theory in the suite asks how a mind binds, settles, broadcasts or builds. None asks whether it can UNLEARN.
+// A gate that keeps what minds agree on, and then teaches them from it, can lock its own errors in. Two readings:
+//
+//   dissolve(first, last, truths)   first, last: the gate's events for the same questions in two rounds, each
+//        { winner, ignited }. Of the questions whose answer ignited WRONG in the first: how many ignite the right
+//        answer in the last (dissolved), the same wrong answer (stuck), another wrong one (drifted), or nothing
+//        (dropped); share = dissolved / wrong-first.
+//   sameness(lists, truths)         over every ordered pair of minds (i, j): of the questions mind i got wrong, the
+//        share where mind j wrote the very same wrong answer ("no answer" counts as an answer). Pooled over pairs.
+//        High sameness means the minds' errors are no longer independent: the diversity a vote relies on is gone.
+// Pure and total: nothing here throws.
+
+const isList = Array.isArray;
+
+function dissolve(first, last, truths) {
+  if (!isList(first) || !isList(last) || !isList(truths) || first.length !== truths.length || last.length !== truths.length) return { ok: false, why: 'two rounds of events and the checked answers, all over the same questions, are needed' };
+  let wrongFirst = 0, dissolved = 0, stuck = 0, drifted = 0, dropped = 0;
+  first.forEach((a, k) => {
+    const b = last[k] || {};
+    if (!(a && a.ignited === true && a.winner !== truths[k])) return;
+    wrongFirst++;
+    if (b.ignited !== true) dropped++;
+    else if (b.winner === truths[k]) dissolved++;
+    else if (b.winner === a.winner) stuck++;
+    else drifted++;
+  });
+  return { ok: true, wrongFirst, dissolved, stuck, drifted, dropped, share: wrongFirst ? dissolved / wrongFirst : 0 };
+}
+
+function sameness(lists, truths) {
+  const n = isList(lists) ? lists.length : 0;
+  if (n < 2 || !isList(truths) || !lists.every((l) => isList(l) && l.length === truths.length)) return { ok: false, why: 'two or more minds, each with an answer to every checked question, are needed' };
+  let wrong = 0, same = 0;
+  lists.forEach((mine, i) => mine.forEach((a, k) => {
+    if (a === truths[k]) return;
+    lists.forEach((other, j) => { if (j === i) return; wrong++; if (other[k] === a) same++; });
+  }));
+  return { ok: true, wrong, same, rate: wrong ? same / wrong : 0 };
+}
+return { dissolve, sameness };
+})();
+
+// src/run2.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const RUN2 = (() => {
+// run2.mjs — stage 2: the lesion meter (a proxy for integration) and the lock-in meter, read off the same sealed
+// genesis-seed records with the same gate as stage 1. Pure: records and the gate module in, one run out.
+//
+//   voted(genesis, lists)            per question, the five minds' most-written answer (the gate at quorum 1)
+//   phiRun(genesis, record)          the whole (the cousins after the loop, voting) against every way of running the
+//                                    same minds with the binding cut; the same meter on the grown minds (a plain
+//                                    ensemble: nothing ever bound them); and the raw coupling of both, unchecked
+//   events(genesis, record, arm, r)  the gate's decision on every pool question in round r: { winner, ignited }
+//   lockRun(genesis, record)         what became of round 1's wrong ignitions by the last round; how often one
+//                                    mind's error is another's, at the start and at the end
+//   stageTwo(records, genesis)       → the run the stage-2 claims are judged on
+const { truths, ARMS, RUNS, SPACE } = RUN;
+const { reading } = FIELD;
+const { rightOf, lesion } = PHI;
+const { dissolve, sameness } = LOCKIN;
+
+const CUT = 'the same minds, trained alone, voting';
+const CLONES = 'mind 0 taught only by itself (the clones)';
+
+function voted(genesis, lists) {
+  const n = lists[0].length, out = [];
+  for (let k = 0; k < n; k++) out.push(genesis.vote(lists.map((l) => l[k]), 1).answer);
+  return out;
+}
+const readAll = (genesis, lists) => lists.map((l) => l.map(genesis.read));
+
+function phiRun(genesis, record) {
+  const t = truths(genesis, record).heldOut, last = record.arms[ARMS.C].length - 1;
+  const intact = record.arms[ARMS.C][last].heldOut, cut = record.arms[ARMS.M][last].heldOut, clone = record.arms[ARMS.K][last].heldOut[0];
+  const grown = record.grown.map((c) => c.heldOut);
+  const severed = [[CUT, rightOf(voted(genesis, cut), t)], ...cut.map((l, i) => [`mind ${i}, trained alone`, rightOf(l.map(genesis.read), t)]), [CLONES, rightOf(clone.map(genesis.read), t)]];
+  const phi = lesion(rightOf(voted(genesis, intact), t), severed);
+  const plain = lesion(rightOf(voted(genesis, grown), t), grown.map((l, i) => [`grown mind ${i}`, rightOf(l.map(genesis.read), t)]));
+  const a = reading(readAll(genesis, intact), t, SPACE), b = reading(readAll(genesis, cut), t, SPACE);
+  return { phi, plain, raw: { intact: a.coupling, cut: b.coupling, drop: a.coupling - b.coupling } };
+}
+
+function events(genesis, record, arm, r) {
+  const rec = record.arms[arm][r - 1], n = record.genome.loop.cousins, q = record.genome.loop.quorum;
+  const pool = rec.pool.length === 1 ? Array.from({ length: n }, () => rec.pool[0]) : rec.pool;
+  const refused = new Set(rec.droppedByAnchor || []);
+  return pool[0].map((_, k) => { const v = genesis.vote(pool.map((l) => l[k]), q); return { winner: v.answer, ignited: v.kept === true && !refused.has(k) }; });
+}
+
+function lockRun(genesis, record) {
+  const t = truths(genesis, record), last = record.arms[ARMS.C].length;
+  const lock = {};
+  for (const [key, arm] of [['cousins', ARMS.C], ['anchor', ARMS.A]]) lock[key] = dissolve(events(genesis, record, arm, 1), events(genesis, record, arm, last), t.pool);
+  const grown = sameness(readAll(genesis, record.grown.map((c) => c.heldOut)), t.heldOut);
+  const same = {
+    cousins: { first: grown, last: sameness(readAll(genesis, record.arms[ARMS.C][last - 1].heldOut), t.heldOut) },
+    more: { first: grown, last: sameness(readAll(genesis, record.arms[ARMS.M][last - 1].heldOut), t.heldOut) },
+  };
+  return { lock, same };
+}
+
+function stageTwo(records, genesis) {
+  const runs = {};
+  for (const name of RUNS) { const rec = records[name]; if (rec) runs[name] = { ...phiRun(genesis, rec), ...lockRun(genesis, rec) }; }
+  return { v: 'sovereign-mind/run/2', stage: 2, runs };
+}
+return { CUT, CLONES, voted, phiRun, events, lockRun, stageTwo };
+})();
+
+// src/cost.mjs, inlined byte for byte (imports read the scopes above; export removed)
+const COST = (() => {
+// cost.mjs — what the readings are worth to a buyer: worked from the sealed runs, one sourced wage and the visitor's
+// own numbers. No price of ours appears anywhere.
+//   wage(snapshot)                      the median hourly wage in the BLS OEWS snapshot (costs/), or null
+//   keptWrong(run1, name)               of every 10,000 answers let into memory in round 1: wrong ones with the gate
+//                                       off (quorum 1) and on (the estate's quorum), and how many the gate kept out
+//   review({ avoided, minutes, wage })  the hours and dollars it would take a person to find those by hand later
+//   others({ spend, minds })            what all but one mind of a mesh cost out of the visitor's spend
+// Pure and total: what does not read gives null.
+const get = (o, ...ks) => { let x = o; for (const k of ks) { try { x = x == null ? undefined : x[k]; } catch { return undefined; } } return x; };
+const pos = (x) => typeof x === 'number' && Number.isFinite(x) && x >= 0;
+const PER = 10000;
+
+function wage(snapshot) {
+  const rows = get(snapshot, 'Results', 'series', 0, 'data');
+  const latest = Array.isArray(rows) ? rows.find((d) => d && d.latest === 'true') : undefined;
+  const v = Number(get(latest, 'value'));
+  return Number.isFinite(v) && v > 0 ? v : null;
+}
+
+function keptWrong(run1, name) {
+  const on = get(run1, 'runs', name, 'collapse', 'cousins', 'rounds', 0), off = get(run1, 'runs', name, 'collapse', 'gateOff', 'rounds', 0);
+  if (!pos(get(on, 'precision')) || !pos(get(off, 'precision'))) return null;
+  const wrongOn = Math.round(PER * (1 - on.precision)), wrongOff = Math.round(PER * (1 - off.precision));
+  return { wrongOff, wrongOn, avoided: wrongOff - wrongOn };
+}
+
+function review(input) {
+  const { avoided, minutes, wage: w } = input || {};
+  if (!pos(avoided) || !pos(minutes) || !pos(w)) return null;
+  const hours = (avoided * minutes) / 60;
+  return { hours, dollars: hours * w };
+}
+
+function others(input) {
+  const { spend, minds } = input || {};
+  if (!pos(spend) || !Number.isInteger(minds) || minds < 2) return null;
+  return { share: (minds - 1) / minds, amount: (spend * (minds - 1)) / minds };
+}
+return { PER, wage, keptWrong, review, others };
+})();
+
 // src/claims-1.mjs, inlined byte for byte (imports read the scopes above; export removed)
 const CLAIMS1 = (() => {
 // claims-1.mjs — stage 1's claims (the collapse ledger, ignition, the field), each a verdict worked out from the
@@ -674,7 +1553,8 @@ const CLAIMS = (() => {
 // claims.mjs — every stage's claims in one list for the page and the genome cell. Each stage's claims live in their
 // own sealed file (claims-1.mjs, ...); this file only puts them side by side and picks the page's receipts.
 //   verdicts(runs)   runs = { 1: stage 1's run, ... } → every stage's verdicts, in order; a stage with no run is PENDING
-//   receipts(runs)   → the loudest true numbers, [{ was, now, label }], or [] while nothing is measured
+//   receipts(runs)   → the loudest true numbers, [{ was, now, label, src }] (was may be ''), or [] while nothing is
+//                    measured; each names the run file it is read from
 // Pure and total.
 const { verdicts: one } = CLAIMS1;
 const { verdicts: two } = CLAIMS2;
@@ -687,48 +1567,231 @@ function verdicts(runs) {
 }
 
 function receipts(runs) {
-  const r1 = get(runs, 1, 'runs', 'r2');
-  if (get(runs, 1, 'stage') !== 1) return [];
-  const on = get(r1, 'collapse', 'cousins', 'rounds', 0), off = get(r1, 'collapse', 'gateOff', 'rounds', 0), w = get(r1, 'field', 'worldTrend', 'cousins');
   const out = [];
-  if (on && off) out.push({ was: `${(100 * (1 - off.precision)).toFixed(1)}%`, now: `${(100 * (1 - on.precision)).toFixed(1)}%`, label: 'wrong answers in global memory: gate off, then the estate\'s gate on (round 2 run, first round)' });
-  if (get(w, 'ok')) out.push({ was: w.first.toFixed(2), now: w.last.toFixed(2), label: 'bits of surprise against the checked answers: grown minds, then after the loop (round 2 run)' });
+  if (get(runs, 1, 'stage') === 1) {
+    const on = get(runs, 1, 'runs', 'r2', 'collapse', 'cousins', 'rounds', 0), off = get(runs, 1, 'runs', 'r2', 'collapse', 'gateOff', 'rounds', 0);
+    if (on && off) out.push({ was: `${(100 * (1 - off.precision)).toFixed(1)}%`, now: `${(100 * (1 - on.precision)).toFixed(1)}%`, label: "wrong answers let into shared memory: gate off, then the estate's gate on (run 2)", src: 'data/run-1.json' });
+    const i = get(runs, 1, 'runs', 'p104', 'field', 'internalTrend', 'cousins'), w = get(runs, 1, 'runs', 'p104', 'field', 'worldTrend', 'cousins');
+    if (get(i, 'ok') && get(w, 'ok')) out.push({ was: `${i.dropShare >= 0 ? '−' : '+'}${(100 * Math.abs(i.dropShare)).toFixed(0)}%`, now: `${w.dropShare > 0 ? '−' : '+'}${(100 * Math.abs(w.dropShare)).toFixed(1)}%`, label: "practice 104: surprise at itself, then at the right answers. Agreement grew; truth did not", src: 'data/run-1.json' });
+  }
+  if (get(runs, 2, 'stage') === 2) {
+    const a1 = get(runs, 2, 'runs', 'r1', 'phi'), a2 = get(runs, 2, 'runs', 'r2', 'phi');
+    if (get(a1, 'ok') && get(a2, 'ok')) out.push({ was: `${a1.phi > 0 ? '+' : ''}${a1.phi}`, now: `${a2.phi > 0 ? '+' : ''}${a2.phi}`, label: `the whole over its best part with memory cut, of 1,000: run 1, then run 2 (${a2.phi >= 10 && a2.p < 0.01 ? 'it clears the bar' : 'the keystone fails'})`, src: 'data/run-2.json' });
+    const l1 = get(runs, 2, 'runs', 'r1', 'lock', 'cousins'), l2 = get(runs, 2, 'runs', 'r2', 'lock', 'cousins');
+    if (get(l1, 'ok') && get(l2, 'ok')) out.push({ was: '', now: `${l1.dissolved + l2.dissolved} of ${l1.wrongFirst + l2.wrongFirst}`, label: 'wrong answers that entered memory, ever put right (both sealed runs)', src: 'data/run-2.json' });
+  }
   return out;
 }
 return { STAGES, verdicts, receipts };
 })();
 
-// app.js — the page. The kernels above it are this build's gated code, inlined byte for byte; the house kit draws.
-// Every number it writes is worked out here from the stages' runs (data/run-1.json, ...) by src/claims.mjs. With no run, it says "sealing now".
+// app.js — the page. The kernels above it are this build's gated code (and the gate and hash it reads with), inlined
+// byte for byte; the house kit draws. Every number it writes is worked out here from the stages' recorded runs
+// (data/run-1.json, data/run-2.json) by the kernels. With no run, a tile says "sealing now".
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const getJSON = async (p) => { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } };
 const SEALING = '<span class="tag gd">sealing now</span>';
-const S = { run: null, verdicts: [], crystal: null };
+const PROXY = '<span class="tag off">proxy</span>';
+const NAMES = { r1: 'sealed run 1', r2: 'sealed run 2', p104: 'practice 104' };
+const S = { run: null, verdicts: [], crystal: null, sel: 'r2', gates: null, wage: null, tick: 0 };
+const pct = (x, d = 1) => `${(100 * x).toFixed(d)}%`;
+const f3 = (x) => Number(x).toFixed(3);
+const signed = (x) => (x > 0 ? `+${x}` : `${x}`);
+const at = (o, ...ks) => ks.reduce((x, k) => (x == null ? undefined : x[k]), o);
+
+// a small line chart: each series a list of numbers over the rounds, drawn in the same box
+function spark(series, colours) {
+  const all = series.flat().filter((x) => Number.isFinite(x));
+  if (!all.length) return '';
+  const lo = Math.min(...all), hi = Math.max(...all), span = hi - lo || 1;
+  const line = (xs) => xs.map((y, i) => `${((i / Math.max(1, xs.length - 1)) * 96 + 2).toFixed(1)},${(38 - ((y - lo) / span) * 34).toFixed(1)}`).join(' ');
+  return `<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">${series.map((xs, i) => `<polyline points="${line(xs)}" fill="none" stroke="${colours[i]}" stroke-width="1.6" vector-effect="non-scaling-stroke"/>`).join('')}</svg>`;
+}
+const tile = (title, big, text, extra = '', cls = '') => `<div class="tile"><h4>${title}</h4><div class="big ${cls}">${big}</div>${extra}<p>${text}</p></div>`;
+const sealing = (title, text) => tile(`${esc(title)} ${SEALING}`, '—', esc(text), '', 'gold');
+
+function tiles(name) {
+  const a = at(S.run, 1, 'runs', name), b = at(S.run, 2, 'runs', name);
+  const later = [sealing('Assembly index', 'Stage 3.'), sealing('Capability frontier', 'Stage 3.'), sealing('Closure ratio', 'Stage 3.')];
+  if (!a) return [sealing('The panel', 'Stage 1 has not been run.'), ...later].join('');
+  const on = a.collapse.cousins.rounds, off = a.collapse.gateOff.rounds[0], first = on[0];
+  const fc = a.field.cousins, fm = a.field.more, wt = a.field.worldTrend.cousins, it = a.field.internalTrend.cousins;
+  const alarms = fc.flatMap((x) => x.alarms.map((i) => `mind ${i} at round ${x.round}`)).concat(fm.filter((x) => x.round > 0).flatMap((x) => x.alarms.map((i) => `mind ${i} (more steps) at round ${x.round}`)));
+  const bad = first.precision < 0.5;
+  const out = [
+    tile('Ignition · round 1', pct(first.ignitionRate), `of 4,000 sums let in; ${pct(first.precision)} right.`, spark([on.map((x) => x.ignitionRate), on.map((x) => x.precision)], ['#49e8c8', '#ffcf6a']), bad ? 'red' : ''),
+    tile('Wrong in memory', pct(1 - first.precision), `of what got in. Gate off: ${pct(1 - off.precision)}.`, '', bad ? 'red' : ''),
+    tile(`Collapse margin ${PROXY}`, f3(first.meanMargin), `the winner's lead. Binding cut: ${f3(a.deals.maxMargin)} at most.`),
+    tile(`Free energy · world ${PROXY}`, `${wt.first.toFixed(2)} → ${wt.last.toFixed(2)}`, `bits at the right answers. Memory cut: → ${fm[fm.length - 1].world.toFixed(2)}.`, spark([fc.map((x) => x.world), fm.map((x) => x.world)], ['#49e8c8', '#6f8698']), wt.dropShare < 0.1 ? 'red' : ''),
+    tile(`Free energy · itself ${PROXY}`, `${it.first.toFixed(2)} → ${it.last.toFixed(2)}`, `bits at each other. Coupling → ${f3(fc[fc.length - 1].coupling)}.`, spark([fc.map((x) => x.internal)], ['#ffcf6a'])),
+    tile('Immune alarm', String(alarms.length), alarms.length ? `fires; first on ${esc(alarms[0])}. Free energy, per mind.` : 'silent: no mind sat 1 bit above the rest.'),
+    tile('Latency', `${a.collapse.cousins.latency.meanFirstRound.toFixed(2)}`, `rounds to first entry; ${a.collapse.cousins.latency.never.toLocaleString('en-GB')} never.`),
+  ];
+  if (b) {
+    const p = b.phi, l = b.lock.cousins, s = b.same;
+    const red = name !== 'p104' && (p.phi < 10 || !(p.p < 0.01));
+    out.push(
+      tile(`Lesion reading ${PROXY}`, signed(p.phi), name === 'p104' ? `${p.whole} right bound, ${p.bestCount} cut; coupling ${f3(b.raw.intact)} vs ${f3(b.raw.cut)}.` : `of 1,000: ${p.whole} vs best cut ${p.bestCount}, p ${p.p.toExponential(1)}.`, '', red ? 'red' : ''),
+      tile('Lock-in', `${l.dissolved} of ${l.wrongFirst.toLocaleString('en-GB')}`, `wrong in memory put right.`, '', l.wrongFirst && l.dissolved / l.wrongFirst < 0.25 ? 'red' : ''),
+      tile('Same mistakes', `${f3(s.cousins.first.rate)} → ${f3(s.cousins.last.rate)}`, `mistakes shared. Memory cut: ${f3(s.more.last.rate)}.`, '', s.cousins.last.rate - s.cousins.first.rate >= 0.1 ? 'red' : ''),
+    );
+  } else out.push(sealing('Lesion reading', 'Stage 2 has not been run.'));
+  return out.concat(later).join('');
+}
+
+function stream(name) {
+  const rows = at(S.run, 1, 'runs', name, 'collapse', 'cousins', 'stream');
+  if (!Array.isArray(rows) || !rows.length) return 'The ledger has no rows yet.';
+  const show = Array.from({ length: Math.min(3, rows.length) }, (_, i) => rows[(S.tick + i) % rows.length]);
+  return `<span class="no">ledger · ${esc(NAMES[name])} · row · held · winner · votes · margin · coupling · gate · code · hash</span><br>` + show.map((r) => `<span class="${r.ignited ? (r.verified ? 'ig' : 'bad') : 'no'}">${esc(r.t.padEnd(5))} · ${r.candidates_superposed} · ${esc(String(r.winner ?? '—').padStart(4))} · ${r.support}/5 · ${r.agreement_margin.toFixed(2)} · ${r.field_coupling_at_t.toFixed(3)} · ${r.ignited ? 'IGNITED' : 'held'} · ${r.verified ? 'right' : 'WRONG'} · ${esc(r.hash.slice(0, 10))}</span>`).join('<br>');
+}
+
+const ROLE = {
+  'src/field.mjs': 'The field: free energy, coupling, the alarm',
+  'src/collapse.mjs': 'The collapse ledger and ignition',
+  'src/run.mjs': 'Stage 1\'s runner',
+  'src/claims-1.mjs': 'Stage 1\'s claims',
+  'src/phi.mjs': 'The lesion meter',
+  'src/lockin.mjs': 'The lock-in meter',
+  'src/run2.mjs': 'Stage 2\'s runner',
+  'src/claims-2.mjs': 'Stage 2\'s claims',
+  'src/cost.mjs': 'The buyer\'s numbers',
+  'src/claims.mjs': 'Every stage, and the receipts',
+  'genome/cell.mjs': 'The estate genome\'s birth check',
+};
+function organs() {
+  const files = at(S.gates, 'files');
+  if (!files) return `<div class="srow gold"><div class="d">—</div><div class="nm"><b>The gate record</b>${SEALING}</div></div>`;
+  return Object.entries(files).map(([f, g]) => `<div class="srow"><div class="d">${g.killed}/${g.total}</div><div class="nm"><b>${esc(ROLE[f] || f)}</b>${g.clean ? '<span class="tag cy">clean</span>' : '<span class="tag rd">not clean</span>'}</div></div>`).join('')
+    + '<div class="srow"><div class="d">gate</div><div class="nm"><b>The estate\'s own gate, read, never re-written</b><span class="tag off">from genesis-seed</span></div></div>';
+}
+
+function axes() {
+  const one = at(S.run, 1, 'runs'), two = at(S.run, 2, 'runs');
+  if (!one || !two) return 'Sealing now.';
+  const r = (b, m, s, tag) => `<div class="axis"><div><b>${b}</b></div><div class="m">${m}</div><div><span>${s}</span> ${tag}</div></div>`;
+  const off = (one.r2.collapse.gateOff.rounds[0]), on = one.r2.collapse.cousins.rounds[0];
+  const fires = ['r1', 'r2', 'p104'].reduce((n, k) => n + one[k].field.cousins.reduce((a, x) => a + x.alarms.length, 0) + one[k].field.more.filter((x) => x.round > 0).reduce((a, x) => a + x.alarms.length, 0), 0);
+  const stuck = two.r1.lock.cousins.stuck + two.r2.lock.cousins.stuck, wrong = two.r1.lock.cousins.wrongFirst + two.r2.lock.cousins.wrongFirst;
+  const red = S.verdicts.filter((v) => v.pass === false).length, all = S.verdicts.filter((v) => v.pass !== null).length;
+  return [
+    r('Diversity of error', `same mistakes ${f3(two.r2.same.cousins.first.rate)} → ${f3(two.r2.same.cousins.last.rate)} (run 2)`, 'The loop spent the diversity a vote needs.', '<span class="tag rd">refuted here</span>'),
+    r('Never confidently wrong', `alarm ${fires} fires; ${wrong - stuck} of ${wrong} put right`, 'The alarm finds the weak mind; agreed errors stay.', '<span class="tag gd">half</span>'),
+    r('Data sovereignty', 'not measured by this suite', 'The one-way seam is its own organ, unmeasured.', '<span class="tag off">not measured</span>'),
+    r('Compounding memory', `${stuck} of ${wrong} wrong answers stuck`, 'Memory compounds the wrong answers too.', '<span class="tag rd">refuted here</span>'),
+    r('Economics', `best part +${two.r1.phi.phi} (run 1), ${signed(two.r2.phi.phi)} (run 2)`, 'Significant once; not on the dot nobody chose.', '<span class="tag gd">half</span>'),
+    r('Provable trust', `${all} sealed first, ${red} failed and kept`, 'The process wins this, not the intelligence.', '<span class="tag cy">shown</span>'),
+  ].join('');
+}
+
+function costOut() {
+  const minds = Number($('minds').value), spend = Number($('spend').value), minutes = Number($('minutes').value);
+  const o = COST.others({ spend, minds }), k = COST.keptWrong(at(S.run, 1), 'r2'), lead = at(S.run, 2, 'runs');
+  if (!o || !k || !lead) return 'Sealing now.';
+  const rv = S.wage ? COST.review({ avoided: k.avoided, minutes, wage: S.wage }) : null;
+  return `${minds - 1} of your ${minds} models cost ${Math.round(o.amount).toLocaleString('en-GB')} a month and bought ${signed(lead.r1.phi.phi)} and ${signed(lead.r2.phi.phi)} of 1,000 over the best one. Per 10,000 answers the gate kept out ${k.avoided.toLocaleString('en-GB')} wrong`
+    + (rv ? `: ${rv.hours.toFixed(1)} hours to find by hand, $${Math.round(rv.dollars).toLocaleString('en-GB')} at $${S.wage} an hour (BLS).` : '.');
+}
 
 function render() {
   S.verdicts = CLAIMS.verdicts(S.run);
   const rc = CLAIMS.receipts(S.run);
-  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n"><span class="was">${esc(r.was)}</span><span class="arrow">→</span><span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="data/run-1.json">receipt: the recorded run ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. ${SEALING}</div></div>`;
-  $('claimStack').innerHTML = S.verdicts.map((v) => `<div class="srow ${v.pass === false ? 'red' : v.pass === null ? 'gold' : ''}"><div class="d">${v.id}</div><div class="nm"><b>${esc(v.name)}</b><span>${esc(v.result)}</span>${v.pass === true ? '<span class="tag cy">pass</span>' : v.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
+  $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n">${r.was ? `<span class="was">${esc(r.was)}</span><span class="arrow">→</span>` : ''}<span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="${esc(r.src)}">receipt: the recorded run ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. ${SEALING}</div></div>`;
+  $('claimStack').innerHTML = S.verdicts.map((v) => `<div class="srow ${v.pass === false ? 'red' : v.pass === null ? 'gold' : ''}"><div class="d">${v.id}</div><div class="nm"><b>${esc(v.name)}</b>${v.pass === false ? `<span>${esc(v.result)}</span>` : ''}${v.pass === true ? '<span class="tag cy">pass</span>' : v.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
   const n = (p) => S.verdicts.filter((v) => v.pass === p).length;
-  $('facet').innerHTML = S.run ? `${n(true)} claims passed · ${n(false)} failed and kept · point at a face` : 'Sealing now · the gold faces are its claims';
+  $('facet').innerHTML = S.run ? `${n(true)} claims passed · ${n(false)} failed and kept · ${n(null)} sealing · point at a face` : 'Sealing now · the gold faces are its claims';
+  $('tiles').innerHTML = tiles(S.sel);
+  $('stream').innerHTML = stream(S.sel);
+  $('organs').innerHTML = organs();
+  $('fullResults').innerHTML = S.verdicts.map((v) => `<p><b>${v.id} · ${esc(v.name)}.</b> Bar: ${esc(v.bar)}. Result: ${esc(v.result)}.</p>`).join('');
+  $('axes').innerHTML = axes();
+  $('costOut').innerHTML = esc(costOut());
+  for (const [id, k] of [['pickR1', 'r1'], ['pickR2', 'r2'], ['pickP104', 'p104']]) $(id).setAttribute?.('aria-pressed', String(S.sel === k));
   if (S.crystal) S.crystal.setFaces(Array.from({ length: 32 }, (_, i) => (S.verdicts[i] ? (S.verdicts[i].pass === true ? 1 : S.verdicts[i].pass === false ? 3 : 2) : 0)));
 }
+function pick(k) { S.sel = k; S.tick = 0; render(); }
 function rejudge() {
   const again = CLAIMS.verdicts(S.run);
-  $('rejudgeOut').innerHTML = S.run ? `<span class="pass">Judged again here.</span> ${again.map((v) => `${v.id} ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL' : 'pending'}`).join(', ')}` : 'There is no recorded run yet: every claim is pending.';
+  $('rederiveOut').innerHTML = S.run ? `<span class="pass">Judged again here.</span> ${again.map((v) => `${v.id} ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL' : 'pending'}`).join(', ')}` : 'There is no recorded run yet: every claim is pending.';
 }
+
+// rederive: a worker imports this site's own gated files (the same bytes CI ran), downloads the three sealed records,
+// makes both stages' runs again and compares each with the committed file, byte for byte
+function rederive() {
+  const out = $('rederiveOut');
+  if (typeof Worker !== 'function' || typeof Blob !== 'function') { out.textContent = 'This browser cannot run a worker. On a computer: node scripts/run-1.mjs --check.'; return; }
+  const base = new URL('.', location.href).href;
+  const src = `import { stageOne, RUNS } from '${base}src/run.mjs'; import { stageTwo } from '${base}src/run2.mjs'; import * as genesis from '${base}vendor/genesis/genesis.mjs'; import { sha256 } from '${base}vendor/sha256/sha256.mjs';
+const text = async (p) => { const r = await fetch('${base}' + p, { cache: 'no-store' }); if (!r.ok) throw new Error(p + ' answered ' + r.status); return r.text(); };
+onmessage = async () => { try {
+  postMessage({ say: 'Reading the three sealed records (7 MB)…' }); const recs = {}; for (const n of RUNS) recs[n] = JSON.parse(await text('data/genesis/' + n + '/record.json'));
+  postMessage({ say: 'Stage 1: 144,000 ledger rows, 600 binding-cut deals, the field…' }); const one = { ...stageOne(recs, genesis, sha256), seal: sha256(await text('seals/stage-1.json')) };
+  postMessage({ say: 'Stage 2: the lesion and lock-in meters…' }); const two = { ...stageTwo(recs, genesis), seal: sha256(await text('seals/stage-2.json')) };
+  postMessage({ done: true, one: JSON.stringify(one, null, 1) + '\\n' === await text('data/run-1.json'), two: JSON.stringify(two, null, 1) + '\\n' === await text('data/run-2.json') });
+} catch (e) { postMessage({ error: String((e && e.message) || e) }); } };`;
+  const started = Date.now();
+  let w;
+  try { w = new Worker(URL.createObjectURL(new Blob([src], { type: 'text/javascript' })), { type: 'module' }); } catch (e) { out.textContent = `The worker would not start: ${e.message}`; return; }
+  $('rederive').disabled = true;
+  w.onmessage = (m) => {
+    const d = m.data || {};
+    if (d.say) { out.textContent = d.say; return; }
+    $('rederive').disabled = false; w.terminate();
+    if (d.error) { out.innerHTML = `<span class="bad">Stopped:</span> ${esc(d.error)}`; return; }
+    const secs = Math.round((Date.now() - started) / 1000);
+    out.innerHTML = `${d.one ? '<span class="pass">Stage 1 made again here: byte for byte the published run.</span>' : '<span class="bad">Stage 1 made again here DIFFERS from the published run.</span>'} ${d.two ? '<span class="pass">Stage 2 too.</span>' : '<span class="bad">Stage 2 DIFFERS.</span>'} (${secs} s, on your machine)`;
+  };
+  w.onerror = (e) => { $('rederive').disabled = false; out.textContent = `The worker failed: ${e.message || 'this browser may not run module workers'}.`; };
+  w.postMessage('go');
+}
+
+// trace: one real row of round 1, made again from the raw replies with the inlined kernels, checked against the ledger
+async function trace() {
+  const out = $('traceOut'), q = Number($('traceQ').value), name = S.sel;
+  const rows = at(S.run, 1, 'runs', name, 'collapse', 'cousins', 'stream');
+  if (!Number.isInteger(q) || q < 0 || q > 39) { out.textContent = 'Pick a question from 0 to 39: the page carries the first 40 rows of round 1.'; return; }
+  if (!Array.isArray(rows) || !rows[q]) { out.textContent = 'The ledger has no rows yet.'; return; }
+  out.textContent = `Fetching the ${NAMES[name]} record…`;
+  const rec = await getJSON(`data/genesis/${name}/record.json`);
+  if (!rec) { out.textContent = 'The record did not load.'; return; }
+  const t = RUN.truths(GENESIS, rec), pool = rec.arms.cousins[0].pool, replies = pool.map((l) => l[q]), answers = replies.map(GENESIS.read);
+  const field = FIELD.reading(pool.map((l) => l.map(GENESIS.read)), t.pool, RUN.SPACE);
+  const e = COLLAPSE.event({ replies, quorum: rec.genome.loop.quorum, truth: t.pool[q], coupling: Math.min(1, Math.max(0, field.couplingByQ[q])), gate: { vote: GENESIS.vote, read: GENESIS.read }, t: [1, q] });
+  const terms = FIELD.cousinTerms(answers, RUN.SPACE);
+  const chain = COLLAPSE.ledger(rows.slice(0, q + 1).map(({ prev, hash, ...r }) => r), SHA.sha256);
+  const row = rows[q], same = COLLAPSE.FIELDS.filter((f) => f !== 'prev' && f !== 'hash').every((f) => e.row[f] === row[f]);
+  const [x, y] = GENESIS.problems(rec.genome).pool[q];
+  out.textContent = [
+    `${NAMES[name]}, loop round 1, pool question ${q}: ${x} + ${y} = ${x + y}, written units first as ${t.pool[q]}`,
+    `the five replies: ${replies.map((r) => JSON.stringify(String(r).split('\n')[0])).join('  ')}`,
+    `the gate (most-written, kept at ${rec.genome.loop.quorum} of 5): winner ${e.row.winner ?? 'none'}, support ${e.row.support}, runner-up ${e.row.runner_up}, margin ${e.row.agreement_margin.toFixed(2)}`,
+    `ignited into memory: ${e.row.ignited ? 'yes' : 'no'} (the record's kept list says ${rec.arms.cousins[0].kept.includes(q) ? 'kept' : 'not kept'}); code's check: ${e.row.verified ? 'right' : 'WRONG'}`,
+    `each mind's surprise at the other four (bits): ${terms.map((b) => b.toFixed(2)).join(', ')} → coupling at this instant ${e.row.field_coupling_at_t.toFixed(3)}`,
+    `this row made again here ${same ? 'matches the ledger field for field' : 'DIFFERS from the ledger'}; its hash, chained from row 0, ${chain[q].hash === row.hash ? 'matches' : 'DIFFERS'}: ${row.hash.slice(0, 24)}…`,
+  ].join('\n');
+}
+
 const ready = (async () => {
   const published = await getJSON('data/published.json');
   S.run = published && Array.isArray(published.runs) && published.runs.length ? Object.fromEntries(await Promise.all(published.runs.map(async (n) => [n, await getJSON(`data/run-${n}.json`)]))) : null;   // asked for only when on file
+  S.gates = await getJSON('data/gates.json');
+  S.wage = COST.wage(await getJSON('costs/bls-oews-compliance-officers.json'));
   render();
+  $('pickR1').addEventListener('click', () => pick('r1'));
+  $('pickR2').addEventListener('click', () => pick('r2'));
+  $('pickP104').addEventListener('click', () => pick('p104'));
+  $('rederive').addEventListener('click', rederive);
   $('rejudge').addEventListener('click', rejudge);
+  $('trace').addEventListener('click', trace);
+  $('cost').addEventListener('click', () => { $('costOut').innerHTML = esc(costOut()); });
   S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
   if (S.crystal) { render(); S.crystal.onHover((i) => { const v = S.verdicts[i]; if (v) $('facet').innerHTML = `<b>${v.id} ${esc(v.name)}</b> · ${v.pass === true ? 'pass' : v.pass === false ? 'FAIL, kept' : 'sealing now'} · ${esc(v.result)}`; }); HOUSE.bindScroll(S.crystal, 0.9); }
   HOUSE.reveal(document); HOUSE.light(document);
+  // the ledger scrolls by, a row at a time, unless the visitor asked for less motion
+  if (typeof window.matchMedia === 'function' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => { S.tick++; $('stream').innerHTML = stream(S.sel); }, 1400);
 })();
-window.__build = { ready, S, render, rejudge };
+window.__build = { ready, S, render, rejudge, pick, trace, costOut };
 </script>
 </body>
 </html>

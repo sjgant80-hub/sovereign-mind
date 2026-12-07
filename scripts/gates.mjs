@@ -14,6 +14,7 @@ export const GATED = [
   ['src/lockin.mjs', ['test/lockin.test.mjs']],
   ['src/run2.mjs', ['test/run2.test.mjs']],
   ['src/claims-2.mjs', ['test/claims-2.test.mjs']],
+  ['src/cost.mjs', ['test/cost.test.mjs']],
   ['src/claims.mjs', ['test/claims.test.mjs']],
   ['genome/cell.mjs', ['test/page.test.mjs']],
 ];

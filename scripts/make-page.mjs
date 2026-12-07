@@ -12,10 +12,13 @@ import { fileURLToPath } from 'node:url';
 // [namespace, file] in dependency order; each module may import only from the ones above it
 export const KERNELS = [
   // the house kit (the crystal and the motion), as vendored, then this repository's own kernels
-  ['CRYSTAL', 'vendor/house/crystal.js'], ['HOUSE', 'vendor/house/house.js'], ['CLAIMS1', 'src/claims-1.mjs'], ['CLAIMS2', 'src/claims-2.mjs'], ['CLAIMS', 'src/claims.mjs'],
+  ['CRYSTAL', 'vendor/house/crystal.js'], ['HOUSE', 'vendor/house/house.js'],
+  ['GENESIS', 'vendor/genesis/genesis.mjs'], ['SHA', 'vendor/sha256/sha256.mjs'], ['FIELD', 'src/field.mjs'], ['COLLAPSE', 'src/collapse.mjs'], ['RUN', 'src/run.mjs'],
+  ['PHI', 'src/phi.mjs'], ['LOCKIN', 'src/lockin.mjs'], ['RUN2', 'src/run2.mjs'], ['COST', 'src/cost.mjs'],
+  ['CLAIMS1', 'src/claims-1.mjs'], ['CLAIMS2', 'src/claims-2.mjs'], ['CLAIMS', 'src/claims.mjs'],
 ];
 // what bake() writes into the page: these ids, and every data-bind
-export const BAKED = ['facet', 'receipts', 'claimStack'];
+export const BAKED = ['facet', 'receipts', 'claimStack', 'tiles', 'stream', 'organs', 'axes', 'costOut'];
 const LF = (s) => s.split('\r\n').join('\n');
 const nsOf = (spec, from) => {
   const name = spec.split('/').pop();
