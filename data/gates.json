@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 199,
- "killed": 199,
+ "total": 288,
+ "killed": 288,
  "clean": true,
  "files": {
   "src/field.mjs": {
@@ -37,6 +37,30 @@
   "genome/cell.mjs": {
    "total": 3,
    "killed": 3,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/phi.mjs": {
+   "total": 32,
+   "killed": 32,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/lockin.mjs": {
+   "total": 22,
+   "killed": 22,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/run2.mjs": {
+   "total": 9,
+   "killed": 9,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/claims-2.mjs": {
+   "total": 26,
+   "killed": 26,
    "ignored": 0,
    "clean": true
   }

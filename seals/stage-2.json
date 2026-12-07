@@ -1,0 +1,19 @@
+{
+ "v": "sovereign-mind-seal/1",
+ "stage": 2,
+ "note": "every file that can change this stage's result, frozen before its run",
+ "files": {
+  "claims/stage-2.md": "7bba0bf47b05de5bd6e703a049275c10009e416d621cd95daf29b92134e649b9",
+  "src/phi.mjs": "e41e8d07e47aadd2115f968ff43ceca161f41f12992e01a5f1955fabb5e6d877",
+  "src/lockin.mjs": "a48b96bb7bca5740fa1ccd090ca51d3c8372184bf3c0cc3dd36ca9758085c0dd",
+  "src/run2.mjs": "5aa63dc91a44bedad8d833af274279f950ea6f18af64a2ee72cdb85af0ee584d",
+  "src/claims-2.mjs": "4eae92a82c4171b4632d4426fe1747e2f1b37871bbafa3fad831c30cf18e2ae9",
+  "scripts/run-2.mjs": "23d0ef08348efa07ff65947748e71f4266361901db6011ad8f542e6f8843d086",
+  "src/run.mjs": "4c02e04d4c5f8ba36b92170b45e41560e61e93da1698e1239415cea7f414efe1",
+  "src/field.mjs": "490d55f8b64350d3467764edebb02b7ff6c12cafa0473b6da60da9cc23a31c5e",
+  "vendor/genesis/genesis.mjs": "cc5fd053778d144a67985b7bffe135353f5f3ecafc890f36941adbed4e35d655",
+  "data/genesis/r1/record.json": "b1e40abdfbbda1fc1e5bd64944f238d5e328b7ce79480653da42b9e4655c8a4d",
+  "data/genesis/r2/record.json": "484e6c8edc2f32b35f6425694381ed783bc161e0d7be6cfba75a2216067e41d0",
+  "data/genesis/p104/record.json": "6513da3b13331dd6418acdd69d150e8746cbca3e2af6600c8264fcf42a255837"
+ }
+}

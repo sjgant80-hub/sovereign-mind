@@ -10,6 +10,10 @@ export const GATED = [
   ['src/collapse.mjs', ['test/collapse.test.mjs']],
   ['src/run.mjs', ['test/run.test.mjs']],
   ['src/claims-1.mjs', ['test/claims-1.test.mjs']],
+  ['src/phi.mjs', ['test/phi.test.mjs']],
+  ['src/lockin.mjs', ['test/lockin.test.mjs']],
+  ['src/run2.mjs', ['test/run2.test.mjs']],
+  ['src/claims-2.mjs', ['test/claims-2.test.mjs']],
   ['src/claims.mjs', ['test/claims.test.mjs']],
   ['genome/cell.mjs', ['test/page.test.mjs']],
 ];

@@ -13,6 +13,11 @@ export const STAGES = {
     'vendor/genesis/genesis.mjs', 'vendor/sha256/sha256.mjs', 'data/genesis/PROVENANCE.json',
     'data/genesis/r1/record.json', 'data/genesis/r2/record.json', 'data/genesis/p104/record.json',
   ],
+  2: [
+    'claims/stage-2.md', 'src/phi.mjs', 'src/lockin.mjs', 'src/run2.mjs', 'src/claims-2.mjs', 'scripts/run-2.mjs',
+    'src/run.mjs', 'src/field.mjs', 'vendor/genesis/genesis.mjs',
+    'data/genesis/r1/record.json', 'data/genesis/r2/record.json', 'data/genesis/p104/record.json',
+  ],
 };
 // holds(sealFile) → the files that no longer have the bytes the seal froze (an empty list when it holds)
 export function holds(file) {
