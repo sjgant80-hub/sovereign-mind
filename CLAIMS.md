@@ -1,0 +1,12 @@
+# The Sovereign Mind: the claims, stage by stage
+
+Each stage's claims are written, sealed and pushed before that stage's run is made. The run script refuses to run
+until the seal's commit is on GitHub. A claim that fails stays on the page, failed, in red. No bar is moved after
+its run.
+
+| stage | instruments | claims | seal |
+|---|---|---|---|
+| 1 | the collapse ledger and ignition (one event, seen twice); the field: free energy and the immune signal, computed once | [claims/stage-1.md](claims/stage-1.md) | [seals/stage-1.json](seals/stage-1.json) |
+
+Every proxy is named a proxy. None of these numbers measures experience; they measure agreement, surprise and
+verification, each against a control.

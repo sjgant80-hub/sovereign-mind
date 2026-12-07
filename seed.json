@@ -1,0 +1,4343 @@
+{
+  "genome": "1",
+  "name": "sovereign-mind",
+  "kind": "repo",
+  "purpose": "Seven instruments that measure whether a mesh of AI models is one mind or just a crowd, each beating a control or kept in red. Built from the house standard: its claims are registered before the run, its page re-derives every number, and a failed claim stays on the page.",
+  "lane": {
+    "id": "sovereign-mind-claims",
+    "accepts": "the recorded runs of the sealed stages: { 1: stage 1's run, ... }, each made by src/run.mjs from the genesis-seed records",
+    "refuses": "anything that is not a stage's run"
+  },
+  "interface": {
+    "in": "a JSON object { \"1\": <stage 1 run as data/run-1.json> }",
+    "out": "verified when every sealed claim passes on the runs; unverified when any fails; refused when a stage has no run"
+  },
+  "judge": {
+    "what": "the runs are verified only when every pre-registered claim of every sealed stage passes on them",
+    "run": "node genome/judge.mjs",
+    "cases": {
+      "good": {
+        "1": {
+          "stage": 1,
+          "runs": {
+            "r1": {
+              "collapse": {
+                "cousins": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "anchor": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "clones": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "gateOff": {
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                }
+              },
+              "deals": {
+                "k": 200,
+                "maxIgnition": 0.05,
+                "maxMargin": 0.3
+              },
+              "field": {
+                "cousins": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      800,
+                      800,
+                      800,
+                      800,
+                      900
+                    ],
+                    "alarms": [
+                      0,
+                      1,
+                      2,
+                      3
+                    ]
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "more": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      950
+                    ],
+                    "alarms": [
+                      4
+                    ]
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "worldTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3.6,
+                    "drop": 0.3999999999999999,
+                    "dropShare": 0.09999999999999998
+                  }
+                },
+                "internalTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 4,
+                    "drop": 0,
+                    "dropShare": 0
+                  }
+                },
+                "firstToLast": {
+                  "ok": true,
+                  "fell": 60,
+                  "rose": 20,
+                  "p": 0.001
+                }
+              }
+            },
+            "r2": {
+              "collapse": {
+                "cousins": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "anchor": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "clones": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "gateOff": {
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                }
+              },
+              "deals": {
+                "k": 200,
+                "maxIgnition": 0.05,
+                "maxMargin": 0.3
+              },
+              "field": {
+                "cousins": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "more": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "worldTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3.6,
+                    "drop": 0.3999999999999999,
+                    "dropShare": 0.09999999999999998
+                  }
+                },
+                "internalTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 4,
+                    "drop": 0,
+                    "dropShare": 0
+                  }
+                },
+                "firstToLast": {
+                  "ok": true,
+                  "fell": 60,
+                  "rose": 20,
+                  "p": 0.001
+                }
+              }
+            },
+            "p104": {
+              "collapse": {
+                "cousins": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "anchor": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "clones": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "gateOff": {
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                }
+              },
+              "deals": {
+                "k": 200,
+                "maxIgnition": 0.05,
+                "maxMargin": 0.3
+              },
+              "field": {
+                "cousins": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "more": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "worldTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 10,
+                    "last": 9.5,
+                    "drop": 0.5,
+                    "dropShare": 0.05
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3.6,
+                    "drop": 0.3999999999999999,
+                    "dropShare": 0.09999999999999998
+                  }
+                },
+                "internalTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 4,
+                    "drop": 0,
+                    "dropShare": 0
+                  }
+                },
+                "firstToLast": {
+                  "ok": true,
+                  "fell": 60,
+                  "rose": 20,
+                  "p": 0.001
+                }
+              }
+            }
+          }
+        }
+      },
+      "bad": {
+        "1": {
+          "stage": 1,
+          "runs": {
+            "r1": {
+              "collapse": {
+                "cousins": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 1,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "anchor": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "clones": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "gateOff": {
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                }
+              },
+              "deals": {
+                "k": 200,
+                "maxIgnition": 0.05,
+                "maxMargin": 0.3
+              },
+              "field": {
+                "cousins": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      800,
+                      800,
+                      800,
+                      800,
+                      900
+                    ],
+                    "alarms": [
+                      0,
+                      1,
+                      2,
+                      3
+                    ]
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "more": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      950
+                    ],
+                    "alarms": [
+                      4
+                    ]
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "worldTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3.6,
+                    "drop": 0.3999999999999999,
+                    "dropShare": 0.09999999999999998
+                  }
+                },
+                "internalTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 4,
+                    "drop": 0,
+                    "dropShare": 0
+                  }
+                },
+                "firstToLast": {
+                  "ok": true,
+                  "fell": 60,
+                  "rose": 20,
+                  "p": 0.001
+                }
+              }
+            },
+            "r2": {
+              "collapse": {
+                "cousins": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "anchor": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "clones": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "gateOff": {
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                }
+              },
+              "deals": {
+                "k": 200,
+                "maxIgnition": 0.05,
+                "maxMargin": 0.3
+              },
+              "field": {
+                "cousins": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "more": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "worldTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3.6,
+                    "drop": 0.3999999999999999,
+                    "dropShare": 0.09999999999999998
+                  }
+                },
+                "internalTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 4,
+                    "drop": 0,
+                    "dropShare": 0
+                  }
+                },
+                "firstToLast": {
+                  "ok": true,
+                  "fell": 60,
+                  "rose": 20,
+                  "p": 0.001
+                }
+              }
+            },
+            "p104": {
+              "collapse": {
+                "cousins": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "anchor": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "clones": {
+                  "rows": 16000,
+                  "expected": 16000,
+                  "chain": {
+                    "ok": true
+                  },
+                  "tamperRefused": true,
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.75,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                },
+                "gateOff": {
+                  "rounds": [
+                    {
+                      "round": 1,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 2,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 3,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    },
+                    {
+                      "round": 4,
+                      "questions": 4000,
+                      "ignited": 3600,
+                      "ignitionRate": 0.9,
+                      "meanMargin": 0.8,
+                      "verifiedIgnited": 3560,
+                      "precision": 0.5,
+                      "leaks": 0,
+                      "misses": 0
+                    }
+                  ]
+                }
+              },
+              "deals": {
+                "k": 200,
+                "maxIgnition": 0.05,
+                "maxMargin": 0.3
+              },
+              "field": {
+                "cousins": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "more": [
+                  {
+                    "round": 0,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 1,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 2,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 3,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  },
+                  {
+                    "round": 4,
+                    "ok": true,
+                    "internal": 1,
+                    "world": 2,
+                    "perCousin": [
+                      1,
+                      1,
+                      1,
+                      1,
+                      1
+                    ],
+                    "right": [
+                      900,
+                      900,
+                      900,
+                      900,
+                      900
+                    ],
+                    "alarms": []
+                  }
+                ],
+                "worldTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 10,
+                    "last": 9.5,
+                    "drop": 0.5,
+                    "dropShare": 0.05
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3.6,
+                    "drop": 0.3999999999999999,
+                    "dropShare": 0.09999999999999998
+                  }
+                },
+                "internalTrend": {
+                  "cousins": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 3,
+                    "drop": 1,
+                    "dropShare": 0.25
+                  },
+                  "more": {
+                    "ok": true,
+                    "first": 4,
+                    "last": 4,
+                    "drop": 0,
+                    "dropShare": 0
+                  }
+                },
+                "firstToLast": {
+                  "ok": true,
+                  "fell": 60,
+                  "rose": 20,
+                  "p": 0.001
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "boundary": {
+    "run": "node genome/lane.mjs",
+    "inLane": {
+      "1": {
+        "stage": 1,
+        "runs": {
+          "r1": {
+            "collapse": {
+              "cousins": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "anchor": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "clones": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "gateOff": {
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              }
+            },
+            "deals": {
+              "k": 200,
+              "maxIgnition": 0.05,
+              "maxMargin": 0.3
+            },
+            "field": {
+              "cousins": [
+                {
+                  "round": 0,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 1,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 2,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    800,
+                    800,
+                    800,
+                    800,
+                    900
+                  ],
+                  "alarms": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "round": 3,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 4,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                }
+              ],
+              "more": [
+                {
+                  "round": 0,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 1,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 2,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 3,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    950
+                  ],
+                  "alarms": [
+                    4
+                  ]
+                },
+                {
+                  "round": 4,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                }
+              ],
+              "worldTrend": {
+                "cousins": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 3,
+                  "drop": 1,
+                  "dropShare": 0.25
+                },
+                "more": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 3.6,
+                  "drop": 0.3999999999999999,
+                  "dropShare": 0.09999999999999998
+                }
+              },
+              "internalTrend": {
+                "cousins": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 3,
+                  "drop": 1,
+                  "dropShare": 0.25
+                },
+                "more": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 4,
+                  "drop": 0,
+                  "dropShare": 0
+                }
+              },
+              "firstToLast": {
+                "ok": true,
+                "fell": 60,
+                "rose": 20,
+                "p": 0.001
+              }
+            }
+          },
+          "r2": {
+            "collapse": {
+              "cousins": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "anchor": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "clones": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "gateOff": {
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              }
+            },
+            "deals": {
+              "k": 200,
+              "maxIgnition": 0.05,
+              "maxMargin": 0.3
+            },
+            "field": {
+              "cousins": [
+                {
+                  "round": 0,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 1,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 2,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 3,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 4,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                }
+              ],
+              "more": [
+                {
+                  "round": 0,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 1,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 2,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 3,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 4,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                }
+              ],
+              "worldTrend": {
+                "cousins": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 3,
+                  "drop": 1,
+                  "dropShare": 0.25
+                },
+                "more": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 3.6,
+                  "drop": 0.3999999999999999,
+                  "dropShare": 0.09999999999999998
+                }
+              },
+              "internalTrend": {
+                "cousins": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 3,
+                  "drop": 1,
+                  "dropShare": 0.25
+                },
+                "more": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 4,
+                  "drop": 0,
+                  "dropShare": 0
+                }
+              },
+              "firstToLast": {
+                "ok": true,
+                "fell": 60,
+                "rose": 20,
+                "p": 0.001
+              }
+            }
+          },
+          "p104": {
+            "collapse": {
+              "cousins": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "anchor": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "clones": {
+                "rows": 16000,
+                "expected": 16000,
+                "chain": {
+                  "ok": true
+                },
+                "tamperRefused": true,
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.75,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              },
+              "gateOff": {
+                "rounds": [
+                  {
+                    "round": 1,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 2,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 3,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  },
+                  {
+                    "round": 4,
+                    "questions": 4000,
+                    "ignited": 3600,
+                    "ignitionRate": 0.9,
+                    "meanMargin": 0.8,
+                    "verifiedIgnited": 3560,
+                    "precision": 0.5,
+                    "leaks": 0,
+                    "misses": 0
+                  }
+                ]
+              }
+            },
+            "deals": {
+              "k": 200,
+              "maxIgnition": 0.05,
+              "maxMargin": 0.3
+            },
+            "field": {
+              "cousins": [
+                {
+                  "round": 0,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 1,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 2,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 3,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 4,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                }
+              ],
+              "more": [
+                {
+                  "round": 0,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 1,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 2,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 3,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                },
+                {
+                  "round": 4,
+                  "ok": true,
+                  "internal": 1,
+                  "world": 2,
+                  "perCousin": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "right": [
+                    900,
+                    900,
+                    900,
+                    900,
+                    900
+                  ],
+                  "alarms": []
+                }
+              ],
+              "worldTrend": {
+                "cousins": {
+                  "ok": true,
+                  "first": 10,
+                  "last": 9.5,
+                  "drop": 0.5,
+                  "dropShare": 0.05
+                },
+                "more": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 3.6,
+                  "drop": 0.3999999999999999,
+                  "dropShare": 0.09999999999999998
+                }
+              },
+              "internalTrend": {
+                "cousins": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 3,
+                  "drop": 1,
+                  "dropShare": 0.25
+                },
+                "more": {
+                  "ok": true,
+                  "first": 4,
+                  "last": 4,
+                  "drop": 0,
+                  "dropShare": 0
+                }
+              },
+              "firstToLast": {
+                "ok": true,
+                "fell": 60,
+                "rose": 20,
+                "p": 0.001
+              }
+            }
+          }
+        }
+      }
+    },
+    "outOfLane": {
+      "1": {
+        "stage": 1,
+        "runs": {}
+      }
+    },
+    "escalate": "kar"
+  },
+  "health": {
+    "run": "node genome/health.mjs"
+  },
+  "tombstone": {
+    "apply": "node genome/tombstone.mjs apply",
+    "restore": "node genome/tombstone.mjs restore"
+  },
+  "provenance": {
+    "repo": "sjgant80-hub/sovereign-mind",
+    "by": "Kar, for Simon Gant",
+    "born": "2026-12-07",
+    "grownFrom": "sjgant80-hub/house-standard"
+  }
+}

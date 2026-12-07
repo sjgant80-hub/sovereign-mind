@@ -1,0 +1,15 @@
+{
+ "v": "sovereign-mind-provenance/1",
+ "note": "the records stage 1 reads, and the gate it reads them with, copied byte for byte from the repositories that made them; each hash below is the sha256 of the bytes as committed there",
+ "source": "https://github.com/sjgant80-hub/genesis-seed",
+ "commit": "1077fc369350e246e9e77dab1ad208de46c964b9",
+ "files": {
+  "data/genesis/r1/record.json": { "from": "data/runs/20261202/record.json", "what": "genesis round 1, the sealed run (dot 20261202, sealed 8a04b8c62cba)", "sha256": "b1e40abdfbbda1fc1e5bd64944f238d5e328b7ce79480653da42b9e4655c8a4d" },
+  "data/genesis/r2/record.json": { "from": "data/round2/record.json", "what": "genesis round 2, the sealed run on a dot nobody chose (drand round 6696007, dot 1532216092)", "sha256": "484e6c8edc2f32b35f6425694381ed783bc161e0d7be6cfba75a2216067e41d0" },
+  "data/genesis/p104/record.json": { "from": "data/practice/104/record.json", "what": "genesis practice 104: 400 marked sums, a practice run genesis never counted", "sha256": "6513da3b13331dd6418acdd69d150e8746cbca3e2af6600c8264fcf42a255837" },
+  "vendor/genesis/genesis.mjs": { "from": "kernel/genesis.mjs", "what": "the gate: read, vote (most-written answer, kept at the quorum), want, problems", "sha256": "cc5fd053778d144a67985b7bffe135353f5f3ecafc890f36941adbed4e35d655" }
+ },
+ "also": {
+  "vendor/sha256/sha256.mjs": { "source": "https://github.com/sjgant80-hub/assertion-store", "commit": "6900204245e7cda49e002dbec75c36901a0f9d56", "from": "kernel/sha256.mjs", "sha256": "14a021c92ef5cf97cb8096bed5230e96c4f58cfe7877e2ad9b50f3d4f1cc23e9" }
+ }
+}

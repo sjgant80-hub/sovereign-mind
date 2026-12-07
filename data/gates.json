@@ -1,0 +1,50 @@
+{
+ "witness": "v0.6",
+ "total": 199,
+ "killed": 199,
+ "clean": true,
+ "files": {
+  "src/field.mjs": {
+   "total": 52,
+   "killed": 52,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/collapse.mjs": {
+   "total": 72,
+   "killed": 72,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/run.mjs": {
+   "total": 15,
+   "killed": 15,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/claims-1.mjs": {
+   "total": 54,
+   "killed": 54,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/claims.mjs": {
+   "total": 3,
+   "killed": 3,
+   "ignored": 0,
+   "clean": true
+  },
+  "genome/cell.mjs": {
+   "total": 3,
+   "killed": 3,
+   "ignored": 0,
+   "clean": true
+  }
+ },
+ "nothingToMutate": {
+  "genome/io.mjs, judge.mjs, lane.mjs, health.mjs, tombstone.mjs": "the estate genome's hook template, byte for byte; gated in estate-genome",
+  "vendor/house/**": "the house kit and its ship gate, byte for byte; gated in house-standard",
+  "vendor/genesis/genesis.mjs": "the gate the estate already runs, byte for byte from genesis-seed 1077fc3; gated there (witness 53/53 at the change, CI)",
+  "vendor/sha256/sha256.mjs": "SHA-256 in plain JavaScript, byte for byte from assertion-store 6900204; gated there (6/6)"
+ }
+}
