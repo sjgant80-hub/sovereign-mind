@@ -15,6 +15,8 @@ jobs:
         run: node --test test/*.test.mjs
       - name: nothing sealed has changed
         run: node scripts/seal.mjs --check
+      - name: stage 1's run, made again from the sealed records, byte for byte
+        run: node scripts/run-1.mjs --check
       - name: the committed gate record lists every gated file, each CLEAN
         run: node scripts/gates.mjs --record
       - name: the gated files, for the mutation gate below
