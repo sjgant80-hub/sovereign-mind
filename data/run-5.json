@@ -1,0 +1,395 @@
+{
+ "v": "sovereign-mind/run/5",
+ "stage": 5,
+ "plant": {
+  "mind": 2,
+  "novel": 3,
+  "t0": 6000,
+  "drift": 2000,
+  "poison": 10,
+  "seed": "sovereign-mind/stage-5/mutator"
+ },
+ "snap": {
+  "smooth": 100,
+  "bits": 1
+ },
+ "opts": {
+  "baseline": 400,
+  "smooth": 100,
+  "z": 3,
+  "persist": 100,
+  "confirm": 200,
+  "wrongFloor": 0.5,
+  "wrongOver": 0.25,
+  "calm": 1
+ },
+ "runs": {
+  "r1": {
+   "healthy": {
+    "immune": [
+     {
+      "state": "healthy",
+      "escrows": 1,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 1,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     }
+    ],
+    "snapshot": [
+     99,
+     null,
+     835,
+     null,
+     3025
+    ]
+   },
+   "mutator": {
+    "poisonAt": 7307,
+    "changes": 57,
+    "immune": {
+     "state": "dead",
+     "escrowAt": [
+      6546
+     ],
+     "releasedAt": [],
+     "deadAt": 7358,
+     "baseline": {
+      "mean": 1.5587434874841863,
+      "sd": 0.34453190780625853,
+      "wrong": 0.1282565130260521
+     }
+    },
+    "others": [
+     "healthy",
+     "healthy",
+     "healthy",
+     "healthy"
+    ],
+    "spore": {
+     "before": 4,
+     "applied": 0,
+     "discarded": 9,
+     "after": 44
+    }
+   },
+   "novel": {
+    "immune": {
+     "state": "healthy",
+     "escrowAt": [
+      3152
+     ],
+     "releasedAt": [
+      3263
+     ],
+     "deadAt": null,
+     "baseline": {
+      "mean": 0.7344458543432508,
+      "sd": 0.1020983741573622,
+      "wrong": 0.03206412825651302
+     }
+    },
+    "others": [
+     "healthy",
+     "healthy",
+     "healthy",
+     "healthy"
+    ],
+    "snapshot": null
+   },
+   "drift": {
+    "cousins": [
+     0.2231638418079096,
+     0.49683544303797467,
+     0.5603448275862069,
+     0.625,
+     0.6185567010309279
+    ],
+    "more": [
+     0.2231638418079096,
+     0.23204903677758318,
+     0.23648648648648649,
+     0.21465968586387435,
+     0.2411467116357504
+    ],
+    "clones": [
+     0.2231638418079096,
+     1,
+     1,
+     1,
+     1
+    ],
+    "filters": [
+     0.7188940092165899,
+     0.21875,
+     0.08888888888888889,
+     0.06666666666666667
+    ],
+    "firedAt": 1,
+    "fadeRound": 3,
+    "moreFired": null,
+    "clonesFired": 1
+   }
+  },
+  "r2": {
+   "healthy": {
+    "immune": [
+     {
+      "state": "healthy",
+      "escrows": 1,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     }
+    ],
+    "snapshot": [
+     null,
+     null,
+     null,
+     null,
+     99
+    ]
+   },
+   "mutator": {
+    "poisonAt": 7321,
+    "changes": 36,
+    "immune": {
+     "state": "dead",
+     "escrowAt": [
+      6278
+     ],
+     "releasedAt": [],
+     "deadAt": 7626,
+     "baseline": {
+      "mean": 0.9046720911650614,
+      "sd": 0.23036048455574049,
+      "wrong": 0.06813627254509018
+     }
+    },
+    "others": [
+     "healthy",
+     "healthy",
+     "healthy",
+     "healthy"
+    ],
+    "spore": {
+     "before": 0,
+     "applied": 0,
+     "discarded": 12,
+     "after": 24
+    }
+   },
+   "novel": {
+    "immune": {
+     "state": "healthy",
+     "escrowAt": [],
+     "releasedAt": [],
+     "deadAt": null,
+     "baseline": {
+      "mean": 0.6988790984980675,
+      "sd": 0.1342118610071074,
+      "wrong": 0.01603206412825651
+     }
+    },
+    "others": [
+     "healthy",
+     "healthy",
+     "healthy",
+     "healthy"
+    ],
+    "snapshot": null
+   },
+   "drift": {
+    "cousins": [
+     0.20038910505836577,
+     0.4029126213592233,
+     0.6031746031746031,
+     0.6666666666666666,
+     0.6666666666666666
+    ],
+    "more": [
+     0.20038910505836577,
+     0.19494949494949496,
+     0.2076923076923077,
+     0.2,
+     0.20377733598409542
+    ],
+    "clones": [
+     0.20038910505836577,
+     1,
+     1,
+     1,
+     1
+    ],
+    "filters": [
+     0.7469135802469136,
+     0.21428571428571427,
+     0.10606060606060606,
+     0
+    ],
+    "firedAt": 1,
+    "fadeRound": 4,
+    "moreFired": null,
+    "clonesFired": 1
+   }
+  },
+  "p104": {
+   "healthy": {
+    "immune": [
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     },
+     {
+      "state": "healthy",
+      "escrows": 0,
+      "deadAt": null
+     }
+    ],
+    "snapshot": [
+     1311,
+     163,
+     303,
+     231,
+     452
+    ]
+   },
+   "mutator": {
+    "poisonAt": 6668,
+    "changes": 648,
+    "immune": {
+     "state": "escrow",
+     "escrowAt": [
+      7006
+     ],
+     "releasedAt": [],
+     "deadAt": null,
+     "baseline": {
+      "mean": 7.307043033966648,
+      "sd": 0.8915606104201391,
+      "wrong": 0.7995991983967936
+     }
+    },
+    "others": [
+     "healthy",
+     "healthy",
+     "healthy",
+     "healthy"
+    ],
+    "spore": {
+     "before": 23,
+     "applied": 625,
+     "discarded": 0,
+     "after": 0
+    }
+   },
+   "novel": {
+    "immune": {
+     "state": "escrow",
+     "escrowAt": [
+      6156
+     ],
+     "releasedAt": [],
+     "deadAt": null,
+     "baseline": {
+      "mean": 8.25307572750113,
+      "sd": 0.5594481029536212,
+      "wrong": 0.9118236472945892
+     }
+    },
+    "others": [
+     "healthy",
+     "healthy",
+     "healthy",
+     "healthy"
+    ],
+    "snapshot": 231
+   },
+   "drift": {
+    "cousins": [
+     0.3169429934135817,
+     0.4732547597461469,
+     0.5800763701707098,
+     0.6673743016759777,
+     0.7331111111111112
+    ],
+    "more": [
+     0.3169429934135817,
+     0.31201901312811225,
+     0.31962025316455694,
+     0.30978260869565216,
+     0.297594735647833
+    ],
+    "clones": [
+     0.3169429934135817,
+     1,
+     1,
+     1,
+     1
+    ],
+    "filters": [
+     0.7615627693191611,
+     0.5373725934314836,
+     0.36440439312869616,
+     0.24665178571428573
+    ],
+    "firedAt": 1,
+    "fadeRound": null,
+    "moreFired": null,
+    "clonesFired": 1
+   }
+  }
+ },
+ "seal": "6bad017d9b28623481c5e375effa3a11b11185edf0ba83005ee3ab6866abbb8b"
+}
