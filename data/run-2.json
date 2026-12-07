@@ -1,0 +1,292 @@
+{
+ "v": "sovereign-mind/run/2",
+ "stage": 2,
+ "runs": {
+  "r1": {
+   "phi": {
+    "ok": true,
+    "n": 1000,
+    "whole": 984,
+    "best": "mind 3, trained alone",
+    "bestCount": 958,
+    "phi": 26,
+    "wins": 33,
+    "losses": 7,
+    "p": 0.000021138511328899686,
+    "counts": {
+     "the same minds, trained alone, voting": 933,
+     "mind 0, trained alone": 800,
+     "mind 1, trained alone": 903,
+     "mind 2, trained alone": 832,
+     "mind 3, trained alone": 958,
+     "mind 4, trained alone": 914,
+     "mind 0 taught only by itself (the clones)": 816
+    }
+   },
+   "plain": {
+    "ok": true,
+    "n": 1000,
+    "whole": 950,
+    "best": "grown mind 3",
+    "bestCount": 957,
+    "phi": -7,
+    "wins": 18,
+    "losses": 25,
+    "p": 0.8889735899219868,
+    "counts": {
+     "grown mind 0": 820,
+     "grown mind 1": 905,
+     "grown mind 2": 853,
+     "grown mind 3": 957,
+     "grown mind 4": 934
+    }
+   },
+   "raw": {
+    "intact": 0.9736632340429457,
+    "cut": 0.9068759971435139,
+    "drop": 0.06678723689943189
+   },
+   "lock": {
+    "cousins": {
+     "ok": true,
+     "wrongFirst": 61,
+     "dissolved": 0,
+     "stuck": 61,
+     "drifted": 0,
+     "dropped": 0,
+     "share": 0
+    },
+    "anchor": {
+     "ok": true,
+     "wrongFirst": 48,
+     "dissolved": 0,
+     "stuck": 48,
+     "drifted": 0,
+     "dropped": 0,
+     "share": 0
+    }
+   },
+   "same": {
+    "cousins": {
+     "first": {
+      "ok": true,
+      "wrong": 2124,
+      "same": 474,
+      "rate": 0.2231638418079096
+     },
+     "last": {
+      "ok": true,
+      "wrong": 388,
+      "same": 240,
+      "rate": 0.6185567010309279
+     }
+    },
+    "more": {
+     "first": {
+      "ok": true,
+      "wrong": 2124,
+      "same": 474,
+      "rate": 0.2231638418079096
+     },
+     "last": {
+      "ok": true,
+      "wrong": 2372,
+      "same": 572,
+      "rate": 0.2411467116357504
+     }
+    }
+   }
+  },
+  "r2": {
+   "phi": {
+    "ok": true,
+    "n": 1000,
+    "whole": 993,
+    "best": "mind 3, trained alone",
+    "bestCount": 987,
+    "phi": 6,
+    "wins": 9,
+    "losses": 3,
+    "p": 0.07299804687500011,
+    "counts": {
+     "the same minds, trained alone, voting": 960,
+     "mind 0, trained alone": 915,
+     "mind 1, trained alone": 888,
+     "mind 2, trained alone": 922,
+     "mind 3, trained alone": 987,
+     "mind 4, trained alone": 785,
+     "mind 0 taught only by itself (the clones)": 911
+    }
+   },
+   "plain": {
+    "ok": true,
+    "n": 1000,
+    "whole": 958,
+    "best": "grown mind 3",
+    "bestCount": 990,
+    "phi": -32,
+    "wins": 4,
+    "losses": 36,
+    "p": 0.9999999902675016,
+    "counts": {
+     "grown mind 0": 900,
+     "grown mind 1": 907,
+     "grown mind 2": 910,
+     "grown mind 3": 990,
+     "grown mind 4": 779
+    }
+   },
+   "raw": {
+    "intact": 0.9763618933847513,
+    "cut": 0.9125102891005098,
+    "drop": 0.06385160428424153
+   },
+   "lock": {
+    "cousins": {
+     "ok": true,
+     "wrongFirst": 41,
+     "dissolved": 0,
+     "stuck": 41,
+     "drifted": 0,
+     "dropped": 0,
+     "share": 0
+    },
+    "anchor": {
+     "ok": true,
+     "wrongFirst": 35,
+     "dissolved": 0,
+     "stuck": 35,
+     "drifted": 0,
+     "dropped": 0,
+     "share": 0
+    }
+   },
+   "same": {
+    "cousins": {
+     "first": {
+      "ok": true,
+      "wrong": 2056,
+      "same": 412,
+      "rate": 0.20038910505836577
+     },
+     "last": {
+      "ok": true,
+      "wrong": 204,
+      "same": 136,
+      "rate": 0.6666666666666666
+     }
+    },
+    "more": {
+     "first": {
+      "ok": true,
+      "wrong": 2056,
+      "same": 412,
+      "rate": 0.20038910505836577
+     },
+     "last": {
+      "ok": true,
+      "wrong": 2012,
+      "same": 410,
+      "rate": 0.20377733598409542
+     }
+    }
+   }
+  },
+  "p104": {
+   "phi": {
+    "ok": true,
+    "n": 1000,
+    "whole": 9,
+    "best": "mind 2, trained alone",
+    "bestCount": 12,
+    "phi": -3,
+    "wins": 5,
+    "losses": 8,
+    "p": 0.8665771484375014,
+    "counts": {
+     "the same minds, trained alone, voting": 4,
+     "mind 0, trained alone": 5,
+     "mind 1, trained alone": 6,
+     "mind 2, trained alone": 12,
+     "mind 3, trained alone": 5,
+     "mind 4, trained alone": 10,
+     "mind 0 taught only by itself (the clones)": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "n": 1000,
+    "whole": 7,
+    "best": "grown mind 1",
+    "bestCount": 10,
+    "phi": -3,
+    "wins": 4,
+    "losses": 7,
+    "p": 0.8867187500000007,
+    "counts": {
+     "grown mind 0": 8,
+     "grown mind 1": 10,
+     "grown mind 2": 8,
+     "grown mind 3": 6,
+     "grown mind 4": 10
+    }
+   },
+   "raw": {
+    "intact": 0.8449200727522772,
+    "cut": 0.5241399078581852,
+    "drop": 0.320780164894092
+   },
+   "lock": {
+    "cousins": {
+     "ok": true,
+     "wrongFirst": 922,
+     "dissolved": 0,
+     "stuck": 922,
+     "drifted": 0,
+     "dropped": 0,
+     "share": 0
+    },
+    "anchor": {
+     "ok": true,
+     "wrongFirst": 802,
+     "dissolved": 0,
+     "stuck": 802,
+     "drifted": 0,
+     "dropped": 0,
+     "share": 0
+    }
+   },
+   "same": {
+    "cousins": {
+     "first": {
+      "ok": true,
+      "wrong": 19832,
+      "same": 6262,
+      "rate": 0.3157523194836628
+     },
+     "last": {
+      "ok": true,
+      "wrong": 19820,
+      "same": 14476,
+      "rate": 0.7303733602421796
+     }
+    },
+    "more": {
+     "first": {
+      "ok": true,
+      "wrong": 19832,
+      "same": 6262,
+      "rate": 0.3157523194836628
+     },
+     "last": {
+      "ok": true,
+      "wrong": 19848,
+      "same": 5974,
+      "rate": 0.300987505038291
+     }
+    }
+   }
+  }
+ },
+ "seal": "34a0691809ddbe89910dff1790a93d4a5d59570f982ac554eac44ed0b3c30ebf"
+}

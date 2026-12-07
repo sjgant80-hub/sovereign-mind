@@ -21,7 +21,7 @@ function rejudge() {
 }
 const ready = (async () => {
   const published = await getJSON('data/published.json');
-  S.run = published && published.runs && published.runs.includes(1) ? { 1: await getJSON('data/run-1.json') } : null;   // asked for only when it is on file
+  S.run = published && Array.isArray(published.runs) && published.runs.length ? Object.fromEntries(await Promise.all(published.runs.map(async (n) => [n, await getJSON(`data/run-${n}.json`)]))) : null;   // asked for only when on file
   render();
   $('rejudge').addEventListener('click', rejudge);
   S.crystal = CRYSTAL.mount($('crystal'), { energy: 0.9 });
