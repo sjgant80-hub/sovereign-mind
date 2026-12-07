@@ -9,7 +9,7 @@
     "refuses": "anything that is not a stage's run"
   },
   "interface": {
-    "in": "a JSON object { \"1\": <stage 1 run as data/run-1.json>, \"2\": <stage 2 run as data/run-2.json> }",
+    "in": "a JSON object { \"1\": <data/run-1.json>, \"2\": <data/run-2.json>, \"3\": <data/run-3.json> }",
     "out": "verified when every sealed claim passes on the runs; unverified when any fails; refused when a stage has no run"
   },
   "judge": {
@@ -1695,6 +1695,215 @@
               }
             }
           }
+        },
+        "3": {
+          "stage": 3,
+          "assembly": {
+            "subjects": {
+              "genesis-seed": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "assertion-store": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "house-standard": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "one-way-seam": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "kar-cycleguard": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "sovereign-mind": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              }
+            },
+            "controls": {
+              "minted-0": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-1": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-2": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-3": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-4": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-5": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-6": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-7": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              }
+            }
+          },
+          "copies": {
+            "vendor/house/house.css": {
+              "sha": "s0",
+              "repos": [],
+              "count": 2
+            },
+            "vendor/house/crystal.js": {
+              "sha": "s1",
+              "repos": [],
+              "count": 2
+            },
+            "vendor/house/house.js": {
+              "sha": "s2",
+              "repos": [],
+              "count": 2
+            },
+            "vendor/house/standard.mjs": {
+              "sha": "s3",
+              "repos": [],
+              "count": 0
+            },
+            "vendor/genesis/genesis.mjs": {
+              "sha": "s4",
+              "repos": [],
+              "count": 0
+            },
+            "vendor/sha256/sha256.mjs": {
+              "sha": "s5",
+              "repos": [],
+              "count": 0
+            }
+          },
+          "capability": {
+            "of": 1000,
+            "rows": [
+              {
+                "maker": "one grown mind",
+                "setting": 50,
+                "status": "impossible",
+                "runs": 1,
+                "dots": 1,
+                "low": 4,
+                "high": 17
+              },
+              {
+                "maker": "one grown mind",
+                "setting": 400,
+                "status": "impossible",
+                "runs": 1,
+                "dots": 1,
+                "low": 6,
+                "high": 10
+              },
+              {
+                "maker": "one grown mind",
+                "setting": 500,
+                "status": "impossible",
+                "runs": 1,
+                "dots": 1,
+                "low": 100,
+                "high": 220
+              },
+              {
+                "maker": "one grown mind",
+                "setting": 1000,
+                "status": "unsettled",
+                "runs": 1,
+                "dots": 1,
+                "low": 982,
+                "high": 994
+              },
+              {
+                "maker": "one grown mind",
+                "setting": 2000,
+                "status": "unsettled",
+                "runs": 1,
+                "dots": 1,
+                "low": 1000,
+                "high": 1000
+              },
+              {
+                "maker": "five minds after the loop, voting",
+                "setting": 800,
+                "status": "reliable",
+                "runs": 4,
+                "dots": 4,
+                "low": 984,
+                "high": 999
+              }
+            ],
+            "frontiers": []
+          },
+          "closure": {
+            "ok": true,
+            "made": 30,
+            "unmade": 0,
+            "copied": 10,
+            "written": 20,
+            "external": 5,
+            "ratio": 0.5,
+            "gaps": []
+          }
         }
       },
       "bad": {
@@ -3151,7 +3360,7 @@
                 "whole": 950,
                 "best": "b",
                 "bestCount": 957,
-                "phi": 9,
+                "phi": -7,
                 "wins": 30,
                 "losses": 5,
                 "p": 0.0001,
@@ -3375,6 +3584,215 @@
                 }
               }
             }
+          }
+        },
+        "3": {
+          "stage": 3,
+          "assembly": {
+            "subjects": {
+              "genesis-seed": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "assertion-store": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "house-standard": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "one-way-seam": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "kar-cycleguard": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              },
+              "sovereign-mind": {
+                "head": "h",
+                "ok": true,
+                "steps": 12,
+                "chain": 40,
+                "verifiedHead": true
+              }
+            },
+            "controls": {
+              "minted-0": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-1": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-2": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-3": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-4": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-5": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-6": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              },
+              "minted-7": {
+                "head": "h",
+                "ok": true,
+                "steps": 0,
+                "chain": 1,
+                "verifiedHead": false
+              }
+            }
+          },
+          "copies": {
+            "vendor/house/house.css": {
+              "sha": "s0",
+              "repos": [],
+              "count": 2
+            },
+            "vendor/house/crystal.js": {
+              "sha": "s1",
+              "repos": [],
+              "count": 2
+            },
+            "vendor/house/house.js": {
+              "sha": "s2",
+              "repos": [],
+              "count": 2
+            },
+            "vendor/house/standard.mjs": {
+              "sha": "s3",
+              "repos": [],
+              "count": 0
+            },
+            "vendor/genesis/genesis.mjs": {
+              "sha": "s4",
+              "repos": [],
+              "count": 0
+            },
+            "vendor/sha256/sha256.mjs": {
+              "sha": "s5",
+              "repos": [],
+              "count": 0
+            }
+          },
+          "capability": {
+            "of": 1000,
+            "rows": [
+              {
+                "maker": "one grown mind",
+                "setting": 50,
+                "status": "impossible",
+                "runs": 1,
+                "dots": 1,
+                "low": 4,
+                "high": 17
+              },
+              {
+                "maker": "one grown mind",
+                "setting": 400,
+                "status": "impossible",
+                "runs": 1,
+                "dots": 1,
+                "low": 6,
+                "high": 10
+              },
+              {
+                "maker": "one grown mind",
+                "setting": 500,
+                "status": "impossible",
+                "runs": 1,
+                "dots": 1,
+                "low": 100,
+                "high": 220
+              },
+              {
+                "maker": "one grown mind",
+                "setting": 1000,
+                "status": "unsettled",
+                "runs": 1,
+                "dots": 1,
+                "low": 982,
+                "high": 994
+              },
+              {
+                "maker": "one grown mind",
+                "setting": 2000,
+                "status": "unsettled",
+                "runs": 1,
+                "dots": 1,
+                "low": 1000,
+                "high": 1000
+              },
+              {
+                "maker": "five minds after the loop, voting",
+                "setting": 800,
+                "status": "reliable",
+                "runs": 4,
+                "dots": 4,
+                "low": 984,
+                "high": 999
+              }
+            ],
+            "frontiers": []
+          },
+          "closure": {
+            "ok": true,
+            "made": 30,
+            "unmade": 0,
+            "copied": 10,
+            "written": 20,
+            "external": 5,
+            "ratio": 0.2,
+            "gaps": []
           }
         }
       }
@@ -5061,6 +5479,215 @@
             }
           }
         }
+      },
+      "3": {
+        "stage": 3,
+        "assembly": {
+          "subjects": {
+            "genesis-seed": {
+              "head": "h",
+              "ok": true,
+              "steps": 12,
+              "chain": 40,
+              "verifiedHead": true
+            },
+            "assertion-store": {
+              "head": "h",
+              "ok": true,
+              "steps": 12,
+              "chain": 40,
+              "verifiedHead": true
+            },
+            "house-standard": {
+              "head": "h",
+              "ok": true,
+              "steps": 12,
+              "chain": 40,
+              "verifiedHead": true
+            },
+            "one-way-seam": {
+              "head": "h",
+              "ok": true,
+              "steps": 12,
+              "chain": 40,
+              "verifiedHead": true
+            },
+            "kar-cycleguard": {
+              "head": "h",
+              "ok": true,
+              "steps": 12,
+              "chain": 40,
+              "verifiedHead": true
+            },
+            "sovereign-mind": {
+              "head": "h",
+              "ok": true,
+              "steps": 12,
+              "chain": 40,
+              "verifiedHead": true
+            }
+          },
+          "controls": {
+            "minted-0": {
+              "head": "h",
+              "ok": true,
+              "steps": 0,
+              "chain": 1,
+              "verifiedHead": false
+            },
+            "minted-1": {
+              "head": "h",
+              "ok": true,
+              "steps": 0,
+              "chain": 1,
+              "verifiedHead": false
+            },
+            "minted-2": {
+              "head": "h",
+              "ok": true,
+              "steps": 0,
+              "chain": 1,
+              "verifiedHead": false
+            },
+            "minted-3": {
+              "head": "h",
+              "ok": true,
+              "steps": 0,
+              "chain": 1,
+              "verifiedHead": false
+            },
+            "minted-4": {
+              "head": "h",
+              "ok": true,
+              "steps": 0,
+              "chain": 1,
+              "verifiedHead": false
+            },
+            "minted-5": {
+              "head": "h",
+              "ok": true,
+              "steps": 0,
+              "chain": 1,
+              "verifiedHead": false
+            },
+            "minted-6": {
+              "head": "h",
+              "ok": true,
+              "steps": 0,
+              "chain": 1,
+              "verifiedHead": false
+            },
+            "minted-7": {
+              "head": "h",
+              "ok": true,
+              "steps": 0,
+              "chain": 1,
+              "verifiedHead": false
+            }
+          }
+        },
+        "copies": {
+          "vendor/house/house.css": {
+            "sha": "s0",
+            "repos": [],
+            "count": 2
+          },
+          "vendor/house/crystal.js": {
+            "sha": "s1",
+            "repos": [],
+            "count": 2
+          },
+          "vendor/house/house.js": {
+            "sha": "s2",
+            "repos": [],
+            "count": 2
+          },
+          "vendor/house/standard.mjs": {
+            "sha": "s3",
+            "repos": [],
+            "count": 0
+          },
+          "vendor/genesis/genesis.mjs": {
+            "sha": "s4",
+            "repos": [],
+            "count": 0
+          },
+          "vendor/sha256/sha256.mjs": {
+            "sha": "s5",
+            "repos": [],
+            "count": 0
+          }
+        },
+        "capability": {
+          "of": 1000,
+          "rows": [
+            {
+              "maker": "one grown mind",
+              "setting": 50,
+              "status": "impossible",
+              "runs": 1,
+              "dots": 1,
+              "low": 4,
+              "high": 17
+            },
+            {
+              "maker": "one grown mind",
+              "setting": 400,
+              "status": "impossible",
+              "runs": 1,
+              "dots": 1,
+              "low": 6,
+              "high": 10
+            },
+            {
+              "maker": "one grown mind",
+              "setting": 500,
+              "status": "impossible",
+              "runs": 1,
+              "dots": 1,
+              "low": 100,
+              "high": 220
+            },
+            {
+              "maker": "one grown mind",
+              "setting": 1000,
+              "status": "unsettled",
+              "runs": 1,
+              "dots": 1,
+              "low": 982,
+              "high": 994
+            },
+            {
+              "maker": "one grown mind",
+              "setting": 2000,
+              "status": "unsettled",
+              "runs": 1,
+              "dots": 1,
+              "low": 1000,
+              "high": 1000
+            },
+            {
+              "maker": "five minds after the loop, voting",
+              "setting": 800,
+              "status": "reliable",
+              "runs": 4,
+              "dots": 4,
+              "low": 984,
+              "high": 999
+            }
+          ],
+          "frontiers": []
+        },
+        "closure": {
+          "ok": true,
+          "made": 30,
+          "unmade": 0,
+          "copied": 10,
+          "written": 20,
+          "external": 5,
+          "ratio": 0.5,
+          "gaps": []
+        }
       }
     },
     "outOfLane": {
@@ -6497,7 +7124,254 @@
       },
       "2": {
         "stage": 2,
-        "runs": {}
+        "runs": {
+          "r1": {
+            "phi": {
+              "ok": true,
+              "n": 1000,
+              "whole": 990,
+              "best": "b",
+              "bestCount": 970,
+              "phi": 20,
+              "wins": 30,
+              "losses": 5,
+              "p": 0.0001,
+              "counts": {}
+            },
+            "plain": {
+              "ok": true,
+              "n": 1000,
+              "whole": 950,
+              "best": "b",
+              "bestCount": 957,
+              "phi": -7,
+              "wins": 30,
+              "losses": 5,
+              "p": 0.0001,
+              "counts": {}
+            },
+            "raw": {
+              "intact": 0.9,
+              "cut": 0.85,
+              "drop": 0.05
+            },
+            "lock": {
+              "cousins": {
+                "ok": true,
+                "wrongFirst": 100,
+                "dissolved": 10,
+                "stuck": 80,
+                "drifted": 5,
+                "dropped": 5,
+                "share": 0.1
+              },
+              "anchor": {
+                "ok": true,
+                "wrongFirst": 100,
+                "dissolved": 10,
+                "stuck": 80,
+                "drifted": 5,
+                "dropped": 5,
+                "share": 0.1
+              }
+            },
+            "same": {
+              "cousins": {
+                "first": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 25,
+                  "rate": 0.25
+                },
+                "last": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 75,
+                  "rate": 0.75
+                }
+              },
+              "more": {
+                "first": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 25,
+                  "rate": 0.25
+                },
+                "last": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 37.5,
+                  "rate": 0.375
+                }
+              }
+            }
+          },
+          "r2": {
+            "phi": {
+              "ok": true,
+              "n": 1000,
+              "whole": 990,
+              "best": "b",
+              "bestCount": 970,
+              "phi": 20,
+              "wins": 30,
+              "losses": 5,
+              "p": 0.0001,
+              "counts": {}
+            },
+            "plain": {
+              "ok": true,
+              "n": 1000,
+              "whole": 950,
+              "best": "b",
+              "bestCount": 957,
+              "phi": -7,
+              "wins": 30,
+              "losses": 5,
+              "p": 0.0001,
+              "counts": {}
+            },
+            "raw": {
+              "intact": 0.9,
+              "cut": 0.85,
+              "drop": 0.05
+            },
+            "lock": {
+              "cousins": {
+                "ok": true,
+                "wrongFirst": 100,
+                "dissolved": 10,
+                "stuck": 80,
+                "drifted": 5,
+                "dropped": 5,
+                "share": 0.1
+              },
+              "anchor": {
+                "ok": true,
+                "wrongFirst": 100,
+                "dissolved": 10,
+                "stuck": 80,
+                "drifted": 5,
+                "dropped": 5,
+                "share": 0.1
+              }
+            },
+            "same": {
+              "cousins": {
+                "first": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 25,
+                  "rate": 0.25
+                },
+                "last": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 75,
+                  "rate": 0.75
+                }
+              },
+              "more": {
+                "first": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 25,
+                  "rate": 0.25
+                },
+                "last": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 37.5,
+                  "rate": 0.375
+                }
+              }
+            }
+          },
+          "p104": {
+            "phi": {
+              "ok": true,
+              "n": 1000,
+              "whole": 10,
+              "best": "b",
+              "bestCount": 9,
+              "phi": 1,
+              "wins": 30,
+              "losses": 5,
+              "p": 0.0001,
+              "counts": {}
+            },
+            "plain": {
+              "ok": true,
+              "n": 1000,
+              "whole": 950,
+              "best": "b",
+              "bestCount": 957,
+              "phi": -7,
+              "wins": 30,
+              "losses": 5,
+              "p": 0.0001,
+              "counts": {}
+            },
+            "raw": {
+              "intact": 0.85,
+              "cut": 0.6,
+              "drop": 0.25
+            },
+            "lock": {
+              "cousins": {
+                "ok": true,
+                "wrongFirst": 100,
+                "dissolved": 10,
+                "stuck": 80,
+                "drifted": 5,
+                "dropped": 5,
+                "share": 0.1
+              },
+              "anchor": {
+                "ok": true,
+                "wrongFirst": 100,
+                "dissolved": 10,
+                "stuck": 80,
+                "drifted": 5,
+                "dropped": 5,
+                "share": 0.1
+              }
+            },
+            "same": {
+              "cousins": {
+                "first": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 25,
+                  "rate": 0.25
+                },
+                "last": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 75,
+                  "rate": 0.75
+                }
+              },
+              "more": {
+                "first": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 25,
+                  "rate": 0.25
+                },
+                "last": {
+                  "ok": true,
+                  "wrong": 100,
+                  "same": 37.5,
+                  "rate": 0.375
+                }
+              }
+            }
+          }
+        }
+      },
+      "3": {
+        "stage": 3
       }
     },
     "escalate": "kar"

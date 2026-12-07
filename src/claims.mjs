@@ -6,9 +6,10 @@
 // Pure and total.
 import { verdicts as one } from './claims-1.mjs';
 import { verdicts as two } from './claims-2.mjs';
+import { verdicts as three } from './claims-3.mjs';
 
 const get = (o, ...ks) => { let x = o; for (const k of ks) { try { x = x == null ? undefined : x[k]; } catch { return undefined; } } return x; };
-export const STAGES = [[1, one], [2, two]];
+export const STAGES = [[1, one], [2, two], [3, three]];
 
 export function verdicts(runs) {
   return STAGES.flatMap(([n, judge]) => judge(get(runs, n)));

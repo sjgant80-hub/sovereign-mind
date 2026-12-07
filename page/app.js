@@ -11,6 +11,7 @@ const S = { run: null, verdicts: [], crystal: null, sel: 'r2', gates: null, wage
 const pct = (x, d = 1) => `${(100 * x).toFixed(d)}%`;
 const f3 = (x) => Number(x).toFixed(3);
 const signed = (x) => (x > 0 ? `+${x}` : `${x}`);
+const STAGE_OF = (id) => (/^[LF]/.test(id) ? 1 : /^[PU]/.test(id) ? 2 : 3);
 const at = (o, ...ks) => ks.reduce((x, k) => (x == null ? undefined : x[k]), o);
 
 // a small line chart: each series a list of numbers over the rounds, drawn in the same box
@@ -60,24 +61,18 @@ function stream(name) {
   return `<span class="no">ledger · ${esc(NAMES[name])} · row · held · winner · votes · margin · coupling · gate · code · hash</span><br>` + show.map((r) => `<span class="${r.ignited ? (r.verified ? 'ig' : 'bad') : 'no'}">${esc(r.t.padEnd(5))} · ${r.candidates_superposed} · ${esc(String(r.winner ?? '—').padStart(4))} · ${r.support}/5 · ${r.agreement_margin.toFixed(2)} · ${r.field_coupling_at_t.toFixed(3)} · ${r.ignited ? 'IGNITED' : 'held'} · ${r.verified ? 'right' : 'WRONG'} · ${esc(r.hash.slice(0, 10))}</span>`).join('<br>');
 }
 
-const ROLE = {
-  'src/field.mjs': 'The field: free energy, coupling, the alarm',
-  'src/collapse.mjs': 'The collapse ledger and ignition',
-  'src/run.mjs': 'Stage 1\'s runner',
-  'src/claims-1.mjs': 'Stage 1\'s claims',
-  'src/phi.mjs': 'The lesion meter',
-  'src/lockin.mjs': 'The lock-in meter',
-  'src/run2.mjs': 'Stage 2\'s runner',
-  'src/claims-2.mjs': 'Stage 2\'s claims',
-  'src/cost.mjs': 'The buyer\'s numbers',
-  'src/claims.mjs': 'Every stage, and the receipts',
-  'genome/cell.mjs': 'The estate genome\'s birth check',
-};
+// the blueprint: each stage's organs on one row, with each kernel's mutation count
+const GROUPS = [
+  ['stage 1', 'The collapse ledger, ignition and the field', ['src/field.mjs', 'src/collapse.mjs', 'src/run.mjs', 'src/claims-1.mjs']],
+  ['stage 2', 'The lesion meter and the lock-in meter', ['src/phi.mjs', 'src/lockin.mjs', 'src/run2.mjs', 'src/claims-2.mjs']],
+  ['stage 3', 'Assembly, capability and closure', ['src/assembly.mjs', 'src/capability.mjs', 'src/closure.mjs', 'src/run3.mjs', 'src/claims-3.mjs']],
+  ['page', "The buyer's numbers, the receipts, the birth check", ['src/cost.mjs', 'src/claims.mjs', 'genome/cell.mjs']],
+];
 function organs() {
   const files = at(S.gates, 'files');
   if (!files) return `<div class="srow gold"><div class="d">—</div><div class="nm"><b>The gate record</b>${SEALING}</div></div>`;
-  return Object.entries(files).map(([f, g]) => `<div class="srow"><div class="d">${g.killed}/${g.total}</div><div class="nm"><b>${esc(ROLE[f] || f)}</b>${g.clean ? '<span class="tag cy">clean</span>' : '<span class="tag rd">not clean</span>'}</div></div>`).join('')
-    + '<div class="srow"><div class="d">gate</div><div class="nm"><b>The estate\'s own gate, read, never re-written</b><span class="tag off">from genesis-seed</span></div></div>';
+  return GROUPS.map(([d, name, fs]) => { const gs = fs.map((f) => [f, files[f]]).filter(([, g]) => g); const clean = gs.length === fs.length && gs.every(([, g]) => g.clean); return `<div class="srow"><div class="d">${d}</div><div class="nm"><b>${esc(name)}</b><span>${gs.map(([f, g]) => `${esc(f.split('/').pop())} ${g.killed}/${g.total}`).join(' · ')}</span>${clean ? '<span class="tag cy">clean</span>' : '<span class="tag rd">not clean</span>'}</div></div>`; }).join('')
+    + `<div class="srow"><div class="d">gate</div><div class="nm"><b>The estate's own gate, read, never re-written</b><span class="tag off">from genesis-seed</span></div></div>`;
 }
 
 function axes() {
@@ -111,7 +106,12 @@ function render() {
   S.verdicts = CLAIMS.verdicts(S.run);
   const rc = CLAIMS.receipts(S.run);
   $('receipts').innerHTML = rc.length ? rc.map((r) => `<div class="stat reveal"><div class="n">${r.was ? `<span class="was">${esc(r.was)}</span><span class="arrow">→</span>` : ''}<span class="now">${esc(r.now)}</span></div><div class="lab">${esc(r.label)}</div><a class="src" href="${esc(r.src)}">receipt: the recorded run ↗</a></div>`).join('') : `<div class="stat reveal"><div class="n"><span class="wait">—</span></div><div class="lab">The first sealed run. ${SEALING}</div></div>`;
-  $('claimStack').innerHTML = S.verdicts.map((v) => `<div class="srow ${v.pass === false ? 'red' : v.pass === null ? 'gold' : ''}"><div class="d">${v.id}</div><div class="nm"><b>${esc(v.name)}</b>${v.pass === false ? `<span>${esc(v.result)}</span>` : ''}${v.pass === true ? '<span class="tag cy">pass</span>' : v.pass === false ? '<span class="tag rd">fail · kept</span>' : SEALING}</div></div>`).join('');
+  // the stack: one row a stage; every failed claim named on it in red; every claim in full one click below
+  $('claimStack').innerHTML = CLAIMS.STAGES.map(([n]) => {
+    const vs = S.verdicts.filter((v) => STAGE_OF(v.id) === n), passed = vs.filter((v) => v.pass === true).length, failed = vs.filter((v) => v.pass === false);
+    if (vs.every((v) => v.pass === null)) return `<div class="srow gold"><div class="d">stage ${n}</div><div class="nm"><b>${vs.length} claims, sealed before the run</b>${SEALING}</div></div>`;
+    return `<div class="srow ${failed.length ? 'red' : ''}"><div class="d">stage ${n}</div><div class="nm"><b>${passed} of ${vs.length} pass</b>${failed.map((v) => `<span><b>${v.id}</b> ${esc(v.name)}: ${esc(v.result)}</span><span class="tag rd">fail · kept</span>`).join('')}${failed.length ? '' : '<span class="tag cy">all pass</span>'}</div></div>`;
+  }).join('');
   const n = (p) => S.verdicts.filter((v) => v.pass === p).length;
   $('facet').innerHTML = S.run ? `${n(true)} claims passed · ${n(false)} failed and kept · ${n(null)} sealing · point at a face` : 'Sealing now · the gold faces are its claims';
   $('tiles').innerHTML = tiles(S.sel);

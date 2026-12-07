@@ -1,0 +1,59 @@
+{
+ "v": "sovereign-mind-provenance/1",
+ "note": "the records stage 3 adds, copied byte for byte from genesis-seed; each hash is the sha256 of the bytes as committed there",
+ "source": "https://github.com/sjgant80-hub/genesis-seed",
+ "commit": "1077fc369350e246e9e77dab1ad208de46c964b9",
+ "files": {
+  "data/genesis/p105/record.json": {
+   "from": "data/practice/105/record.json",
+   "what": "genesis practice 105: 800 marked sums, never counted by genesis",
+   "sha256": "f333ec217c424747539ea61510b6e0186bc33b2c41fad3bbcc630a08e39bcef2"
+  },
+  "data/genesis/p106/record.json": {
+   "from": "data/practice/106/record.json",
+   "what": "genesis practice 106: 800 marked sums, never counted by genesis",
+   "sha256": "9122aa5f5e90cb1a2a5daa94ca726a05d5e589b5bd3544bec12edee439cbe0e1"
+  },
+  "data/sizing/202/1000/sizing.json": {
+   "from": "data/sizing/202/1000/sizing.json",
+   "what": "genesis sizing 202: two cousins grown from 1000 marked sums, never counted",
+   "sha256": "ad782c11fbeeef9a1337f27df6f29dc2f337e6ca4393521e9d9b1f07bdf923dd"
+  },
+  "data/sizing/202/2000/sizing.json": {
+   "from": "data/sizing/202/2000/sizing.json",
+   "what": "genesis sizing 202: two cousins grown from 2000 marked sums, never counted",
+   "sha256": "4f189159161fbc677483e839f2c29c09c91206bd3e5be6d633473437ac851eb3"
+  },
+  "data/sizing/203/50/sizing.json": {
+   "from": "data/sizing/203/50/sizing.json",
+   "what": "genesis sizing 203: two cousins grown from 50 marked sums, never counted",
+   "sha256": "5c6d9d3058f43c7041a5bf31cb5bc5c63659edc91989bfa4f2c76ae361658358"
+  },
+  "data/sizing/203/100/sizing.json": {
+   "from": "data/sizing/203/100/sizing.json",
+   "what": "genesis sizing 203: two cousins grown from 100 marked sums, never counted",
+   "sha256": "fd317e41fab26941e5473d3d276ecdc409c4337ff84a1b97f624e50eaa7c6a0a"
+  },
+  "data/sizing/203/200/sizing.json": {
+   "from": "data/sizing/203/200/sizing.json",
+   "what": "genesis sizing 203: two cousins grown from 200 marked sums, never counted",
+   "sha256": "1966c5af0ab971528d0e871c54a0a540338e93c1a0f1c1fdd4af8401a3db1aa3"
+  },
+  "data/sizing/204/300/sizing.json": {
+   "from": "data/sizing/204/300/sizing.json",
+   "what": "genesis sizing 204: two cousins grown from 300 marked sums, never counted",
+   "sha256": "a732df522a43c276805f519f5d9488126821c3b865ba879a501717b7992ddff8"
+  },
+  "data/sizing/204/500/sizing.json": {
+   "from": "data/sizing/204/500/sizing.json",
+   "what": "genesis sizing 204: two cousins grown from 500 marked sums, never counted",
+   "sha256": "b0414da3e6f253546222d95ce96893170b10a77faf52c683fff3289e0e3a3c84"
+  },
+  "data/sizing/204/700/sizing.json": {
+   "from": "data/sizing/204/700/sizing.json",
+   "what": "genesis sizing 204: two cousins grown from 700 marked sums, never counted",
+   "sha256": "e2a45b71073c6a228abd307d2b064c18dd99d043e9ce99105ffd7fd5d7d6bc3e"
+  }
+ },
+ "left_out": "sizing 201 and practices 101 to 103 ran before genesis fixed a trainer bug (genesis-seed commit 9bf2ea4)"
+}

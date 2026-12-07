@@ -15,7 +15,7 @@ export const KERNELS = [
   ['CRYSTAL', 'vendor/house/crystal.js'], ['HOUSE', 'vendor/house/house.js'],
   ['GENESIS', 'vendor/genesis/genesis.mjs'], ['SHA', 'vendor/sha256/sha256.mjs'], ['FIELD', 'src/field.mjs'], ['COLLAPSE', 'src/collapse.mjs'], ['RUN', 'src/run.mjs'],
   ['PHI', 'src/phi.mjs'], ['LOCKIN', 'src/lockin.mjs'], ['RUN2', 'src/run2.mjs'], ['COST', 'src/cost.mjs'],
-  ['CLAIMS1', 'src/claims-1.mjs'], ['CLAIMS2', 'src/claims-2.mjs'], ['CLAIMS', 'src/claims.mjs'],
+  ['CLAIMS1', 'src/claims-1.mjs'], ['CLAIMS2', 'src/claims-2.mjs'], ['CLAIMS3', 'src/claims-3.mjs'], ['CLAIMS', 'src/claims.mjs'],
 ];
 // what bake() writes into the page: these ids, and every data-bind
 export const BAKED = ['facet', 'receipts', 'claimStack', 'tiles', 'stream', 'organs', 'axes', 'costOut'];

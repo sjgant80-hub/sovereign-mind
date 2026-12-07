@@ -1,7 +1,7 @@
 {
  "witness": "v0.6",
- "total": 318,
- "killed": 318,
+ "total": 421,
+ "killed": 421,
  "clean": true,
  "files": {
   "src/field.mjs": {
@@ -67,6 +67,36 @@
   "src/cost.mjs": {
    "total": 19,
    "killed": 19,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/assembly.mjs": {
+   "total": 14,
+   "killed": 14,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/capability.mjs": {
+   "total": 16,
+   "killed": 16,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/closure.mjs": {
+   "total": 21,
+   "killed": 21,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/run3.mjs": {
+   "total": 12,
+   "killed": 12,
+   "ignored": 0,
+   "clean": true
+  },
+  "src/claims-3.mjs": {
+   "total": 40,
+   "killed": 40,
    "ignored": 0,
    "clean": true
   }

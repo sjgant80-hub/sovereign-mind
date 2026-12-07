@@ -18,6 +18,19 @@ export const STAGES = {
     'src/run.mjs', 'src/field.mjs', 'vendor/genesis/genesis.mjs',
     'data/genesis/r1/record.json', 'data/genesis/r2/record.json', 'data/genesis/p104/record.json',
   ],
+  3: [
+    'claims/stage-3.md', 'src/assembly.mjs', 'src/capability.mjs', 'src/closure.mjs', 'src/run3.mjs', 'src/claims-3.mjs', 'scripts/run-3.mjs',
+    'src/run.mjs', 'src/run2.mjs', 'src/field.mjs', 'src/phi.mjs', 'src/lockin.mjs', 'vendor/genesis/genesis.mjs', 'data/genesis/PROVENANCE-3.json',
+    'data/genesis/p104/record.json', 'data/genesis/p105/record.json', 'data/genesis/p106/record.json', 'data/genesis/r1/record.json', 'data/genesis/r2/record.json',
+    'data/sizing/202/1000/sizing.json',
+    'data/sizing/202/2000/sizing.json',
+    'data/sizing/203/50/sizing.json',
+    'data/sizing/203/100/sizing.json',
+    'data/sizing/203/200/sizing.json',
+    'data/sizing/204/300/sizing.json',
+    'data/sizing/204/500/sizing.json',
+    'data/sizing/204/700/sizing.json',
+  ],
 };
 // holds(sealFile) → the files that no longer have the bytes the seal froze (an empty list when it holds)
 export function holds(file) {
